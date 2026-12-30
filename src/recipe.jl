@@ -518,25 +518,3 @@ function Makie.plot!(p::MatrixPlot)
     end
     return p
 end
-
-function tile_plot!(p)
-    tile_nodes!(p)
-    # Resolve user colors before registering a child so invalid layers leave no subscriptions.
-    p.marker_colors[]
-    attrs = (; Makie.generic_plot_attributes(p)..., colormap=p.fill_map,
-             colorrange=p.marker_colorrange, colorscale=identity,
-             lowclip=p.fill_low, highclip=p.fill_high, nan_color=p.nan_color)
-    Makie.scatter!(p, p.positions; attrs..., marker=Makie.Rect,
-                   markerspace=:data, markersize=p.diameters,
-                   color=p.marker_colors, strokewidth=0,
-                   visible=p.show_rectangles)
-    # GL rejects zero-size textures even on hidden plots. Keep the logical batch empty.
-    map!(p, [:heat_x,:heat_y,:heat_z], [:texture_x,:texture_y,:texture_z]) do x,y,z
-        isempty(z) ? ([0.,1.], [0.,1.], fill(zero(eltype(z)),1,1)) : (x,y,z)
-    end
-    Makie.heatmap!(p, p.texture_x, p.texture_y, p.texture_z; attrs...,
-                   interpolate=false, visible=p.show_heatmap)
-    for (i,child) in enumerate(p.plots)
-        p.context[].picks[child] = (p,i)
-    end
-end

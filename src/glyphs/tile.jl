@@ -1,3 +1,8 @@
+"""A rectangle filling the entire cell in data coordinates."""
+struct Tile end
+
+defaults(::Tile) = (color=:steelblue,)
+
 # Internal comparison path used by the rectangle and pixel tests.
 force_rectangles!(p) = Makie.update!(p.attributes; allow_heatmap=false)
 
@@ -52,3 +57,33 @@ function tile_nodes!(p)
         return active, heat ? Int[] : active, heat ? active : Int[]
     end
 end
+
+function tile_plot!(p)
+    tile_nodes!(p)
+    # Resolve user colors before registering a child so invalid layers leave no subscriptions.
+    p.marker_colors[]
+    attrs = (; Makie.generic_plot_attributes(p)..., colormap=p.fill_map,
+             colorrange=p.marker_colorrange, colorscale=identity,
+             lowclip=p.fill_low, highclip=p.fill_high, nan_color=p.nan_color)
+    Makie.scatter!(p, p.positions; attrs..., marker=Makie.Rect,
+                   markerspace=:data, markersize=p.diameters,
+                   color=p.marker_colors, strokewidth=0,
+                   visible=p.show_rectangles)
+    # GL rejects zero-size textures even on hidden plots. Keep the logical batch empty.
+    map!(p, [:heat_x,:heat_y,:heat_z], [:texture_x,:texture_y,:texture_z]) do x,y,z
+        isempty(z) ? ([0.,1.], [0.,1.], fill(zero(eltype(z)),1,1)) : (x,y,z)
+    end
+    Makie.heatmap!(p, p.texture_x, p.texture_y, p.texture_z; attrs...,
+                   interpolate=false, visible=p.show_heatmap)
+    for (i,child) in enumerate(p.plots)
+        p.context[].picks[child] = (p,i)
+    end
+end
+
+# Only legend cells use a Pen. Matrix tiles use the heatmap or rectangle path above.
+function draw!(pen, ::Tile, params)
+    Makie.scatter!(pen, 0, 0; marker=Makie.Rect, markersize=pen.cw, color=params.color)
+end
+
+legend_channel(::Tile, ::Val{:swatches}) = :color
+preset_error(::Val{:swatches}, rule) = continuous(rule) ? "preset swatches requires Levels or Bins" : nothing

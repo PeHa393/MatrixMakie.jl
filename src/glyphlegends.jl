@@ -120,8 +120,8 @@ function legend_channels(p, spec::NamedTuple; refresh=false)
         refresh && return NamedTuple[]
         throw(ArgumentError("channel is not mapped from $(spec.source)"))
     end
-    if refresh && (continuous(rule) ? spec.preset === :swatches :
-                   spec.preset === :size_range || !isnothing(spec.nsamples))
+    if refresh && (!isnothing(preset_error(Val(spec.preset), rule)) ||
+                   (!continuous(rule) && !isnothing(spec.nsamples)))
         return NamedTuple[]
     end
     if continuous(rule)
@@ -184,15 +184,11 @@ function legend_entries(p, spec, inputs, side)
         params = cell_parameters(channels, style, p.substitute[], p.glyph[])
         isnothing(params) && continue
         pen = legend_pen(side, side; pathmode=p.pathmode[])
-        if p.glyph[] isa Tile
-            Makie.scatter!(pen, 0, 0; marker=Makie.Rect, markersize=side, color=params.color)
-        else
-            try
-                draw!(pen, p.glyph[], params)
-            catch err
-                err isa UndefKeywordError && isempty(channels) || rethrow()
-                throw(ArgumentError("missing $(err.var) for legend glyph, provide samples, cells or raw values"))
-            end
+        try
+            draw!(pen, p.glyph[], params)
+        catch err
+            err isa UndefKeywordError && isempty(channels) || rethrow()
+            throw(ArgumentError("missing $(err.var) for legend glyph, provide samples, cells or raw values"))
         end
         commands = map(pen.batches) do b
             fill = (p.marker_colorrange[], p.fill_map[], p.fill_low[], p.fill_high[])
@@ -220,10 +216,7 @@ function place_entry!(ax, entry, x, y)
     return nothing
 end
 
-function bubble_span(entry)
-    batch, _ = only(entry.commands)
-    return only(batch.bounds).widths[1]
-end
+legend_spans(::Val, entries, side) = fill(side, length(entries))
 
 function arrange_entries!(view)
     ax, side, entries = view.axis, view.cellsize, view.entries
@@ -262,8 +255,8 @@ function arrange_entries!(view)
 
     along = vertical ? 2 : 1
     across = 3 - along
-    compact = view.spec isa NamedTuple && view.spec.preset === :size_range
-    spans = compact ? bubble_span.(entries) : fill(side,n)
+    preset = view.spec isa NamedTuple ? view.spec.preset : nothing
+    spans = legend_spans(Val(preset), entries, side)
     breadth = max(side, maximum(spans))
     offsets = spans ./ 2
     labelcenters = Float64[]

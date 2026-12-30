@@ -2,7 +2,7 @@
 
 ## 总目标
 
-开发一个专门服务于矩阵可视化的 Julia Makie 包。用户可以把矩阵元素映射为热图色块、气泡、扇形、柱形、棒棒糖、误差棒或文字，也可以用少量局部绘图命令组合自定义图元。包负责定位、尺寸换算、掩膜、批量绘制和响应式更新。
+开发一个专门服务于矩阵可视化的 Julia Makie 包。用户可以把矩阵元素映射为热图色块、气泡、标记、文字、扇形、柱形、棒棒糖或仪表盘，也可以用少量局部绘图命令组合误差棒等自定义图元。包负责定位、尺寸换算、掩膜、批量绘制和响应式更新。
 
 - 支持方阵、矩形矩阵、稀疏矩阵，以及数值、区间、类别和实体关系等数据。允许多个同尺寸数据层共享命名行列元数据、标签、权重和排序。
 - 支持非等宽行列、自定义排序、分块与间隙。三角、带状、块状、稀疏和自定义掩膜可以组合，并可在同一布局上叠加多个图层。
@@ -40,6 +40,16 @@ L2 布局 + L5 拾取索引 → M3 坐标轴与交互
 | [M1 图例](notebooks/reference/M1-图例.md) | 复用映射尺度和图元生成图例，说明数据取值与视觉参数的对应关系。 |
 | [M2 样式](notebooks/reference/M2-样式.md) | 管理图元、网格、图例与坐标轴的默认外观，以及显式参数的优先级。 |
 | [M3 坐标轴与交互](notebooks/reference/M3-坐标轴与交互.md) | 用布局坐标对齐刻度和外部图表，并从鼠标位置或拾取结果找回矩阵元素。 |
+
+### 内置图元与图例维护
+
+[src/MatrixMakie.jl](src/MatrixMakie.jl) 统一导入、导出并显式加载文件。所有图元都在同一个 `MatrixMakie` 模块内。[src/glyphs/](src/glyphs/) 按图元分文件，[src/glyphs.jl](src/glyphs.jl) 放局部长度单位、`resolve`、共享圆弧构造和函数图元入口。
+
+- **改一种图元**　从 [L4 图元索引](notebooks/reference/L4-图元.md#5-内置图元与通用-marker) 找到对应文件。类型与 docstring、`defaults`、专属辅助函数、`draw!` 和 [M1 预设规则](notebooks/reference/M1-图例.md#94-单通道图元预设) 放在一起。用 `legend_channel` 指定预设解释的通道。柱形和棒棒糖共用 [signed.jl](src/glyphs/signed.jl) 的方向换算、基线和跨零取样。
+- **改通用行为**　[encoding.jl](src/encoding.jl) 负责通道校验、样式合并和参数求值。[batches.jl](src/batches.jl) 与 [paths.jl](src/paths.jl) 负责 `Pen`、合批和路径处理。[legend.jl](src/legend.jl) 管理图例入口、通用取样和颜色条，[glyphlegends.jl](src/glyphlegends.jl) 负责图例样本、排列和更新。图例用自己的 `Pen` 复用 `draw!`。[Tile](src/glyphs/tile.jl) 在矩阵中走热图或矩形路径，在图例中画方块。
+- **新增内置图元**　在 `src/glyphs/` 新建小写文件，在包入口登记 `include`、导出和内部联合类型 `BuiltinGlyph`。先加载依赖，全部类型定义后再声明联合类型。同步检查[图元测试](test/builtin_glyphs.jl)、[预设测试](test/legend_presets.jl)和[两份图鉴](docs/README.md#维护图元与图例图鉴)。包外函数图元无需登记。
+
+只调整组织结构时，保持公开接口、默认值、参数优先级、绘制顺序、拾取和响应式更新行为。涉及绘制或预设迁移时，先留存原图，再用相同环境重跑文档绘图和完整测试。具体命令与对图方法见[拆分计划与验收记录](notebooks/plan/L4-M1-内置图元按文件拆分实施计划.md)。
 
 ### 行列元数据
 

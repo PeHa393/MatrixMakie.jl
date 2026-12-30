@@ -11,21 +11,6 @@ function fields_of(attrs)
     return (; (k => Makie.to_value(attrs[k]) for k in keys(attrs))...)
 end
 
-defaults(::Bubble) = (size=0.8, color=:steelblue, strokecolor=:black, strokewidth=0)
-defaults(m::Marker) = (; defaults(Bubble())..., marker=m.shape, rotation=0)
-defaults(::NumberGlyph) = (text="", fontsize=14, align=(:center, :center), color=:black)
-defaults(::Tile) = (color=:steelblue,)
-defaults(::Sector) = (fraction=1.0, radius=0.4, startangle=π/2, clockwise=true,
-                      color=:steelblue, strokecolor=Makie.automatic, strokewidth=1)
-defaults(::Bar) = (direction=:y, height=0.4, width=0.6, color=:steelblue,
-                   strokecolor=:black, strokewidth=0, baselinecolor=:gray45,
-                   baselinewidth=1, baselinelength=0.86, baselinestyle=:solid)
-defaults(::Lollipop) = (direction=:y, height=0.4, dotsize=0.14, marker=Makie.Circle,
-                        color=:steelblue, linecolor=Makie.automatic, linewidth=2,
-                        strokecolor=:black, strokewidth=0, baselinecolor=:gray45,
-                        baselinewidth=1, baselinelength=0.43, baselinestyle=:dash)
-defaults(::Dial) = (angle=π/2, radius=0.4, startangle=0, endangle=π, arccolor=:gray65,
-                    arcwidth=1.5, needleratio=0.85, color=:steelblue4, linewidth=2.5, dotsize=0.09)
 defaults(glyph) = (;)
 
 function check_channels(glyph, channels)

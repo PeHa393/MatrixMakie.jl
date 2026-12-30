@@ -776,7 +776,7 @@ for cell in selected_cells
 end
 ```
 
-以上为逐格路径的伪代码。`pen` 对应当前格子，省略其构造。`encode_cell` 和 `resolve_missing` 表示内部职责，用户仍通过 `encode` 和 `style` 配置图层。图例复现与内置批量路径遵循同一套参数规则。
+以上为逐格路径的伪代码。`pen` 对应当前格子，省略其构造。`encode_cell` 和 `resolve_missing` 表示内部职责，用户仍通过 `encode` 和 `style` 配置图层。[encoding.jl](../../src/encoding.jl) 中的 `encode_cells` 计算显式通道，`cell_parameters` 处理缺失和样式合并。矩阵与图例都调用 `cell_parameters`，图元支持的字段和默认值见[各图元文件](L4-图元.md#5-内置图元与通用-marker)。
 
 避免在逐格循环中重复解析主题、计算值域、排序或执行整行整列统计。常量参数可复用，无需预先为整个矩阵构造参数数组。
 

@@ -104,6 +104,9 @@ function legend_options(::Nothing; vertical=true, labelmode=:all, labelposition=
     return (; vertical, labelmode, labelposition, gap, labelgap)
 end
 
+preset_count(::Val) = 3
+preset_ticks(preset, a, b) = collect(range(a, b; length=preset_count(preset)))
+
 function tick_values(rule, limits, group, values, labels; glyph=false, nsamples=nothing,
                      preset=nothing, refresh=false)
     check_sampling(values, nsamples)
@@ -116,7 +119,7 @@ function tick_values(rule, limits, group, values, labels; glyph=false, nsamples=
             isnothing(values) || throw(ArgumentError("specify group or use real cells for grouped values"))
             any(s -> !isnothing(domain(s)), Base.values(p.groups)) || return nothing
             lo,hi = outputrange(p)
-            n = something(nsamples, preset === :size_range ? 4 : 3)
+            n = something(nsamples, preset_count(Val(preset)))
             percent(t) = string(isinteger(t) ? Int(t) : round(t; sigdigits=5), "%")
             names = isnothing(labels) ? percent.(range(0,100; length=n)) : string.(collect(labels))
             if length(names) != n
@@ -150,11 +153,13 @@ function tick_values(rule, limits, group, values, labels; glyph=false, nsamples=
             bounds, p = limits, identity
         end
         a,b = bounds
-        count = glyph ? (preset === :size_range ? 4 : 3) : (a < 0 && b == -a ? 5 : 6)
-        n = something(nsamples, count)
-        xs = a == b ? [a] : collect(range(a,b; length=n))
-        if isnothing(nsamples) && preset === :signed && a < 0 < b
-            xs = [a,zero(a),b]
+        xs = if a == b
+            [a]
+        elseif glyph && isnothing(nsamples)
+            preset_ticks(Val(preset), a, b)
+        else
+            n = something(nsamples, a < 0 && b == -a ? 5 : 6)
+            collect(range(a, b; length=n))
         end
         isnothing(nsamples) && p isa PreparedScale && (xs = scale_ticks(p, xs))
     end
@@ -222,18 +227,13 @@ function colorbar_endpoints!(cb, gap)
     end
 end
 
-legend_channel(::Bubble, ::Val{:size_range}) = :size
-legend_channel(::Tile, ::Val{:swatches}) = :color
-legend_channel(::Marker, ::Val{:shapes}) = :marker
-legend_channel(::NumberGlyph, ::Val{:grades}) = :text
-legend_channel(::Sector, ::Val{:fractions}) = :fraction
-legend_channel(::Union{Bar,Lollipop}, ::Val{:signed}) = :height
-legend_channel(::Dial, ::Val{:angles}) = :angle
 legend_channel(glyph, ::Val{preset}) where preset =
     throw(ArgumentError("preset $preset is not available for $(typeof(glyph))"))
+preset_defaults(::Val) = (;)
+preset_error(::Val, rule) = nothing
+preset_parameter(glyph, name) = name
 
-function legend_preset(p, preset, channel; vertical=false, labelmode=preset === :size_range ? :ends : :all,
-                       gap=preset === :size_range ? 5 : 0, labelposition=nothing, labelgap=4, kwargs...)
+function legend_preset(p, preset, channel; kwargs...)
     preset isa Symbol || throw(ArgumentError("expected a legend preset name"))
     glyph = p.glyph[]
     key = legend_channel(glyph, Val(preset))
@@ -241,14 +241,16 @@ function legend_preset(p, preset, channel; vertical=false, labelmode=preset === 
     rule = legend_rule(p.rules[], key)
     rule isa PreparedChannel ||
         throw(ArgumentError("preset $preset requires a mapped $key channel, or use cells or samples"))
-    bubble = preset === :size_range
-    bubble && !continuous(rule) && throw(ArgumentError(":size_range requires continuous size"))
-    if preset === :swatches && continuous(rule)
-        throw(ArgumentError("preset $preset requires Levels or Bins"))
-    end
-    style = bubble ? (color=:black,strokewidth=0) : (;)
+    message = preset_error(Val(preset), rule)
+    isnothing(message) || throw(ArgumentError(message))
+    return preset_options(glyph, preset, key; preset_defaults(Val(preset))..., kwargs...)
+end
+
+function preset_options(glyph, preset, key; vertical=false, labelmode=:all, gap=0,
+                        labelposition=nothing, labelgap=4, kwargs...)
+    style = (;)
     for (name, v) in kwargs
-        name === :markersize && glyph isa Marker && (name = :size)
+        name = preset_parameter(glyph, name)
         name !== key && haskey(defaults(glyph),name) ||
             throw(ArgumentError("preset $preset does not accept $name"))
         style = merge(style, (;name=>v))

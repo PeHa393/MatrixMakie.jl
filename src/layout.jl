@@ -176,6 +176,8 @@ function MatrixLayout(D::MatrixData; rowperm=Makie.automatic, colperm=Makie.auto
                         AxisLayout(D.rowweights, rowperm, true, D.rowdata, rowgroups, rowgap))
 end
 
+original_index(L, r, c) = L.y.perm[r] + (L.x.perm[c] - 1) * length(L.y.perm)
+
 function display_indices(L, row, col, index)
     index === :display && return row, col
     index === :original && return L.y.inverse[row], L.x.inverse[col]

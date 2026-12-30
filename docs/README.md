@@ -86,6 +86,18 @@ save("heatmap.png", fig); # hide
 - 将现有 `examples/phase*.jl` 中的绘图部分摘出来，去掉根目录环境切换、测试截图、写入验收目录等操作。静态构建用 CairoMakie。打开桌面窗口或移动鼠标的 GLMakie 代码放在普通 Markdown 的 `julia` 代码块中，并附上运行说明。
 - 主题样式见 [style.css](src/.vitepress/theme/style.css)。[config.mts](src/.vitepress/config.mts) 中的占位符由 DocumenterVitepress 替换，特别要保留 `base`、`outDir`、`nav` 和 `sidebar`。
 
+## 维护图元与图例图鉴
+
+图元的 docstring、默认参数、绘制方法和专属预设在 [src/glyphs/](../src/glyphs/) 的同一个文件里。按[L4 索引](../notebooks/reference/L4-图元.md#5-内置图元与通用-marker)找到源码，再核对对应教程。
+
+| 改动 | 教程入口 | 重建后重点检查 |
+|---|---|---|
+| 图元、默认样式或方向 | [图元选型图鉴](tutorials/builtin_glyphs.jl) | `atlas.png`、`glyphs.png`、`glyphs-horizontal.png` |
+| 预设与通道的对应关系、图例覆盖 | [预设表](tutorials/guide/legend_presets.jl)、[预设图鉴](tutorials/guide/legend_presets/gallery.jl) | `guide/legend_presets/` 下的 `gallery.png` 和 `sides.png` |
+| 气泡取样、间距与端点标注 | [气泡尺寸与端点标签](tutorials/guide/legend_presets/bubbles.jl) | 同目录的 `range.png`、`density.png`、`resample.png` |
+
+以上文件路径相对 `docs/build/.documenter/generated/`。在仓库根目录运行 `julia --project=docs docs/make.jl` 会重新执行中文页绘图，英文页引用同一批图片。需要对照前后效果时，先把基线另存到 [figure/](../notebooks/plan/figure/)，保留相对目录，再执行重建。参见[一次完整的图元与图例对照](../notebooks/plan/L4-M1-内置图元按文件拆分实施计划.md#comparison)。
+
 ## 网站字体
 
 [主题样式](src/.vitepress/theme/style.css) 用 `--vp-font-family-base` 设置正文（Allo、Inter），用 `--vp-font-family-mono` 设置代码（Space Mono、JetBrainsMono NFM）。两者都通过 `--font-zh` 显示中文（Sarasa Gothic SC、微软雅黑）。更纱黑体的 `unicode-range` 仅覆盖汉字和中日韩标点等字符，避免替换英文。

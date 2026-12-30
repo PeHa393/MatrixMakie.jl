@@ -1,0 +1,14 @@
+2026-12-30T10:57:47.0006977+08:00 PID=30572
+python -B test/builtin_glyphs_vectors.py "$images/gallery"
+directions SVG/PDF 130 editable objects, 18 dashed, images 0
+directions-solid SVG/PDF 130 editable objects, 0 dashed, images 0
+unchanged PDF objects 131
+b1 SVG/PDF 242 editable objects, 0 dashed, images 0
+b1-wide SVG/PDF 242 editable objects, 0 dashed, images 0
+b2 SVG/PDF 242 editable objects, 0 dashed, images 0
+b3 SVG/PDF 363 editable objects, 121 dashed, images 0
+c2 SVG/PDF 242 editable objects, 0 dashed, images 0
+c2-stick SVG/PDF 363 editable objects, 121 dashed, images 0
+b7-legend40 SVG/PDF 378 editable objects, 0 dashed, images 0
+b7-legend60 SVG/PDF 378 editable objects, 0 dashed, images 0
+2026-12-30T10:57:49.2863211+08:00 EXIT=0

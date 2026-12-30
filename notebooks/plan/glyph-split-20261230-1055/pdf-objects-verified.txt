@@ -1,0 +1,10 @@
+glyphs-b1-wide.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105742+08'00 D:20261230110804+08'00
+glyphs-b1.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105742+08'00 D:20261230110804+08'00
+glyphs-b2.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105743+08'00 D:20261230110804+08'00
+glyphs-b3.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105743+08'00 D:20261230110805+08'00
+glyphs-b7-legend40.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105745+08'00 D:20261230110807+08'00
+glyphs-b7-legend60.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105746+08'00 D:20261230110808+08'00
+glyphs-c2-stick.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105744+08'00 D:20261230110806+08'00
+glyphs-c2.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105744+08'00 D:20261230110806+08'00
+glyphs-directions-solid.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105741+08'00 D:20261230110803+08'00
+glyphs-directions.pdf same page instructions, text and objects after excluding creation time, compressed stream lengths and xref offsets; D:20261230105740+08'00 D:20261230110802+08'00

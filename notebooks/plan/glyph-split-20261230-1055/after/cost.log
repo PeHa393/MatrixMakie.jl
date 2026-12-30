@@ -1,0 +1,88 @@
+2026-12-30T11:08:43.2329035+08:00 PID=31988
+julia --project=. test/builtin_glyphs_cost.jl
+dir = "E:\\Julia_project\\MatrixMakie\\test\\../notebooks/plan/figure\\glyphs-cost-4829182611500"
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+Sector() 1,16,121 cells batches=[2, 2, 2]
+Bar() 1,16,121 cells batches=[2, 2, 2]
+Lollipop() 1,16,121 cells batches=[3, 3, 3]
+Dial() 1,16,121 cells batches=[3, 3, 3]
+case=correlation mode=new unique=40
+build_ms=4909.5485 bytes=815474907
+batches=2 GL unit=1.0
+prepare cold_ms=5.412 cold_bytes=4214336 median_ms=5.402200000000001 median_bytes=4214320
+GL notify+readback cold_ms=572.8115 cold_bytes=62701990 median_ms=2.3679 median_bytes=2159029
+svg cold_ms=4821.4935 cold_bytes=91734488 median_ms=4.814 median_bytes=650704
+svg bytes=94554
+pdf cold_ms=316.09549999999996 cold_bytes=27575575 median_ms=7.2615 median_bytes=497120
+pdf bytes=15759
+case=correlation mode=unit unique=40
+build_ms=16.174500000000002 bytes=6027180
+batches=2 GL unit=1.0
+prepare cold_ms=1.8568 cold_bytes=1746936 median_ms=1.7362 median_bytes=1746872
+GL notify+readback cold_ms=7.0457 cold_bytes=2564778 median_ms=2.1518 median_bytes=2159061
+svg cold_ms=9.0297 cold_bytes=683200 median_ms=4.5819 median_bytes=650560
+svg bytes=94554
+pdf cold_ms=6.4297 cold_bytes=494208 median_ms=7.1067 median_bytes=496976
+pdf bytes=15758
+case=correlation mode=bounded unique=40
+build_ms=14.788 bytes=4950555
+batches=2 GL unit=1.0
+prepare cold_ms=0.7385999999999999 cold_bytes=661824 median_ms=0.6486999999999999 median_bytes=661888
+GL notify+readback cold_ms=6.8815 cold_bytes=2564218 median_ms=2.4201 median_bytes=2158933
+svg cold_ms=5.8405000000000005 cold_bytes=683248 median_ms=4.9662 median_bytes=650752
+svg bytes=94554
+pdf cold_ms=8.101 cold_bytes=494256 median_ms=7.3549 median_bytes=497024
+pdf bytes=15759
+case=correlation mode=builtin unique=40
+build_ms=357.2435 bytes=44945342
+batches=2 GL unit=1.0
+prepare cold_ms=0.7836 cold_bytes=668087 median_ms=0.6566000000000001 median_bytes=668119
+GL notify+readback cold_ms=71.1647 cold_bytes=4357542 median_ms=2.1014 median_bytes=2158885
+svg cold_ms=9.2049 cold_bytes=683248 median_ms=4.5821000000000005 median_bytes=650608
+svg bytes=94554
+pdf cold_ms=6.455299999999999 cold_bytes=494256 median_ms=7.138 median_bytes=497024
+pdf bytes=15759
+case=continuous mode=new unique=121
+build_ms=19.523 bytes=8578732
+batches=2 GL unit=1.0
+prepare cold_ms=4.5375 cold_bytes=4298344 median_ms=4.7472 median_bytes=4298248
+GL notify+readback cold_ms=31.369300000000003 cold_bytes=2523359 median_ms=20.5003 median_bytes=2118746
+svg cold_ms=69.8718 cold_bytes=679856 median_ms=4.6711 median_bytes=647216
+svg bytes=91623
+pdf cold_ms=7.6077 cold_bytes=494192 median_ms=11.987599999999999 median_bytes=496960
+pdf bytes=15139
+case=continuous mode=unit unique=121
+build_ms=17.5181 bytes=6111140
+batches=2 GL unit=1.0
+prepare cold_ms=2.4991000000000003 cold_bytes=1830816 median_ms=1.8483 median_bytes=1830816
+GL notify+readback cold_ms=7.0508999999999995 cold_bytes=2523599 median_ms=2.2064 median_bytes=2118762
+svg cold_ms=6.2212 cold_bytes=679872 median_ms=4.5784 median_bytes=647232
+svg bytes=91623
+pdf cold_ms=6.1122 cold_bytes=494208 median_ms=6.9382 median_bytes=496976
+pdf bytes=15139
+case=continuous mode=bounded unique=121
+build_ms=17.3222 bytes=6136441
+batches=2 GL unit=1.0
+prepare cold_ms=2.2655000000000003 cold_bytes=1830864 median_ms=2.1453 median_bytes=1830816
+GL notify+readback cold_ms=8.381599999999999 cold_bytes=2523551 median_ms=2.4686999999999997 median_bytes=2118682
+svg cold_ms=9.0789 cold_bytes=679904 median_ms=5.278 median_bytes=647264
+svg bytes=91623
+pdf cold_ms=7.0683 cold_bytes=494240 median_ms=7.5129 median_bytes=497008
+pdf bytes=15139
+case=continuous mode=builtin unique=121
+build_ms=18.9069 bytes=6270064
+batches=2 GL unit=1.0
+prepare cold_ms=2.1948 cold_bytes=1855861 median_ms=2.1281 median_bytes=1855909
+GL notify+readback cold_ms=43.2794 cold_bytes=2524511 median_ms=2.0647 median_bytes=2118538
+svg cold_ms=5.3961 cold_bytes=679904 median_ms=4.6726 median_bytes=647264
+svg bytes=91623
+pdf cold_ms=6.6094 cold_bytes=494240 median_ms=6.7157 median_bytes=497008
+pdf bytes=15139
+121 half arcs reuse=false cold_ms=1.4098 cold_bytes=1486983 median_ms=1.3456 median_bytes=1486967
+121 half arcs reuse=true cold_ms=0.0024 cold_bytes=5895 median_ms=0.001 median_bytes=5911
+Test Summary:                  | Pass  Total   Time
+Built-in batch counts and cost |   48     48  24.0s
+2026-12-30T11:09:12.8984283+08:00 EXIT=0

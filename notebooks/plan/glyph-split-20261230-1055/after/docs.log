@@ -1,0 +1,259 @@
+2026-12-30T11:07:09.6369239+08:00 PID=31488
+julia --project=docs docs/make.jl
+  Activating project at `E:\Julia_project\MatrixMakie\docs`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\start.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\start.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\start\first_heatmap.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\start\first_heatmap.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\bubbles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\bubbles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\layers.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\layers.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\data.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\data.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\layout.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\layout.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\grid.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\grid.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\cells.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\cells.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\marginals.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\marginals.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\updates.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\updates.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\picking.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\axes\picking.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\builtin_glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\builtin_glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\masks.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\masks.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\encoding.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\encoding.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\scales.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\scales.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\units.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\units.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\styles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\styles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\tiles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\tiles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\markers.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\markers.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\bars.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\bars.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\sectors.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\sectors.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\custom_glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\custom_glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\custom_scales.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\glyphs\custom_scales.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legends.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\placement.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legends\placement.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\colorbars.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legends\colorbars.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\channels.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legends\channels.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\samples.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legends\samples.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legend_presets.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legend_presets.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legend_presets\bubbles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legend_presets\bubbles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legend_presets\gallery.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\guide\legend_presets\gallery.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\correlation.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\correlation.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\triangles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\triangles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\correlation\staircase.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\correlation\staircase.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\correlation\significance.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\correlation\significance.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\layout.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout\blocks.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\layout\blocks.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout\annotations.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\layout\annotations.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout\trees.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\layout\trees.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\data.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data\flows.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\data\flows.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data\intervals.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\data\intervals.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data\relations.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\data\relations.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\interaction.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\interaction.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\interaction\layers.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\interaction\layers.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\interaction\picking.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\interaction\picking.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\large.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\large.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\large\sparse.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\large\sparse.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\custom.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\custom\glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\mappings.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\custom\mappings.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\legends.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\custom\legends.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\masks.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\cases\custom\masks.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\start.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\start.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\start\first_heatmap.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\start\first_heatmap.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\bubbles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\bubbles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\layers.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\layers.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\data.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\data.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\layout.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\layout.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\grid.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\grid.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\cells.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\cells.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\marginals.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\marginals.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\updates.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\updates.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\axes\picking.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\axes\picking.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\builtin_glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\builtin_glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\masks.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\masks.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\encoding.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\encoding.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\scales.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\scales.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\units.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\units.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\styles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\styles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\tiles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\tiles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\markers.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\markers.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\bars.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\bars.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\sectors.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\sectors.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\custom_glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\custom_glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\glyphs\custom_scales.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\glyphs\custom_scales.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legends.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\placement.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legends\placement.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\colorbars.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legends\colorbars.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\channels.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legends\channels.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legends\samples.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legends\samples.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legend_presets.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legend_presets.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legend_presets\bubbles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legend_presets\bubbles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\guide\legend_presets\gallery.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\guide\legend_presets\gallery.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\correlation.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\correlation.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\triangles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\triangles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\correlation\staircase.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\correlation\staircase.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\correlation\significance.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\correlation\significance.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\layout.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout\blocks.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\layout\blocks.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout\annotations.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\layout\annotations.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\layout\trees.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\layout\trees.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\data.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data\flows.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\data\flows.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data\intervals.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\data\intervals.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\data\relations.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\data\relations.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\interaction.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\interaction.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\interaction\layers.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\interaction\layers.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\interaction\picking.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\interaction\picking.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\large.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\large.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\large\sparse.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\large\sparse.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\custom.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\custom\glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\mappings.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\custom\mappings.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\legends.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\custom\legends.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\cases\custom\masks.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\cases\custom\masks.md`
+[ Info: SetupBuildDirectory: setting up build directory.
+[ Info: Doctest: running doctests.
+[ Info: ExpandTemplates: expanding markdown templates.
+[ Info: CrossReferences: building cross-references.
+[ Info: CheckDocument: running document checks.
+[ Info: Populate: populating indices.
+[ Info: RenderDocument: rendering document.
+[ Info: DocumenterVitepress: rendering MarkdownVitepress pages.
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\AuthorBadge.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\Authors.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\CitationPreview.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\SidebarDrawerToggle.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\VersionPicker.vue
+[ Info: Bases that will be built: [""]
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/mathjax-plugin.ts` file. Substituting in the default file.
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/julia-repl-transformer.ts` file. Substituting in the default file.
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/theme\docstrings.css` file. Substituting in the default file.
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/theme\overrides.css` file. Substituting in the default file.
+[ Info: Base is "" and ENV["CI"] is not set so this is a local build. Not adding any additional base prefix based on the repository or deploy url and instead using absolute path "/" to facilitate serving docs locally.
+┌ Info: DocumenterVitepress: did not build Vitepress site because `build_vitepress` was set to `false`.
+│ You can view it yourself by running the following in the `docs` folder:
+│ ```
+│ npm run docs:dev
+│ ```
+│ and if you haven't run `npm` in this repo before, install all packages by running `npm install`.
+│ 
+└ All emitted markdown can be found in `E:\Julia_project\MatrixMakie\docs\build\.documenter`.
+2026-12-30T11:10:38.7317330+08:00 EXIT=0

@@ -1,62 +1,79 @@
-# MatrixMakie
+> [!WARNING]
+> 当前版本为测试版，后续更新可能引入不可预见的破坏性改动。
 
-在 Makie 的原生 `Axis` 上绘制矩阵。默认显示热图，也可以在同一布局上叠加气泡、符号、文字和自定义图元。缩放、平移或更新数据时，图例和拾取结果跟随图层更新。
+# MatrixMakie.jl
 
-## 从一张气泡图开始
+[![Build Status](https://github.com/Peter/MatrixMakie.jl/actions/workflows/CI.yml/badge.svg?branch=master)](https://github.com/Peter/MatrixMakie.jl/actions/workflows/CI.yml?query=branch%3Amaster)
 
-使用 Julia 1.13，在本仓库根目录运行 `julia --project=. -e 'using Pkg; Pkg.instantiate()'`，再用 `julia --project=.` 启动 REPL。
+MatrixMakie 是基于 Makie 的 Julia 矩阵可视化包，支持方阵、矩形矩阵和稀疏矩阵。调用 `matrixplot(A)` 就能画出热图。想在一格里展示多个变量，可以用气泡大小表示样本量，用颜色表示均值，再叠加文字标出具体数值。
+
+## 安装
+
+请使用 Julia 1.13 或更高的 1.x 版本。克隆或下载本仓库后，在包含 `Project.toml` 的仓库根目录运行以下命令。
+
+```sh
+julia --project=. -e "using Pkg; Pkg.instantiate()"
+julia --project=.
+```
+
+第一条命令安装项目依赖，包括绘制静态图片的 CairoMakie。以后在同一目录运行第二条命令即可启动 Julia。
+
+## 快速上手
+
+下面用椭圆画一个 5 × 5 的相关矩阵。蓝色椭圆向右上倾斜，表示正相关。红色椭圆向右下倾斜，表示负相关。椭圆越细长，相关性越强。
+
+<p align="center">
+  <img src="assets/ellipses.png" width="500" alt="A 到 E 的相关矩阵，椭圆越细长表示相关性越强。下方横排九个图例样本，从 −1 的红色椭圆过渡到 1 的蓝色椭圆。">
+</p>
+
+对照图例看第一行，A 与 B 的相关系数为 0.75，A 与 C 为 −0.5，A 与 D 之间的灰色圆表示相关系数为 0。在 Julia 提示符下运行以下代码即可复现这张图。
 
 ```julia
 using CairoMakie, MatrixMakie
 
-A = [2 0 6; 1 4 3]
-D = MatrixData(A; rownames=["North", "South"], colnames=["Q1", "Q2", "Q3"])
-fig, ax, p = matrixplot(D; glyph=Bubble(), mask=Nonzero(:value),
-    encode=(size=Source(:value) => Scale(sqrt; domain=(0, 6), range=(0, 0.85)),
-            color=:value => identity))
-matrixlegend(fig[1, 2], p; source=:value, title="Count")
-stars = matrixplot!(p; glyph=Marker(:star5), mask=Where(c -> c.value >= 5),
-                    encode=(size=0.35cs, color=:white))
+R = [ 1.00  0.75 -0.50  0.00  0.50
+      0.75  1.00 -0.25  0.50  0.25
+     -0.50 -0.25  1.00  0.25 -0.75
+      0.00  0.50  0.25  1.00 -0.50
+      0.50  0.25 -0.75 -0.50  1.00]
+vars = ["A", "B", "C", "D", "E"]
+D = MatrixData(R; rownames=vars, colnames=vars)
+
+diameters(r) = (0.65 + 0.5r, 0.65 - 0.5r)
+fig, ax, p = matrixplot(D;
+    glyph=Marker(Makie.Circle),
+    encode=(size=c -> diameters(c.value), rotation=π/4,
+            color=:value => Scale(domain=(-1, 1))),
+    colormap=["#C54131", "#E2E7EC", "#126090"],
+    gridvisible=true, gridwidth=1,
+    axis=(aspect=DataAspect(), xaxisposition=:top),
+    figure=(size=(500, 580),))
+hidespines!(ax)
+key = matrixlegend(fig[2, 1], p, :value;
+    values=-1:0.25:1, vertical=false, cellsize=40, gap=10)
 fig
 ```
 
-气泡面积随数值变化。零值不画气泡，也能查到原始数据。以下代码接着上例运行。
+在支持图片预览的环境中，最后一行会显示图像。在终端中可以用 `save("ellipses.png", fig)` 将矩阵和图例一起保存到当前目录。
 
-```julia
-xy = cellcenter(p, 1, 2; index=:original)
-@assert cellat(p, xy).value == 0
-A[1, 2] = 5
-notifydata!(p, :value)
-@assert cellat(stars, xy).value == 5
-fig
-```
+## 核心概念
 
-用 `save("counts.png", fig)` 保存图像。交互窗口可在新会话中改用 `GLMakie` 并调用 `display(fig)`。在 Julia 帮助模式输入 `?matrixplot` 或下列名称查看说明。
+### 网格系统
 
-## 按任务查接口
+`MatrixLayout` 决定每个格子的位置和大小。调整[行列布局](docs/tutorials/guide/axes/layout.jl)可以改变顺序、行高和列宽，也可以在分块之间留出间隙。`gridvisible=true` 沿格子边界画线。用 `matrixplot!` 在 `p` 上叠加的图层共用一套网格，可用 `matrixgrid!` 统一调整。
 
-| 任务 | 接口与约定 | 可运行示例 |
-|---|---|---|
-| 组织数据和布局 | `MatrixData` 接受单矩阵或含 `value` 的同尺寸命名矩阵组。`MatrixLayout` 按行列置换、权重、连续分组和间隙确定几何。 | [元数据](examples/phase1a_metadata.jl)、[分块](examples/phase5_blocks.jl) |
-| 建图和叠层 | `matrixplot(D)` 返回图、轴和 `MatrixPlot`。`matrixplot!(ax, D)` 在已有轴建图。`matrixplot!(p)` 共用数据，`matrixplot!(p, D2)` 只共用布局和矩阵设置并使用独立数据。可用 `Layer` 复用参数。 | [叠层](examples/phase2_layers.jl) |
-| 选择与编码 | `Upper`、`Lower`、`Diag` 用显示顺序。`Nonzero(:value)` 选择有限非零值，`Where` 接受单元格谓词。可用 `&`、`\|` 和 `!` 组合。普通掩膜不改变统计范围。 | [分区](examples/phase5_regions.jl)、[稀疏](examples/phase7_sparse.jl) |
-| 设置尺度 | `Source` 的 `scope` 可选 `:all`、`:stored`、`:nonzero`。`Scale` 支持连续、分组或共享域，`Levels` 映射类别，`Bins` 的分界值归入右档。 | [共享尺度](examples/phase6_scales.jl)、[分类](examples/phase4_symbols.jl) |
-| 图元与图例 | `Tile()`、`Bubble()`、`Marker(:rect)`、`NumberGlyph()` 或绘图函数。用 `matrixlegend` 放置颜色条或图例，`GlyphLegend` 指定原值、真实单元格或参数样本。`matrixgrid!` 调整共享网格。 | [文字与符号](examples/phase4_regions.jl)、[图例](examples/phase4_samples.jl) |
-| 比例、正负与方向 | `Sector()` 用 `fraction` 表示占比，外圈默认跟随填色。`Bar()` 和 `Lollipop()` 共用带符号的 `height` 和 `direction=:x` 或 `:y`。柱形零线为长实线，棒棒糖为短虚线。`Dial()` 用弧度 `angle` 控制指针。 | [六行对照与完整案例](examples/builtin_glyphs.jl)、[教程](docs/tutorials/builtin_glyphs.jl) |
-| 查询和拾取 | `matrixlayout(p)` 取当前布局。`cellcenter`、`cellrect`、`cellanchor` 默认用显示行列。`cellat` 接受数据坐标，`mousecell` 按鼠标位置查格子，`pickcell` 取最上层命中，空白处可返回 `nothing`。 | [交互](examples/phase5_interaction.jl) |
-| 修改或删除 | `updatedata!` 替换数据，原地改动后用 `notifydata!`。尺寸变化时一起提交所有独立绑定。`updatemeta!`、`notifymeta!` 作用于共享行列属性。`matrixvisible!` 控制整体显隐，`delete!(ax, p)` 删一层，`deletematrix!(p)` 删整组。 | [多绑定更新](examples/phase6_flow.jl) |
-| 对齐边图 | `axisvars(p, :row)` 或 `axisvars(p, :col)` 提供响应式布局。`axismeta`、`axisstat` 按显示顺序输出元数据和统计量。`marginalaxis` 链接绘图区。 | [边缘统计](examples/phase5_marginals.jl) |
+### 坐标轴
 
-## 扩展绘图与尺度
+`matrixplot` 返回图 `fig`、Makie 原生坐标轴 `ax` 和矩阵图层 `p`。行列标签默认对准格子中心。上例用 `DataAspect()` 保持横纵单位等长，用 `xaxisposition=:top` 把列名放在上方。还可以[链接边缘坐标轴](docs/tutorials/guide/axes/marginals.jl)，让行列统计图与矩阵对齐。
 
-自定义函数接收 `pen` 和编码关键字。单元格中心为局部原点。`cw`、`ch`、`cs` 分别表示投影后的宽、高、短边，`px` 表示逻辑像素。用 `MatrixMakie.resolve(x, pen, cs)` 将长度换成像素，普通数字按给定的默认单位解释。可以组合 `Makie.scatter!`、`lines!`、`linesegments!`、`poly!` 和 `text!`。见[误差棒](examples/phase6_intervals.jl)和[曲线路径](examples/phase6s_paths.jl)。
+### 图元
 
-自定义尺度扩展 `MatrixMakie.prepare`，返回可调用的尺度对象。按需提供同一模块下的 `domain`、`outputrange`、`get_ticks` 和 `get_ticklabels`。见[百分位示例](examples/phase6_flow.jl)。
+`glyph` 决定每格画什么。上例用 `Marker(Makie.Circle)` 画椭圆，`diameters(r)` 给出旋转前的宽和高，单位是格子的短边。可以在[图元图鉴](docs/tutorials/builtin_glyphs.jl)中比较八种[内置图元](notebooks/reference/L4-图元.md#5-内置图元与通用-marker)，也可以用局部坐标[自定义图元](docs/tutorials/guide/glyphs/custom_glyphs.jl)。
 
-## 运行与验证
+### 映射
 
-从根目录运行 `julia --project=. examples/phase7_viewport.jl`。静态示例将图像保存在 [notebooks/plan/figure/](notebooks/plan/figure/)。GL 交互示例需要桌面环境，`phase5_interaction.jl` 和 `phase6_interaction.jl` 会在窗口内移动鼠标。常规测试用 `julia --project=. -e 'using Pkg; Pkg.test()'`。
+`encode` 指定[数据如何变成图元参数](docs/tutorials/guide/glyphs/encoding.jl)。上例中，`c.value` 是当前格子的相关系数。它决定椭圆的宽和高，也通过 `Scale(domain=(-1, 1))` 映射到色板。所有椭圆都旋转 45°。
 
-已在线性二维轴上验证 CairoMakie 和 GLMakie。自动视口裁剪适用于可确定覆盖上界的气泡，跨格路径保留全量绘制。WGLMakie 0.13.17 仅核对了[统一描边宽度的静态气泡图](notebooks/plan/figure/d12-wgl-bubbles.png)，同一批标记的描边宽度需一致。[案例索引和运行记录](notebooks/plan/D12-项目收尾.md)列出逐项证据与限制。
+### 图例
 
-[![Build Status](https://github.com/Peter/MatrixMakie.jl/actions/workflows/CI.yml/badge.svg?branch=master)](https://github.com/Peter/MatrixMakie.jl/actions/workflows/CI.yml?query=branch%3Amaster)
+`matrixlegend` 复用图层 `p` 的映射，为 `values` 中的每个相关系数计算椭圆的形状和颜色。`fig[2, 1]` 把图例放在矩阵下方，`vertical=false` 让九个样本横向排列。只想说明大小、形状或角度时，可以选用[图例预设](docs/tutorials/guide/legend_presets/gallery.jl)。

@@ -1,0 +1,34 @@
+2026-12-30T11:07:39.5022485+08:00 PID=31988
+julia --project=. examples/builtin_glyphs.jl "$images/gallery"
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-directions.png figure=(909, 514) viewport=GeometryBasics.HyperRectangle{2, Int64}([148, 20], [741, 447]) bytes=101035
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-directions.svg figure=(909, 514) viewport=GeometryBasics.HyperRectangle{2, Int64}([148, 20], [741, 447]) bytes=71597
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-directions.pdf figure=(909, 514) viewport=GeometryBasics.HyperRectangle{2, Int64}([148, 20], [741, 447]) bytes=19082
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-directions-solid.png figure=(909, 514) viewport=GeometryBasics.HyperRectangle{2, Int64}([148, 20], [741, 447]) bytes=97722
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-directions-solid.svg figure=(909, 514) viewport=GeometryBasics.HyperRectangle{2, Int64}([148, 20], [741, 447]) bytes=71183
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-directions-solid.pdf figure=(909, 514) viewport=GeometryBasics.HyperRectangle{2, Int64}([148, 20], [741, 447]) bytes=19027
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b1.png figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=362276
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b1.svg figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=182557
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b1.pdf figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=22620
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b1-wide.png figure=(1044, 680) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) bytes=291881
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b1-wide.svg figure=(1044, 680) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) bytes=188308
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b1-wide.pdf figure=(1044, 680) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) bytes=22997
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b2.png figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=80382
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b2.svg figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=140537
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b2.pdf figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=9759
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b3.png figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=127732
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b3.svg figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=172986
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b3.pdf figure=(758, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) bytes=13165
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-c2.png figure=(720, 556) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) bytes=71543
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-c2.svg figure=(720, 556) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) bytes=138263
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-c2.pdf figure=(720, 556) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) bytes=9851
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-c2-stick.png figure=(720, 556) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) bytes=97835
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-c2-stick.svg figure=(720, 556) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) bytes=177513
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-c2-stick.pdf figure=(720, 556) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) bytes=13659
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b7-legend40.png figure=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 55], [660, 660]) bytes=318100
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b7-legend40.svg figure=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 55], [660, 660]) bytes=189213
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b7-legend40.pdf figure=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 55], [660, 660]) bytes=15895
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b7-legend60.png figure=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) bytes=320818
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b7-legend60.svg figure=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) bytes=190918
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\glyph-split-20261230-1055\after/gallery\glyphs-b7-legend60.pdf figure=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) bytes=16021
+2026-12-30T11:08:08.5752859+08:00 EXIT=0

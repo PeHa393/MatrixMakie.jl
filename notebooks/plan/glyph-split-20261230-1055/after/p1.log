@@ -1,0 +1,29 @@
+2026-12-30T11:04:40.3428788+08:00 PID=28160
+julia --check-bounds=yes --project=. test/builtin_glyphs.jl
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-78f5-d7e13c700483 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                                | Pass  Total  Time
+Built-in constructors, defaults and channels |   56     56  1.0s
+Test Summary:                           | Pass  Total  Time
+Mixed continuous colors and line styles |    6      6  6.4s
+Test Summary:                                  | Pass  Total  Time
+Projected signed axes, zero and explicit units |  110    110  1.1s
+Test Summary:                           | Pass  Total  Time
+Circular paths and independent outlines |  129    129  0.4s
+Test Summary:                               | Pass  Total   Time
+Layers, styles, mappings and legend samples |   63     63  12.0s
+Test Summary:                                                      | Pass  Total  Time
+Concrete auxiliaries, automatic colors, independent stroke palette |   64     64  8.4s
+Test Summary:                                             | Pass  Total  Time
+Weighted axes, updates, callbacks and recoverable batches |   61     61  7.2s
+Test Summary:                    | Pass  Total  Time
+Sector gaps, zoom and path modes |   14     14  2.3s
+Test Summary:                    | Pass  Total  Time
+Exact, bounded sector path reuse |  126    126  0.1s
+2026-12-30T11:06:02.4815648+08:00 EXIT=0
