@@ -1,8 +1,0 @@
-docs\tutorials\guide\legends.jl 2 heading pairs 1 plots
-docs\tutorials\guide\legends\channels.jl 5 heading pairs 5 plots
-docs\tutorials\guide\legends\colorbars.jl 6 heading pairs 4 plots
-docs\tutorials\guide\legends\placement.jl 5 heading pairs 3 plots
-docs\tutorials\guide\legends\samples.jl 7 heading pairs 6 plots
-docs\tutorials\guide\legend_presets.jl 2 heading pairs 1 plots
-docs\tutorials\guide\legend_presets\bubbles.jl 4 heading pairs 3 plots
-docs\tutorials\guide\legend_presets\gallery.jl 4 heading pairs 2 plots

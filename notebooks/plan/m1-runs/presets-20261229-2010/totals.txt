@@ -1,4 +1,0 @@
-bounds groups=130 passed=26007 total=26007 exit=0
-bounds2 groups=130 passed=26007 total=26007 exit=0
-pkg2 groups=130 passed=26007 total=26007 exit=0
-weather2 groups=1 passed=52 total=52 exit=0

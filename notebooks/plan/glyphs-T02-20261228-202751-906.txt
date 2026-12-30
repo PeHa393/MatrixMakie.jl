@@ -1,6 +1,0 @@
-2026-12-28T20:27:51.9103060+08:00 PID=35676 E:\Julia_project\MatrixMakie
-Test Summary:                                | Pass  Total  Time
-Built-in constructors, defaults and channels |   56     56  0.9s
-Test Summary:                           | Pass  Total  Time
-Mixed continuous colors and line styles |    6      6  5.9s
-2026-12-28T20:28:18.3001806+08:00 exit 0

@@ -1,7 +1,0 @@
-P2-T01/T02   p3-final/column.png, p3-final/compass.png
-默认纵列气泡从上到下依次放大，右侧标签顺序为 1、4、9。空心环、双层雨滴和扇形可辨。四向与八向箭头尖端向外，圆和中心十字同心。p2.log 中的失败来自对命名元组字段顺序的假设，按字段值核验后通过。
-P4-T01/T02   p4-cairo/wind-16.png, wind-19.png, wind-restored.png, wind-reordered.png
-颜色条右侧的三个图例各自独立。阵风与雨滴符号左对齐，横虚线不与曲线图例相交。两个阈值下主图橙环分别为 6 和 1 个，恢复后与初始图一致。重排后 East Pier 位于首行，第八列有蓝滴无环，14 时曲线点低于 16。上下时间范围一致。
-weather-preview.log 所用断言混淆原始与显示行。改查显示 (1,8) 并分别验证原始索引后通过。weather-layout 的 19 虚线与图例过近，已将曲线纵轴上限调至 24。
-P4-T02   p4-gl-replay/gl-19.png, p4-gl-replay.log
-GL 窗口中滑块、说明文字、阵风图例和水平虚线均为 19，East Pier 的 14 时蓝滴与箭头保留。p4-gl.log 首轮模拟定位受每帧真实鼠标轮询干扰。gl_injected.jl 只在本次测试窗口断开系统指针轮询，以 Makie 鼠标事件驱动教程，拾取使用 GL 原生帧缓冲。没有操作物理鼠标。

@@ -1,8 +1,0 @@
-2026-12-28T16:22:05.9912420+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase2_layers.jl
-  Activating project at `E:\Julia_project\MatrixMakie`
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-01-star.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-02-threshold.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-03-after-delete.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-04-rejected.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-05-resized.png
-2026-12-28T16:22:35.5423744+08:00 exit 0

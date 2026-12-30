@@ -1,4 +1,0 @@
-2026-12-28T16:47:31.1340456+08:00 pid=28644 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/public_api.jl
-Test Summary:             | Pass  Total   Time
-D12 Public API and README |   59     59  19.1s
-2026-12-28T16:47:55.7640498+08:00 exit 0

@@ -1,9 +1,0 @@
-2026-12-28T16:47:44.2858181+08:00 pid=34932 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase6_scales.jl
-  Activating project at `E:\Julia_project\MatrixMakie`
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-groups.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-before.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-added.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-deleted.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke-updated.png
-2026-12-28T16:48:16.2309032+08:00 exit 0

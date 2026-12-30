@@ -1,7 +1,0 @@
-Verified 112 file hashes
-warning: in the working copy of 'Project.toml', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'src/MatrixMakie.jl', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of 'test/runtests.jl', LF will be replaced by CRLF the next time Git touches it
-git diff --check exit 0
-git status --short --branch --untracked-files=all exit 0

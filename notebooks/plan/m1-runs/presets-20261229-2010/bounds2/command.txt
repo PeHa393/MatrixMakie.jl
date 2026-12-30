@@ -1,1 +1,0 @@
-julia --check-bounds=yes --project=. test/runtests.jl

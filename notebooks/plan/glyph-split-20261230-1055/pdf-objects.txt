@@ -1,3 +1,0 @@
-glyphs-b1-wide.pdf same page instructions, text and objects after excluding creation time, object stream length and xref offsets; D:20261230105742+08'00 D:20261230110804+08'00
-glyphs-b1.pdf same page instructions, text and objects after excluding creation time, object stream length and xref offsets; D:20261230105742+08'00 D:20261230110804+08'00
-glyphs-b2.pdf same page instructions, text and objects after excluding creation time, object stream length and xref offsets; D:20261230105743+08'00 D:20261230110804+08'00

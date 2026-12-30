@@ -1,2 +1,0 @@
-julia --project=. docs/tutorials/cases/interaction/picking.jl
-EXIT=0

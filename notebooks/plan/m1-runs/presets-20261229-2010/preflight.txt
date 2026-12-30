@@ -1,3 +1,0 @@
-julia --version 0
-versions exit 0
-Original sandbox julia --version failed to launch (WindowsApps, no valid exit). First line of preflight.txt reflects prior git command, not Julia.

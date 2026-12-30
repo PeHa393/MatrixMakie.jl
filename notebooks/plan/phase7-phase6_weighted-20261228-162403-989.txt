@@ -1,7 +1,0 @@
-2026-12-28T16:24:03.9891756+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase6_weighted.jl
-  Activating project at `E:\Julia_project\MatrixMakie`
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-wide.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-wide-14264164842800.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-tall.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-tall-14264956414800.png
-2026-12-28T16:24:28.0939847+08:00 exit 0

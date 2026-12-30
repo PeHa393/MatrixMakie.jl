@@ -1,1 +1,0 @@
-julia --check-bounds=yes --project=. test/legend_presets.jl

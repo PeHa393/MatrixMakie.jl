@@ -1,5 +1,0 @@
-2026-12-28T16:54:07.6468404+08:00 pid=32656 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase6_dial.jl
-  Activating project at `E:\Julia_project\MatrixMakie`
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7.png
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7-legend60.png
-2026-12-28T16:54:34.8952090+08:00 exit 0

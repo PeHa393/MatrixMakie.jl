@@ -1,9 +1,0 @@
-2026-12-30T11:07:35.0789527+08:00 PID=31988
-julia --project=docs -e 'using CairoMakie, MatrixMakie, Documenter, DocumenterVitepress; @show VERSION pathof(MatrixMakie) pkgversion(Makie) pkgversion(CairoMakie) pkgversion(Documenter) pkgversion(DocumenterVitepress); @assert realpath(pathof(MatrixMakie)) == realpath("src/MatrixMakie.jl")'
-VERSION = v"1.13.5"
-pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
-pkgversion(Makie) = v"0.24.17"
-pkgversion(CairoMakie) = v"0.15.17"
-pkgversion(Documenter) = v"1.20.0"
-pkgversion(DocumenterVitepress) = v"0.3.10"
-2026-12-30T11:07:39.4985203+08:00 EXIT=0

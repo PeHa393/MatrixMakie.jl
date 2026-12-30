@@ -1,9 +1,0 @@
-
-> docs:dev
-> vitepress dev build/.documenter --host 127.0.0.1 --port 5173 --strictPort
-
-
-  vitepress v1.6.4
-
-  ➜  Local:   http://127.0.0.1:5173/
-  ➜  press h to show help

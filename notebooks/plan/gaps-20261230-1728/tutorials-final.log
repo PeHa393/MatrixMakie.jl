@@ -1,6 +1,0 @@
-Running layout
-(before = [0.5, 0.5, 1.0, 0.5, 1.0, 0.0], after = [0.5, 1.0, 0.0, 0.5, 1.0, 0.0], rows = [5, 6, 1, 8, 3, 7, 2, 4])
-Running cells
-Running grid
-Running marginals
-Running updates

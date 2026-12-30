@@ -1,9 +1,0 @@
-2026-12-28T20:17:10.6219673+08:00 PID=30740 E:\Julia_project\MatrixMakie
-VERSION = v"1.13.5"
-Base.active_project() = "E:\\Julia_project\\MatrixMakie\\Project.toml"
-pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
-pkgversion(Makie) = v"0.24.17"
-pkgversion(CairoMakie) = v"0.15.17"
-pkgversion(GLMakie) = v"0.13.17"
-pkgversion(Makie.ComputePipeline) = v"0.1.9"
-2026-12-28T20:17:14.8965442+08:00 exit 0

@@ -1,4 +1,0 @@
-2026-12-28T16:55:12.4193214+08:00 pid=32656 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase4_ellipse.jl
-  Activating project at `E:\Julia_project\MatrixMakie`
-E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b5.png
-2026-12-28T16:55:39.3576648+08:00 exit 0
