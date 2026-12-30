@@ -6,6 +6,11 @@ Draw a numeric heatmap by default. An explicit glyph such as `Tile()` or
 `Bubble()` uses its own defaults unless given an encoding. A mask selects
 cells before encoding and leaves the scale domain unchanged.
 
+Use `gridvisible=true` for cell borders and `blockvisible=true` for block outlines.
+On the first layer, `blockmask=Diag` outlines diagonal blocks and `gridmask=Diag`
+selects diagonal cells for the grid. Both default to `nothing` for full coverage.
+See [`matrixblocks`](@ref) for block coordinates and [`matrixgrid!`](@ref) for updates.
+
     fig, ax, p = matrixplot([1 2 3; 4 5 6]; colormap=:viridis)
     matrixlegend(fig[1, 2], p; source=:value)
     matrixplot!(p; glyph=Marker(:star5), mask=c -> c.value == 6,
@@ -88,7 +93,19 @@ function check_layout(D, L)
     for (axis, weights, fields, topdown) in ((L.y, D.rowweights, D.rowdata, true),
                                              (L.x, D.colweights, D.coldata, false))
         length(axis.perm) == length(weights) || throw(DimensionMismatch("layout size does not match matrix"))
-        expected = AxisLayout(weights, axis.perm, topdown, fields, axis.group_source, axis.gap)
+        expected = AxisLayout(weights, axis.perm, topdown, fields, axis.group_source, gap_source(axis))
+        if !isnothing(axis.gap_rule)
+            dim = topdown ? :row : :col
+            length(axis.gap) == length(expected.gap) ||
+                throw(ArgumentError("$dim gap count does not match groups"))
+            for k in eachindex(axis.gap)
+                axis.gap[k] == expected.gap[k] ||
+                    throw(ArgumentError("$dim gap at boundary $k does not match metadata"))
+                if !isnothing(axis.gap_levels) && axis.gap_levels[k] !== expected.gap_levels[k]
+                    throw(ArgumentError("$dim gap level at boundary $k does not match metadata"))
+                end
+            end
+        end
         for key in (:inverse, :lo, :hi, :centers, :widths, :weights, :limits, :blocks, :groups, :uniform)
             isequal(getfield(axis, key), getfield(expected, key)) ||
                 throw(ArgumentError("layout $key does not match weights, groups and permutation"))
@@ -114,6 +131,8 @@ end
 function MatrixContext(ax::Makie.Axis, D::MatrixData, layout, style, grid)
     L = isnothing(layout) ? MatrixLayout(D) : layout
     isnothing(layout) || check_layout(D, L)
+    options = checked_grid(grid.options)
+    grid.options = merge(options, (blockmask=checked_blockmask(L, options.blockmask),))
     graph = Makie.ComputeGraph()
     Makie.add_input!(graph, :geometry, L)
     Makie.add_input!(graph, :shared, Dict{Symbol,NamedTuple}())
@@ -409,6 +428,13 @@ Return the current shared layout of a live layer. Query it again after changes t
 weights, groups or ordering. Use `cellcenter(p, i, j; index=:original)` to locate a data entry.
 """
 matrixlayout(p::MatrixPlot) = matrix_context(p).graph.geometry[]
+rowblocks(p::MatrixPlot) = rowblocks(matrixlayout(p))
+colblocks(p::MatrixPlot) = colblocks(matrixlayout(p))
+matrixblocks(p::MatrixPlot) = matrixblocks(matrixlayout(p))
+rowgaps(p::MatrixPlot) = rowgaps(matrixlayout(p))
+colgaps(p::MatrixPlot) = colgaps(matrixlayout(p))
+gapat(p::MatrixPlot, xy) = gapat(matrixlayout(p), xy)
+gapat(p::MatrixPlot, x::Real, y::Real) = gapat(matrixlayout(p), x, y)
 
 function Makie.data_limits(p::MatrixPlot)
     L = p.geometry[]

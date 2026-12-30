@@ -84,6 +84,63 @@ save("changed.png", fig); # hide
 # `updatemeta!` 可在同一次调用里改两侧的已有字段、标签和权重来源，省略项保留。建图后两侧的字段名集合固定。原地修改直接传入的标签或权重向量时，用 `notifymeta!(dots)` 通知全部共享元数据。
 #en `updatemeta!` can change existing fields, labels and weight sources on both axes in one call. Omitted settings are retained. The set of field names on each axis is fixed at creation. After editing direct label or weight vectors in place, use `notifymeta!(dots)` to notify all shared metadata.
 #
+# [条件式间隙](gaps.md)随同轴字段更新。`LevelGaps` 使用声明的字段，普通函数会在任一同轴字段更新时重算。保留 `rowgaps(p)` 快照以对照旧位置，或把 `gapvars(p, :row)` 的节点直接交给原生图形。
+#en [Conditional gaps](gaps.md) follow metadata updates. `LevelGaps` uses its declared fields. Functions rerun on any field change along that axis. Keep a `rowgaps(p)` snapshot for comparison or pass nodes from `gapvars(p, :row)` directly to native plots.
+#
+# ## 重分组前检查框选编号
+#en ## Check selected block numbers before regrouping
+#
+# 另建一个 3×4 小例。行间距用标量，排除间距向量长度不符的干扰。把三段合成一段时，第 3 行块消失。先观察拒绝，再换成按结构选框并重试。
+#en Start a separate 3×4 example. A scalar row gap rules out a vector length mismatch. Combining three runs removes row block 3. Observe the rejection, then retry with a structural selection.
+
+M = reshape(1:12, 3, 4)
+groups = [:B, :A, :A]
+example = MatrixData(M; rowdata=(group=groups, area=[2,1,3]), coldata=(group=[:Y,:X,:Y,:X],),
+                     rowweights=[1,2,1], colweights=[1.5,1,0.5,2])
+layout = MatrixLayout(example; rowperm=[3,1,2], colperm=[2,4,1,3],
+    rowgroups=:group, colgroups=:group, rowgap=0.25, colgap=0.5)
+_, _, p = matrixplot(example; layout, blockvisible=true, blockmask=[(3, 1)])
+old_blocks, old_gaps = matrixblocks(p), rowgaps(p)
+edges = gapvars(p, :row)
+@assert [b.group for b in rowblocks(p)] == [:A, :B, :A]
+@assert size(old_blocks) == (3, 2) && length(old_gaps) == 2
+xy3 = cellcenter(p, 3, 1)
+one_group = (group=fill(:A, 3),)
+rejected = try
+    updatemeta!(p; rowdata=one_group)
+    false
+catch err
+    err isa ArgumentError || rethrow()
+    true
+end
+@assert rejected && matrixlayout(p) === layout
+@assert size(matrixblocks(p)) == (3, 2) && cellat(p, xy3).value == M[2, 2]
+@assert cellat(p, cellcenter(p, 2, 1)).rowdata.group == :B
+@assert edges.rects[] == [g.rect for g in old_gaps]
+@assert matrixlayout(p).y.limits == (0, 4.5) && matrixlayout(p).x.limits == (0, 5.5)
+
+matrixgrid!(p; blockmask=Diag)
+updatemeta!(p; rowdata=one_group)
+@assert size(matrixblocks(p)) == (1, 2) && isempty(rowgaps(p))
+@assert all(node -> isempty(node[]), edges)
+@assert old_blocks[3, 1].originalrows == [2] && old_gaps[2].before.group == :B
+updatemeta!(p; rowdata=(group=groups,))
+@assert length(edges.centers[]) == 2
+deletematrix!(p)
+
+# | 操作 | 块数 | 行间隙 |
+# |---|---|---|
+# | `[(3, 1)]` 选框 | 3×2 | 2 |
+# | 合并被拒，保留原值与范围 | 3×2 | 2 |
+# | 换 `Diag` 后合并成功 | 1×2 | 0，旧快照仍有两条 |
+# | 恢复原分组 | 3×2 | 2 |
+#en | Action | Blocks | Row gaps |
+#en |---|---|---|
+#en | Select `[(3, 1)]` | 3×2 | 2 |
+#en | Merge rejected, values and limits preserved | 3×2 | 2 |
+#en | Merge succeeds with `Diag` | 1×2 | 0, snapshot retains two |
+#en | Restore groups | 3×2 | 2 |
+#
 # ## 单层属性和整体显隐
 #en ## Layer attributes and group visibility
 #
@@ -106,7 +163,8 @@ matrixvisible!(stars, true)
 #en Use [axis limits](grid.md) to zoom into the upper half. To also restrict statistics to those four samples, switch temporarily to a subset. Save the current layout and look up the original indices of the first four displayed rows. Supply the new shape for every binding, including the hidden review layer. Choose just one of `dots` and `stars`.
 
 full = matrixlayout(dots)
-keep = full.y.perm[1:4]
+keep = rowblocks(dots)[1].originalindices
+@assert keep == full.y.perm[1:4]
 subset = MatrixData((value=A[keep, :], target=T2[keep, :]);
     rowdata=(name=rows.name[keep], weight=weights[keep]),
     rownames=:name, rowweights=:weight, colnames=D.colnames)
@@ -144,8 +202,8 @@ delete!(ax, dots)
 deletematrix!(stars)
 @assert !(stars in ax.scene.plots) && !(review in ax.scene.plots) # hide
 
-# `deletematrix!` 删除这组矩阵的所有剩余图层，留下 `ax` 和无关的 Makie 图。删除后请勿再用旧图层查询、追加或更新。
-#en `deletematrix!` removes all remaining layers in the group and leaves `ax` and unrelated Makie plots in place. A deleted layer is no longer valid for queries, additions or updates.
+# `deletematrix!` 删除这组矩阵的所有剩余图层，留下 `ax` 和无关的 Makie 图。原生装饰仍由调用者管理。删除后请勿再用旧图层查询、追加或更新。
+#en `deletematrix!` removes all remaining layers in the group and leaves `ax` and unrelated Makie plots in place. You still manage native decorations. A deleted layer is no longer valid for queries, additions or updates.
 #
 # API 速查　[`updatedata!`](@ref) · [`notifydata!`](@ref) · [`updatemeta!`](@ref) · [`notifymeta!`](@ref) · [`matrixvisible!`](@ref) · [`deletematrix!`](@ref)
 #en API reference　[`updatedata!`](@ref) · [`notifydata!`](@ref) · [`updatemeta!`](@ref) · [`notifymeta!`](@ref) · [`matrixvisible!`](@ref) · [`deletematrix!`](@ref)

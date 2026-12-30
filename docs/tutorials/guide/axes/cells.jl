@@ -104,7 +104,30 @@ c = cellat(p, xy)
 @assert cellat(p, 2.75, 6.75).row == 2
 @assert cellat(p, 10.75, 8.75).col == 10
 @assert isnothing(cellat(p, 5.625, 6))
+@assert gapat(p, 5.625, 6).col.index == 1
+@assert isnothing(gapat(p, -1, 0))
 @assert isnothing(cellat(p, -1, 0))
+@assert cellat(p, 2.75, 6).value == -0.92 && isnothing(gapat(p, 2.75, 6))
+@assert isnothing(gapat(p, 5.625, 6).row)
+crossing = gapat(p, 5.625, 4.125)
+@assert crossing.row.index == crossing.col.index == 1
+@assert isnothing(cellat(p, 5.625, 4.125))
+
+# `cellat` 为空时，用 [间隙反查](gaps.md) 区分空白带与矩阵外的位置。交叉处可同时读到行、列两条带。
+#en When `cellat` returns `nothing`, use [gap lookup](gaps.md) to distinguish gaps from points outside the matrix. A crossing returns both strips.
+#
+# | 数据坐标 | 单元格 | 间隙 |
+# |---|---|---|
+# | (2.75, 6) | S1 / F10 | — |
+# | (5.625, 6) | — | 列 1 |
+# | (5.625, 4.125) | — | 行 1、列 1 |
+# | (−1, 0) | — | — |
+#en | Data coordinates | Cell | Gap |
+#en |---|---|---|
+#en | (2.75, 6) | S1 / F10 | — |
+#en | (5.625, 6) | — | Column 1 |
+#en | (5.625, 4.125) | — | Row 1 and column 1 |
+#en | (−1, 0) | — | — |
 
 # ## 数据坐标与两种像素坐标
 #en ## Data coordinates and two pixel origins
@@ -120,5 +143,5 @@ figure_xy = cellcenter(p, 3, 3; space=:figure)
 # 缩放或调整窗口后需要重新查询像素位置。`cellat` 只接收数据坐标。要按当前鼠标位置查询，直接使用 [`mousecell`](picking.md)。
 #en Query pixel positions again after zooming or resizing. `cellat` expects data coordinates. To query the current pointer position, use [`mousecell`](picking.md).
 #
-# API 速查　[`cellcenter`](@ref) · [`cellrect`](@ref) · [`cellanchor`](@ref) · [`cellat`](@ref)
-#en API reference　[`cellcenter`](@ref) · [`cellrect`](@ref) · [`cellanchor`](@ref) · [`cellat`](@ref)
+# API 速查　[`cellcenter`](@ref) · [`cellrect`](@ref) · [`cellanchor`](@ref) · [`cellat`](@ref) · [`gapat`](@ref)
+#en API reference　[`cellcenter`](@ref) · [`cellrect`](@ref) · [`cellanchor`](@ref) · [`cellat`](@ref) · [`gapat`](@ref)

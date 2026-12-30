@@ -1,0 +1,176 @@
+  Activating project at `E:\Julia_project\MatrixMakie`
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-d904-ca64f2b1556e is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                         | Pass  Total   Time
+5.2a Context grid, ticks and layering |   46     46  14.3s
+Test Summary:                               | Pass  Total  Time
+5.2b Repeated groups, gap pixels, C7 and E7 |   45     45  9.4s
+Test Summary:                                                  | Pass  Total  Time
+5.2c All six region figures, staircase edges and label updates |   42     42  9.6s
+Test Summary:                                | Pass  Total  Time
+5.2d Block coordinates and logical selection |   28     28  1.9s
+Test Summary:                                 | Pass  Total  Time
+5.2e Exact block edges, shared sides and gaps |   12     12  2.3s
+Test Summary:                                    | Pass  Total  Time
+5.2f Shared block selection, redraws and cleanup |   59     59  2.0s
+
+5.2g Candidate block indices and layout snapshots: Error During Test at E:\Julia_project\MatrixMakie\test\grid.jl:309
+  Got exception outside of a @test
+  Failed to resolve data_boundingbox:
+  [ComputeEdge] data_boundingbox = (::MapFunctionWrapper(#register_full_boundingbox!##0))((markerspace, string_boundingboxes, ), changed, cached)
+    @ unknown method location
+  [ComputeEdge] string_boundingboxes = (::MapFunctionWrapper(#register_string_boundingboxes!##0))((fast_string_boundingboxes, markerspace_positions, ), changed, cached)
+    @ unknown method location
+  [ComputeEdge] fast_string_boundingboxes = (::MapFunctionWrapper(#register_fast_string_boundingboxes!##0))((text_blocks, raw_glyph_boundingboxes, marker_offset, text_rotation, linesegments, linewidths, lineindices, ), changed, cached)
+    @ unknown method location
+  [ComputeEdge] glyphcollections, glyphindices, font_per_char, glyph_origins, glyph_extents, text_blocks, text_color, text_rotation, text_scales, text_strokewidth, text_strokecolor, linesegments, linewidths, linecolors, lineindices = #compute_glyph_collections!##0((input_text, fontsize, selected_font, align, rotation, justification, lineheight, word_wrap_width, offset, fonts, computed_color, strokecolor, strokewidth, ), changed, cached)
+    @ E:\Julia\packages\packages\Makie\XC3jV\src\basic_recipes\text.jl:343
+    with edge inputs:
+      input_text = ["乙", "甲", "丙"]
+      fontsize = 14.0f0
+      selected_font = FTFont (family = TeX Gyre Heros Makie, style = Regular)
+      align = (:right, :center)
+      rotation = 1.0 + 0.0im + 0.0jm + 0.0km
+      justification = Makie.Automatic()
+      lineheight = 1.0
+      word_wrap_width = -1
+      offset = Float32[0.0, 0.0, 0.0]
+      fonts = Attributes()
+      computed_color = RGBA{Float32}(0.0, 0.0, 0.0, 1.0)
+      strokecolor = RGBA{Float32}(0.0, 0.0, 0.0, 0.0)
+      strokewidth = 0.0f0
+  Triggered by update of:
+    alpha, strokecolor, position, colormap, colorscale, text, fonts, highclip, word_wrap_width, justification, font, align, nan_color, strokewidth, rotation, arg1, lineheight, colorrange, offset, color, fontsize or lowclip
+  Due to ERROR: Can't represent character 乙 with any fallback font nor TeX Gyre Heros Makie!
+  Stacktrace:
+      [1] error(s::String)
+        @ Base .\error.jl:44
+      [2] find_font_for_char(glyph::Char, font::FreeTypeAbstraction.FTFont)
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\utilities\texture_atlas.jl:249
+      [3] (::Makie.var"#glyph_collection##0#glyph_collection##1"{Float64})(char::Char, _font::FreeTypeAbstraction.FTFont, scale::Float32)
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\layouting\text_layouting.jl:121
+      [4] _broadcast_getindex_evalf
+        @ .\broadcast.jl:704 [inlined]
+      [5] _broadcast_getindex
+        @ .\broadcast.jl:677 [inlined]
+      [6] _getindex
+        @ .\broadcast.jl:621 [inlined]
+      [7] getindex
+        @ .\broadcast.jl:617 [inlined]
+      [8] macro expansion
+        @ .\broadcast.jl:1000 [inlined]
+      [9] macro expansion
+        @ .\simdloop.jl:77 [inlined]
+     [10] copyto!
+        @ .\broadcast.jl:999 [inlined]
+     [11] copyto!
+        @ .\broadcast.jl:952 [inlined]
+     [12] copy
+        @ .\broadcast.jl:924 [inlined]
+     [13] materialize
+        @ .\broadcast.jl:899 [inlined]
+     [14] broadcast(::Makie.var"#glyph_collection##0#glyph_collection##1"{Float64}, ::Base.Generator{String, typeof(identity)}, ::FreeTypeAbstraction.FTFont, ::Float32)
+        @ Base.Broadcast .\broadcast.jl:837
+     [15] glyph_collection(str::String, font_per_char::FreeTypeAbstraction.FTFont, fontscale_px::Float32, halign::Symbol, valign::Symbol, lineheight_factor::Float64, justification::Makie.Automatic, word_wrap_width::Int64, rotation::Quaternion{Float64})
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\layouting\text_layouting.jl:120
+     [16] glyph_collection
+        @ E:\Julia\packages\packages\Makie\XC3jV\src\layouting\text_layouting.jl:103 [inlined]
+     [17] convert_text_string!(outputs::@NamedTuple{glyphcollections::Vector{Makie.GlyphCollection}, glyphindices::Vector{UInt64}, font_per_char::Vector{FreeTypeAbstraction.FTFont}, glyph_origins::Vector{Point{3, Float32}}, glyph_extents::Vector{Makie.GlyphExtent}, text_blocks::Vector{UnitRange{Int64}}, text_color::Vector{ColorTypes.RGBA{Float32}}, text_rotation::Vector{Quaternionf}, text_scales::Vector{Vec{2, Float32}}, text_strokewidth::Vector{Float32}, text_strokecolor::Vector{ColorTypes.RGBA{Float32}}, linesegments::Vector{Point{3, Float32}}, linewidths::Vector{Float32}, linecolors::Vector{ColorTypes.RGBA{Float32}}, lineindices::Vector{Pair{Int64, Int64}}}, input_text::String, i::Int64, N::Int64, fontsize::Float32, font::FreeTypeAbstraction.FTFont, align::Tuple{Symbol, Symbol}, rotation::Quaternion{Float64}, justification::Makie.Automatic, lineheight::Float64, word_wrap_width::Int64, offset::Vec{3, Float32}, fonts::Attributes, color::ColorTypes.RGBA{Float32}, strokecolor::ColorTypes.RGBA{Float32}, strokewidth::Float32)
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\basic_recipes\text.jl:197
+     [18] (::Makie.var"#compute_glyph_collections!##0#compute_glyph_collections!##1")(::@NamedTuple{input_text::Vector{String}, fontsize::Float32, selected_font::FreeTypeAbstraction.FTFont, align::Tuple{Symbol, Symbol}, rotation::Quaternion{Float64}, justification::Makie.Automatic, lineheight::Float64, word_wrap_width::Int64, offset::Vec{3, Float32}, fonts::Attributes, computed_color::ColorTypes.RGBA{Float32}, strokecolor::ColorTypes.RGBA{Float32}, strokewidth::Float32}, changed::@NamedTuple{input_text::Bool, fontsize::Bool, selected_font::Bool, align::Bool, rotation::Bool, justification::Bool, lineheight::Bool, word_wrap_width::Bool, offset::Bool, fonts::Bool, computed_color::Bool, strokecolor::Bool, strokewidth::Bool}, cached::@NamedTuple{glyphcollections::Vector{Makie.GlyphCollection}, glyphindices::Vector{UInt64}, font_per_char::Vector{FreeTypeAbstraction.FTFont}, glyph_origins::Vector{Point{3, Float32}}, glyph_extents::Vector{Makie.GlyphExtent}, text_blocks::Vector{UnitRange{Int64}}, text_color::Vector{ColorTypes.RGBA{Float32}}, text_rotation::Vector{Quaternionf}, text_scales::Vector{Vec{2, Float32}}, text_strokewidth::Vector{Float32}, text_strokecolor::Vector{ColorTypes.RGBA{Float32}}, linesegments::Vector{Point{3, Float32}}, linewidths::Vector{Float32}, linecolors::Vector{ColorTypes.RGBA{Float32}}, lineindices::Vector{Pair{Int64, Int64}}})
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\basic_recipes\text.jl:364
+     [19] resolve!(edge::ComputePipeline.TypedEdge{@NamedTuple{input_text::Base.RefValue{Any}, fontsize::Base.RefValue{Float32}, selected_font::Base.RefValue{FreeTypeAbstraction.FTFont}, align::Base.RefValue{Any}, rotation::Base.RefValue{Quaternion{Float64}}, justification::Base.RefValue{Makie.Automatic}, lineheight::Base.RefValue{Float64}, word_wrap_width::Base.RefValue{Int64}, offset::Base.RefValue{Vec{3, Float32}}, fonts::Base.RefValue{Attributes}, computed_color::Base.RefValue{ColorTypes.RGBA{Float32}}, strokecolor::Base.RefValue{ColorTypes.RGBA{Float32}}, strokewidth::Base.RefValue{Float32}}, Tuple{Base.RefValue{Vector{Makie.GlyphCollection}}, Base.RefValue{Vector{UInt64}}, Base.RefValue{Vector{FreeTypeAbstraction.FTFont}}, Base.RefValue{Vector{Point{3, Float32}}}, Base.RefValue{Vector{Makie.GlyphExtent}}, Base.RefValue{Vector{UnitRange{Int64}}}, Base.RefValue{Vector{ColorTypes.RGBA{Float32}}}, Base.RefValue{Vector{Quaternionf}}, Base.RefValue{Vector{Vec{2, Float32}}}, Base.RefValue{Vector{Float32}}, Base.RefValue{Vector{ColorTypes.RGBA{Float32}}}, Base.RefValue{Vector{Point{3, Float32}}}, Base.RefValue{Vector{Float32}}, Base.RefValue{Vector{ColorTypes.RGBA{Float32}}}, Base.RefValue{Vector{Pair{Int64, Int64}}}}, Makie.var"#compute_glyph_collections!##0#compute_glyph_collections!##1"})
+        @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:643
+     [20] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+        @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:680
+   ┌ [21] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+   │    @ Base .\lock.jl:335
+   ├ [22] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+   │    @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+   ├ [23] _resolve!(computed::ComputePipeline.Computed)
+   │    @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+   ├ [24] foreach
+   │    @ .\abstractarray.jl:3212 [inlined]
+   ├ [25] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+   │    @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:675
+   ╰───── repeated 3 times
+     [36] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+        @ Base .\lock.jl:335
+     [37] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+        @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+     [38] _resolve!(computed::ComputePipeline.Computed)
+        @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+     [39] resolve!(computed::ComputePipeline.Computed)
+        @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:658
+     [40] getindex
+        @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:573 [inlined]
+     [41] full_boundingbox(plot::Makie.Text{Tuple{Vector{Point{2, Float32}}}}, target_space::Symbol)
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\basic_recipes\text.jl:761
+     [42] boundingbox(plot::Makie.Text{Tuple{Vector{Point{2, Float32}}}}, target_space::Symbol)
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\layouting\text_boundingbox.jl:10
+     [43] (::Makie.var"#LineAxis##6#LineAxis##7"{Base.RefValue{Any}, Observable{Tuple{Float32, Tuple{Float32, Float32}, Bool}}, Observable{Any}})(::Vector{Tuple{Any, Point{2, Float32}}}, ::Vararg{Any})
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\lineaxis.jl:312
+     [44] (::Observables.MapCallback)(value::Any)
+        @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:444
+     [45] notify
+        @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [46] update_ticklabel_node(closure_args::Tuple{Observable{Bool}, Observable{Any}, Observable{Float32}, Observable{Any}, Observable{Vector{Float64}}}, ticklabel_annotation_obs::Observable{Vector{Tuple{Any, Point{2, Float32}}}}, labelgap::Float32, flipped::Bool, tickpositions::Vector{Point{2, Float32}}, tickstrings::Vector{Any})
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\lineaxis.jl:166
+     [47] (::Observables.OnAny)(value::Any)
+        @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:428
+     [48] notify
+        @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [49] setindex!
+        @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123 [inlined]
+     [50] update_tickpos_string(closure_args::Tuple{Observable{Vector{Any}}, Observable{Vector{Point{2, Float32}}}, Observable{Vector{Float64}}, Observable{Tuple{Float32, Tuple{Float32, Float32}, Bool}}, Observable{Tuple{Float64, Float64}}}, tickvalues_labels_unfiltered::Tuple{Vector{Float64}, Vector{Any}}, reversed::Bool, scale::typeof(identity))
+        @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\lineaxis.jl:230
+     [51] (::Observables.OnAny)(value::Any)
+        @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:428
+     [52] notify
+        @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [53] setindex!(observable::Observable, val::Any)
+        @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+     [54] (::Observables.MapCallback)(value::Any)
+        @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:444
+     [55] notify
+        @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [56] setindex!(observable::Observable, val::Any)
+        @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+     [57] (::MatrixMakie.var"#install_matrix_ticks!##4#install_matrix_ticks!##5"{Base.RefValue{Any}, Observable{Any}})(value::Tuple{Vector{Float64}, Vector{String}})
+        @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:18
+     [58] on(f::Any, observable::Observables.AbstractObservable; weak::Bool, priority::Int64, update::Bool)
+        @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:376
+     [59] on
+        @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:372 [inlined]
+     [60] install_matrix_ticks!(p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, axis::@NamedTuple{})
+        @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:15
+     [61] matrixplot(data::MatrixData{@NamedTuple{value::Base.ReshapedArray{Int64, 2, UnitRange{Int64}, Tuple{}}, group::Base.ReshapedArray{Int64, 2, UnitRange{Int64}, Tuple{}}, rowdata::Matrix{Int64}}, @NamedTuple{rowdata::@NamedTuple{name::Vector{String}, group::Vector{Symbol}, importance::Vector{Int64}, area::Vector{Int64}}, coldata::@NamedTuple{name::Vector{String}, group::Vector{Symbol}}, rownames::Symbol, colnames::Symbol, rowweights::Symbol, colweights::Vector{Float64}}, @NamedTuple{rowdata::@NamedTuple{name::Vector{String}, group::Vector{Symbol}, importance::Vector{Int64}, area::Vector{Int64}}, coldata::@NamedTuple{name::Vector{String}, group::Vector{Symbol}}, rownames::Vector{String}, colnames::Vector{String}, rowweights::Vector{Int64}, colweights::Vector{Float64}}}; axis::@NamedTuple{}, figure::@NamedTuple{}, legend::Nothing, matrixticks::Bool, kwargs::@Kwargs{layout::MatrixLayout, blockmask::Vector{Tuple{Int64, Int64}}, blockvisible::Bool})
+        @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:303
+     [62] top-level scope
+        @ E:\Julia_project\MatrixMakie\test\grid.jl:310
+     [63] macro expansion
+        @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+     [64] macro expansion
+        @ E:\Julia_project\MatrixMakie\test\grid.jl:312 [inlined]
+     [65] include(mapexpr::Function, mod::Module, _path::String)
+        @ Base .\Base.jl:310
+     [66] top-level scope
+        @ E:\Julia_project\MatrixMakie\notebooks\plan\blocks-20261230-1523\probe.jl:55
+     [67] include(mod::Module, _path::String)
+        @ Base .\Base.jl:309
+     [68] exec_options(opts::Base.JLOptions)
+        @ Base .\client.jl:344
+     [69] _start()
+        @ Base .\client.jl:577
+Test Summary:                                     | Error  Total  Time
+5.2g Candidate block indices and layout snapshots |     1      1  2.0s
+RNG of the outermost testset: Random.Xoshiro(0x8a334df14605d4ff, 0x3da7e72ceba67c07, 0xf3b40e079d7ab242, 0xf18f8cc99684c859, 0xa09c23213a003ecd)
+ERROR: LoadError: Some tests did not pass: 0 passed, 0 failed, 1 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\grid.jl:309
+in expression starting at E:\Julia_project\MatrixMakie\notebooks\plan\blocks-20261230-1523\probe.jl:31

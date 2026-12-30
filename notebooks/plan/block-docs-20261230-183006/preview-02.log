@@ -1,0 +1,141 @@
+2026-12-30T18:48:59.1321588+08:00
+Edg/159.0.4402.78
+home-tree ['/', 1440, 1000, 1425, 0, 0]
+click .gallery a[href*="trees.html"] /generated/cases/layout/trees.html#多级间距与对角框
+tree-detail ['/generated/cases/layout/trees.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="axes/gaps.html"] /generated/guide/axes/gaps.html
+gaps ['/generated/guide/axes/gaps.html', 1440, 1000, 1425, 0, 0]
+click .VPNavBarTranslations a /en/generated/guide/axes/gaps.html
+guide-index ['/generated/guide.html', 1440, 1000, 1425, 0, 0]
+click .start-plots a[href*="/axes.html"] /generated/guide/axes.html
+axes-cards ['/generated/guide/axes.html', 1440, 1000, 1425, 0, 0]
+click .start-plots a[href*="/blocks.html"] /generated/guide/axes/blocks.html
+blocks ['/generated/guide/axes/blocks.html', 1440, 1000, 1425, 0, 0]
+block-groups ['/generated/guide/axes/blocks.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="layout/blocks.html"] /generated/cases/layout/blocks.html
+family ['/generated/cases/layout/blocks.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="annotations.html"] /generated/cases/layout/annotations.html
+road-counts ['/generated/cases/layout/annotations.html', 1440, 1000, 1425, 0, 0]
+click .start-plots a[href*="/gaps.html"] /generated/guide/axes/gaps.html
+gap-update ['/generated/guide/axes/gaps.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="marginals.html"] /generated/guide/axes/marginals.html
+marginals ['/generated/guide/axes/marginals.html', 1440, 1000, 1425, 0, 0]
+click a.pager-link.next /generated/guide/axes/updates.html
+updates ['/generated/guide/axes/updates.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="api.html#MatrixMakie.updatemeta"] /api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}
+api-links ['/api.html', 1440, 1000, 1425, 0, 0]
+results blockmask [["/generated/guide/axes/blocks.html", "#同一个组名可以出现两次", "#\n分块查询与条件式边框\n同一个组名可以出现两次"], ["/generated/guide/axes/grid.html", "#同一个-Diag-选中了什么", "#\n坐标轴、刻度与网格\n同一个 Diag 选中了什么"], ["/generated/cases/layout/blocks.html", "#取出-Road，只框三个对角块", "#\n非等宽矩阵、分块与条件式边框\n取出 Road，只框三个对角块"], ["/api.html", "#API-速查", "#\nAPI 速查"], ["/generated/guide/axes/grid.html", "#分别选择图元和网格", "#\n坐标轴、刻度与网格\n分别选择图元和网格"], ["/generated/guide/axes/blocks.html", "#只框两个对角块", "#\n分块查询与条件式边框\n只框两个对角块"], ["/generated/guide/axes/updates.html", "#重分组前检查框选编号", "#\n更新、显隐与删除\n重分组前检查框选编号"], ["/generated/guide/glyphs/masks.html", "#从稀疏矩阵选非零值", "#\n选择单元格\n从稀疏矩阵选非零值"], ["/generated/cases/data/relations.html", "#找出跨组的大流量慢传输", "#\n传输速率与双向图例\n找出跨组的大流量慢传输"], ["/generated/cases/layout/trees.html", "#多级间距与对角框", "#\n矩阵与外部聚类树对齐\n多级间距与对角框"], ["/generated/guide/axes/blocks.html", "#按显示顺序取回原值", "#\n分块查询与条件式边框\n按显示顺序取回原值"], ["/generated/guide/glyphs/styles.html", "#缺失色能替换什么", "#\n颜色、样式与缺失值\n缺失色能替换什么"], ["/generated/guide/axes/layers.html", "#在已有图层上叠加标记", "#\n建图与叠层\n在已有图层上叠加标记"]]
+search-blockmask ['/', 1440, 1000, 1440, 0, 0]
+landed blockmask /generated/guide/axes/blocks.html#同一个组名可以出现两次
+results LevelGaps [["/generated/guide/axes/gaps.html", "#让分隔线和文字跟随数据", "#\n块间距与间隙区域\n让分隔线和文字跟随数据"], ["/generated/cases/layout/trees.html", "#让父簇之间留出更宽的距离", "#\n矩阵与外部聚类树对齐\n让父簇之间留出更宽的距离"], ["/generated/cases/layout/trees.html", "#多级间距与对角框", "#\n矩阵与外部聚类树对齐\n多级间距与对角框"], ["/generated/guide/axes/updates.html", "#更新共享行列信息", "#\n更新、显隐与删除\n更新共享行列信息"], ["/generated/guide/axes/gaps.html", "#读出首个变化的字段", "#\n块间距与间隙区域\n读出首个变化的字段"], ["/generated/guide/glyphs/scales.html", "#分类和分箱", "#\n连续、分类与分箱尺度\n分类和分箱"], ["/generated/guide/axes/gaps.html", "#在七个行块间设置六个距离", "#\n块间距与间隙区域\n在七个行块间设置六个距离"], ["/api.html", "#API-速查", "#\nAPI 速查"]]
+search-LevelGaps ['/', 1440, 1000, 1440, 0, 0]
+landed LevelGaps /generated/guide/axes/gaps.html#让分隔线和文字跟随数据
+results gapat [["/generated/guide/axes/cells.html", "#边界和间隙归谁", "#\n单元格定位与反查\n边界和间隙归谁"], ["/generated/guide/axes/gaps.html", "#在小表中查格子、条带与交叉点", "#\n块间距与间隙区域\n在小表中查格子、条带与交叉点"], ["/generated/guide/axes/picking.html", "#准备空格、间隙和重叠标记", "#\n鼠标定位与图元拾取\n准备空格、间隙和重叠标记"], ["/generated/guide/axes/picking.html", "#结束监听", "#\n鼠标定位与图元拾取\n结束监听"], ["/generated/guide/axes/cells.html", "#数据坐标与两种像素坐标", "#\n单元格定位与反查\n数据坐标与两种像素坐标"], ["/generated/guide/axes/picking.html", "#在第三行试四个位置", "#\n鼠标定位与图元拾取\n在第三行试四个位置"], ["/generated/guide/axes/picking.html", "#在-GLMakie-窗口中点击", "#\n鼠标定位与图元拾取\n在 GLMakie 窗口中点击"], ["/generated/cases/layout/blocks.html", "#把三类指标排成连续的块", "#\n非等宽矩阵、分块与条件式边框\n把三类指标排成连续的块"], ["/generated/cases/interaction/picking.html", "#悬停时读取整格", "#\n动态阈值、鼠标查格与图元拾取\n悬停时读取整格"], ["/generated/guide/axes/gaps.html", "#让分隔线和文字跟随数据", "#\n块间距与间隙区域\n让分隔线和文字跟随数据"], ["/api.html", "#API-速查", "#\nAPI 速查"]]
+search-gapat ['/', 1440, 1000, 1440, 0, 0]
+landed gapat /generated/guide/axes/gaps.html#在小表中查格子、条带与交叉点
+results gapvars [["/generated/guide/axes/gaps.html", "#填满视口或只填矩阵", "#\n块间距与间隙区域\n填满视口或只填矩阵"], ["/generated/guide/axes/marginals.html", "#更新数据与联动缩放", "#\n边缘坐标轴与外部图表\n更新数据与联动缩放"], ["/generated/guide/axes/gaps.html", "#让分隔线和文字跟随数据", "#\n块间距与间隙区域\n让分隔线和文字跟随数据"], ["/generated/guide/axes/marginals.html", "#对齐折线和逐行密度曲线", "#\n边缘坐标轴与外部图表\n对齐折线和逐行密度曲线"], ["/generated/guide/axes/updates.html", "#更新共享行列信息", "#\n更新、显隐与删除\n更新共享行列信息"], ["/generated/guide/axes/updates.html", "#重分组前检查框选编号", "#\n更新、显隐与删除\n重分组前检查框选编号"], ["/api.html", "#API-速查", "#\nAPI 速查"]]
+search-gapvars ['/', 1440, 1000, 1440, 0, 0]
+landed gapvars /generated/guide/axes/gaps.html#填满视口或只填矩阵
+results 分块 [["/generated/guide/axes.html", "#布局、网格与坐标轴", "#\n布局、网格与坐标轴"], ["/generated/guide/axes/gaps.html", "#在七个行块间设置六个距离", "#\n块间距与间隙区域\n在七个行块间设置六个距离"], ["/generated/guide/axes/blocks.html", "#分块查询与条件式边框", "#\n分块查询与条件式边框"], ["/generated/cases/layout/blocks.html", "#非等宽矩阵、分块与条件式边框", "#\n非等宽矩阵、分块与条件式边框"], ["/generated/cases/layout.html", "#布局与对齐", "#\n布局与对齐"], ["/generated/guide/axes/blocks.html", "#从两条轴读出一个块", "#\n分块查询与条件式边框\n从两条轴读出一个块"], ["/generated/guide/axes/blocks.html", "#按显示顺序取回原值", "#\n分块查询与条件式边框\n按显示顺序取回原值"], ["/generated/guide/axes/blocks.html", "#用块边界和锚点定位", "#\n分块查询与条件式边框\n用块边界和锚点定位"], ["/generated/guide/axes/blocks.html", "#只框两个对角块", "#\n分块查询与条件式边框\n只框两个对角块"], ["/generated/guide/axes/blocks.html", "#同一个组名可以出现两次", "#\n分块查询与条件式边框\n同一个组名可以出现两次"], ["/generated/cases/layout/blocks.html", "#加宽两列，也加高对应的行", "#\n非等宽矩阵、分块与条件式边框\n加宽两列，也加高对应的行"], ["/generated/cases/layout/blocks.html", "#把三类指标排成连续的块", "#\n非等宽矩阵、分块与条件式边框\n把三类指标排成连续的块"], ["/generated/cases/layout/blocks.html", "#取出-Road，只框三个对角块", "#\n非等宽矩阵、分块与条件式边框\n取出 Road，只框三个对角块"], ["/generated/cases/layout/blocks.html", "#只标出组内的强相关", "#\n非等宽矩阵、分块与条件式边框\n只标出组内的强相关"]]
+search-分块 ['/', 1440, 1000, 1440, 0, 0]
+landed 分块 /generated/guide/axes/blocks.html#分块查询与条件式边框
+results 间隙 [["/generated/guide/axes/cells.html", "#边界和间隙归谁", "#\n单元格定位与反查\n边界和间隙归谁"], ["/generated/guide/axes/picking.html", "#在第三行试四个位置", "#\n鼠标定位与图元拾取\n在第三行试四个位置"], ["/generated/guide/axes/picking.html", "#准备空格、间隙和重叠标记", "#\n鼠标定位与图元拾取\n准备空格、间隙和重叠标记"], ["/generated/guide/axes/layout.html", "#固定间隙与当前布局", "#\n行列布局\n固定间隙与当前布局"], ["/generated/guide/axes/blocks.html", "#同一个组名可以出现两次", "#\n分块查询与条件式边框\n同一个组名可以出现两次"]]
+search-间隙 ['/', 1440, 1000, 1440, 0, 0]
+home-tree ['/en/', 1440, 1000, 1425, 0, 0]
+click .gallery a[href*="trees.html"] /en/generated/cases/layout/trees.html#Hierarchical-gaps-and-diagonal-outlines
+tree-detail ['/en/generated/cases/layout/trees.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="axes/gaps.html"] /en/generated/guide/axes/gaps.html
+gaps ['/en/generated/guide/axes/gaps.html', 1440, 1000, 1425, 0, 0]
+click .VPNavBarTranslations a /generated/guide/axes/gaps.html
+guide-index ['/en/generated/guide.html', 1440, 1000, 1425, 0, 0]
+click .start-plots a[href*="/axes.html"] /en/generated/guide/axes.html
+axes-cards ['/en/generated/guide/axes.html', 1440, 1000, 1425, 0, 0]
+click .start-plots a[href*="/blocks.html"] /en/generated/guide/axes/blocks.html
+blocks ['/en/generated/guide/axes/blocks.html', 1440, 1000, 1425, 0, 0]
+block-groups ['/en/generated/guide/axes/blocks.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="layout/blocks.html"] /en/generated/cases/layout/blocks.html
+family ['/en/generated/cases/layout/blocks.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="annotations.html"] /en/generated/cases/layout/annotations.html
+road-counts ['/en/generated/cases/layout/annotations.html', 1440, 1000, 1425, 0, 0]
+click .start-plots a[href*="/gaps.html"] /en/generated/guide/axes/gaps.html
+gap-update ['/en/generated/guide/axes/gaps.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="marginals.html"] /en/generated/guide/axes/marginals.html
+marginals ['/en/generated/guide/axes/marginals.html', 1440, 1000, 1425, 0, 0]
+click a.pager-link.next /en/generated/guide/axes/updates.html
+updates ['/en/generated/guide/axes/updates.html', 1440, 1000, 1425, 0, 0]
+click main a[href*="api.html#MatrixMakie.updatemeta"] /en/api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}
+api-links ['/en/api.html', 1440, 1000, 1425, 0, 0]
+results blockmask [["/en/generated/guide/axes/blocks.html", "#A-group-name-can-occur-twice", "#\nBlock queries and conditional outlines\nA group name can occur twice"], ["/en/generated/guide/axes/grid.html", "#What-does-Diag-select", "#\nAxes, ticks and grids\nWhat does Diag select"], ["/en/generated/cases/layout/blocks.html", "#Extract-Road-and-outline-three-diagonal-blocks", "#\nUnequal cell sizes, blocks and conditional outlines\nExtract Road and outline three diagonal blocks"], ["/en/api.html", "#API-reference", "#\nAPI reference"], ["/en/generated/guide/axes/grid.html", "#Select-glyphs-and-grid-lines-separately", "#\nAxes, ticks and grids\nSelect glyphs and grid lines separately"], ["/en/generated/guide/axes/blocks.html", "#Outline-only-the-two-diagonal-blocks", "#\nBlock queries and conditional outlines\nOutline only the two diagonal blocks"], ["/en/generated/guide/axes/updates.html", "#Check-selected-block-numbers-before-regrouping", "#\nUpdates, visibility and removal\nCheck selected block numbers before regrouping"], ["/en/generated/guide/glyphs/masks.html", "#Select-nonzero-sparse-entries", "#\nSelecting cells\nSelect nonzero sparse entries"], ["/en/generated/cases/data/relations.html", "#Find-large-slow-transfers-between-groups", "#\nTransfer rates and paired arrow legends\nFind large slow transfers between groups"], ["/en/generated/guide/axes/blocks.html", "#Retrieve-input-values-in-display-order", "#\nBlock queries and conditional outlines\nRetrieve input values in display order"]
+search-blockmask ['/en/', 1440, 1000, 1440, 0, 0]
+landed blockmask /en/generated/guide/axes/blocks.html#A-group-name-can-occur-twice
+results LevelGaps [["/en/generated/guide/axes/gaps.html", "#Keep-separators-and-labels-in-sync", "#\nBlock spacing and gap regions\nKeep separators and labels in sync"], ["/en/generated/cases/layout/trees.html", "#Widen-the-gap-between-parent-groups", "#\nAligning matrices with external dendrograms\nWiden the gap between parent groups"], ["/en/generated/guide/axes/gaps.html", "#Find-the-first-field-that-changes", "#\nBlock spacing and gap regions\nFind the first field that changes"], ["/en/generated/cases/layout/trees.html", "#Hierarchical-gaps-and-diagonal-outlines", "#\nAligning matrices with external dendrograms\nHierarchical gaps and diagonal outlines"], ["/en/generated/guide/axes/updates.html", "#Update-shared-metadata", "#\nUpdates, visibility and removal\nUpdate shared metadata"], ["/en/generated/guide/glyphs/scales.html", "#Categories-and-bins", "#\nContinuous, categorical and binned scales\nCategories and bins"], ["/en/generated/guide/axes/gaps.html", "#Set-six-distances-between-seven-row-blocks", "#\nBlock spacing and gap regions\nSet six distances between seven row blocks"], ["/en/api.html", "#API-reference", "#\nAPI reference"]]
+search-LevelGaps ['/en/', 1440, 1000, 1440, 0, 0]
+landed LevelGaps /en/generated/guide/axes/gaps.html#Keep-separators-and-labels-in-sync
+results gapat [["/en/generated/guide/axes/cells.html", "#Edges-and-gaps", "#\nCell positions and coordinate lookup\nEdges and gaps"], ["/en/generated/guide/axes/gaps.html", "#Find-cells,-strips-and-crossings-in-a-small-matrix", "#\nBlock spacing and gap regions\nFind cells, strips and crossings in a small matrix"], ["/en/generated/guide/axes/picking.html", "#Set-up-empty-cells,-a-gap-and-overlapping-markers", "#\nMouse position and glyph picking\nSet up empty cells, a gap and overlapping markers"], ["/en/generated/guide/axes/picking.html", "#Stop-listening", "#\nMouse position and glyph picking\nStop listening"], ["/en/generated/guide/axes/cells.html", "#Data-coordinates-and-two-pixel-origins", "#\nCell positions and coordinate lookup\nData coordinates and two pixel origins"], ["/en/generated/guide/axes/picking.html", "#Click-in-a-GLMakie-window", "#\nMouse position and glyph picking\nClick in a GLMakie window"], ["/en/generated/guide/axes/picking.html", "#Try-four-positions-in-the-third-row", "#\nMouse position and glyph picking\nTry four positions in the third row"], ["/en/generated/cases/interaction/picking.html", "#Read-a-cell-on-hover", "#\nDynamic thresholds, cell lookup and glyph picking\nRead a cell on hover"], ["/en/generated/cases/layout/blocks.html", "#Arrange-the-three-families-in-contiguous-blocks", "#\nUnequal cell sizes, blocks and conditional outlines\nArrange the three families in contiguous blocks"], ["/en/generated/guide/axes/gaps.html", "#Keep-separators-and-labels-in-s
+search-gapat ['/en/', 1440, 1000, 1440, 0, 0]
+landed gapat /en/generated/guide/axes/gaps.html#Find-cells,-strips-and-crossings-in-a-small-matrix
+results gapvars [["/en/generated/guide/axes/gaps.html", "#Shade-the-viewport-or-just-the-matrix", "#\nBlock spacing and gap regions\nShade the viewport or just the matrix"], ["/en/generated/guide/axes/gaps.html", "#Keep-separators-and-labels-in-sync", "#\nBlock spacing and gap regions\nKeep separators and labels in sync"], ["/en/generated/guide/axes/marginals.html", "#Update-data-and-zoom-linked-axes", "#\nMarginal axes and external plots\nUpdate data and zoom linked axes"], ["/en/generated/guide/axes/marginals.html", "#Align-the-line-and-row-densities", "#\nMarginal axes and external plots\nAlign the line and row densities"], ["/en/generated/guide/axes/updates.html", "#Update-shared-metadata", "#\nUpdates, visibility and removal\nUpdate shared metadata"], ["/en/generated/guide/axes/updates.html", "#Check-selected-block-numbers-before-regrouping", "#\nUpdates, visibility and removal\nCheck selected block numbers before regrouping"], ["/en/api.html", "#API-reference", "#\nAPI reference"]]
+search-gapvars ['/en/', 1440, 1000, 1440, 0, 0]
+landed gapvars /en/generated/guide/axes/gaps.html#Shade-the-viewport-or-just-the-matrix
+results blocks [["/en/generated/cases/layout/blocks.html", "#Extract-Road-and-outline-three-diagonal-blocks", "#\nUnequal cell sizes, blocks and conditional outlines\nExtract Road and outline three diagonal blocks"], ["/en/generated/cases/layout/blocks.html", "#Arrange-the-three-families-in-contiguous-blocks", "#\nUnequal cell sizes, blocks and conditional outlines\nArrange the three families in contiguous blocks"], ["/en/generated/guide/axes/gaps.html", "#Set-six-distances-between-seven-row-blocks", "#\nBlock spacing and gap regions\nSet six distances between seven row blocks"], ["/en/generated/guide/axes/blocks.html", "#Outline-only-the-two-diagonal-blocks", "#\nBlock queries and conditional outlines\nOutline only the two diagonal blocks"], ["/en/generated/cases/layout/blocks.html", "#Unequal-cell-sizes,-blocks-and-conditional-outlines", "#\nUnequal cell sizes, blocks and conditional outlines"], ["/en/generated/cases/layout/annotations.html", "#Keep-the-blocks-and-add-variable-types", "#\nHeatmaps with categorical annotations and marginal statistics\nKeep the blocks and add variable types"], ["/en/generated/guide/axes/updates.html", "#Check-selected-block-numbers-before-regrouping", "#\nUpdates, visibility and removal\nCheck selected block numbers before regrouping"], ["/en/generated/guide/axes/grid.html", "#Distinguish-cell-borders-from-block-outlines", "#\nAxes, ticks and grids\nDistinguish cell borders from block outlines"], ["/en/generated/guide/axes/blocks.html", "#Read-a-block-from-
+search-blocks ['/en/', 1440, 1000, 1440, 0, 0]
+landed blocks /en/generated/guide/axes/gaps.html#Set-six-distances-between-seven-row-blocks
+results gaps [["/en/generated/guide/axes/cells.html", "#Edges-and-gaps", "#\nCell positions and coordinate lookup\nEdges and gaps"], ["/en/generated/cases/layout/trees.html", "#Hierarchical-gaps-and-diagonal-outlines", "#\nAligning matrices with external dendrograms\nHierarchical gaps and diagonal outlines"], ["/en/generated/guide/axes/layout.html", "#Fixed-gaps-and-the-current-layout", "#\nRow and column layout\nFixed gaps and the current layout"], ["/en/generated/cases/layout/trees.html", "#Open-gaps-at-the-tree-cut", "#\nAligning matrices with external dendrograms\nOpen gaps at the tree cut"], ["/en/generated/guide/axes/updates.html", "#Check-selected-block-numbers-before-regrouping", "#\nUpdates, visibility and removal\nCheck selected block numbers before regrouping"], ["/en/generated/guide/axes/marginals.html", "#Move-separators-across-all-three-axes", "#\nMarginal axes and external plots\nMove separators across all three axes"], ["/en/generated/guide/axes/picking.html", "#Set-up-empty-cells,-a-gap-and-overlapping-markers", "#\nMouse position and glyph picking\nSet up empty cells, a gap and overlapping markers"], ["/en/generated/cases/layout/blocks.html", "#Arrange-the-three-families-in-contiguous-blocks", "#\nUnequal cell sizes, blocks and conditional outlines\nArrange the three families in contiguous blocks"], ["/en/generated/cases/interaction/picking.html", "#Read-a-cell-on-hover", "#\nDynamic thresholds, cell lookup and glyph picking\nRead a cell on hover"], ["/en/api.html", "#AP
+search-gaps ['/en/', 1440, 1000, 1440, 0, 0]
+landed gaps /en/generated/guide/axes/gaps.html#Block-spacing-and-gap-regions
+home-tree ['/', 390, 844, 375, 0, 0]
+click .gallery a[href*="trees.html"] /generated/cases/layout/trees.html#多级间距与对角框
+tree-detail ['/generated/cases/layout/trees.html', 390, 844, 375, 0, 0]
+click main a[href*="axes/gaps.html"] /generated/guide/axes/gaps.html
+gaps ['/generated/guide/axes/gaps.html', 390, 844, 375, 0, 0]
+click .VPNavBarTranslations a /en/generated/guide/axes/gaps.html
+guide-index ['/generated/guide.html', 390, 844, 375, 0, 0]
+click .start-plots a[href*="/axes.html"] /generated/guide/axes.html
+axes-cards ['/generated/guide/axes.html', 390, 844, 375, 0, 0]
+click .start-plots a[href*="/blocks.html"] /generated/guide/axes/blocks.html
+blocks ['/generated/guide/axes/blocks.html', 390, 844, 375, 0, 0]
+block-groups ['/generated/guide/axes/blocks.html', 390, 844, 375, 0, 0]
+click main a[href*="layout/blocks.html"] /generated/cases/layout/blocks.html
+family ['/generated/cases/layout/blocks.html', 390, 844, 375, 0, 0]
+click main a[href*="annotations.html"] /generated/cases/layout/annotations.html
+road-counts ['/generated/cases/layout/annotations.html', 390, 844, 375, 0, 0]
+click .start-plots a[href*="/gaps.html"] /generated/guide/axes/gaps.html
+gap-update ['/generated/guide/axes/gaps.html', 390, 844, 375, 0, 0]
+click main a[href*="marginals.html"] /generated/guide/axes/marginals.html
+marginals ['/generated/guide/axes/marginals.html', 390, 844, 375, 0, 0]
+click a.pager-link.next /generated/guide/axes/updates.html
+updates ['/generated/guide/axes/updates.html', 390, 844, 375, 0, 0]
+click main a[href*="api.html#MatrixMakie.updatemeta"] /api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}
+api-links ['/api.html', 390, 844, 375, 0, 0]
+home-tree ['/en/', 390, 844, 375, 0, 0]
+click .gallery a[href*="trees.html"] /en/generated/cases/layout/trees.html#Hierarchical-gaps-and-diagonal-outlines
+tree-detail ['/en/generated/cases/layout/trees.html', 390, 844, 375, 0, 0]
+click main a[href*="axes/gaps.html"] /en/generated/guide/axes/gaps.html
+gaps ['/en/generated/guide/axes/gaps.html', 390, 844, 375, 0, 0]
+click .VPNavBarTranslations a /generated/guide/axes/gaps.html
+guide-index ['/en/generated/guide.html', 390, 844, 375, 0, 0]
+click .start-plots a[href*="/axes.html"] /en/generated/guide/axes.html
+axes-cards ['/en/generated/guide/axes.html', 390, 844, 375, 0, 0]
+click .start-plots a[href*="/blocks.html"] /en/generated/guide/axes/blocks.html
+blocks ['/en/generated/guide/axes/blocks.html', 390, 844, 375, 0, 0]
+block-groups ['/en/generated/guide/axes/blocks.html', 390, 844, 375, 0, 0]
+click main a[href*="layout/blocks.html"] /en/generated/cases/layout/blocks.html
+family ['/en/generated/cases/layout/blocks.html', 390, 844, 375, 0, 0]
+click main a[href*="annotations.html"] /en/generated/cases/layout/annotations.html
+road-counts ['/en/generated/cases/layout/annotations.html', 390, 844, 375, 0, 0]
+click .start-plots a[href*="/gaps.html"] /en/generated/guide/axes/gaps.html
+gap-update ['/en/generated/guide/axes/gaps.html', 390, 844, 375, 0, 0]
+click main a[href*="marginals.html"] /en/generated/guide/axes/marginals.html
+marginals ['/en/generated/guide/axes/marginals.html', 390, 844, 375, 0, 0]
+click a.pager-link.next /en/generated/guide/axes/updates.html
+updates ['/en/generated/guide/axes/updates.html', 390, 844, 375, 0, 0]
+click main a[href*="api.html#MatrixMakie.updatemeta"] /en/api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}
+api-links ['/en/api.html', 390, 844, 375, 0, 0]
+failures [('search', 'zh', '间隙')]
+Traceback (most recent call last):
+  File "E:\Julia_project\MatrixMakie\notebooks\plan\block-docs-20261230-183006\preview.py", line 140, in <module>
+    assert not failures
+           ^^^^^^^^^^^^
+AssertionError
+exit=1
+2026-12-30T18:49:57.1877859+08:00

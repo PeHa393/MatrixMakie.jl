@@ -1,0 +1,5134 @@
+{
+ "404.html": {
+  "title": "404 | MatrixMakie.jl",
+  "ids": [
+   "check-dark-mode",
+   "check-mac-os",
+   "app"
+  ],
+  "images": [],
+  "links": []
+ },
+ "api.html": {
+  "title": "API 速查 | MatrixMakie.jl",
+  "ids": [
+   "API-速查",
+   "MatrixMakie.MatrixMakie",
+   "MatrixMakie.Diag",
+   "MatrixMakie.Lower",
+   "MatrixMakie.Upper",
+   "MatrixMakie.ch",
+   "MatrixMakie.cs",
+   "MatrixMakie.cw",
+   "MatrixMakie.px",
+   "MatrixMakie.Bar",
+   "MatrixMakie.Bins",
+   "MatrixMakie.Bubble",
+   "MatrixMakie.Dial",
+   "MatrixMakie.GlyphLegend",
+   "MatrixMakie.Layer",
+   "MatrixMakie.LevelGaps",
+   "MatrixMakie.Levels",
+   "MatrixMakie.Lollipop",
+   "MatrixMakie.Marker",
+   "MatrixMakie.MatrixData",
+   "MatrixMakie.MatrixLayout",
+   "MatrixMakie.MatrixPlot",
+   "MatrixMakie.Nonzero",
+   "MatrixMakie.NumberGlyph",
+   "MatrixMakie.Scale",
+   "MatrixMakie.Sector",
+   "MatrixMakie.Source",
+   "MatrixMakie.Tile",
+   "MatrixMakie.Where",
+   "MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "MatrixMakie.cellrect-Tuple{MatrixLayout, Integer, Integer}",
+   "MatrixMakie.colblocks-Tuple{MatrixLayout}",
+   "MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.domain-Tuple{MatrixMakie.PreparedScale}",
+   "MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}",
+   "MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.get_ticklabels",
+   "MatrixMakie.get_ticks",
+   "MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.matrixlayout-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.matrixplot",
+   "MatrixMakie.matrixplot!",
+   "MatrixMakie.matrixplot!-Tuple{Makie.Axis, Union{NamedTuple, MatrixData, AbstractMatrix}}",
+   "MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.outputrange-Tuple{MatrixMakie.PreparedScale}",
+   "MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.prepare-Tuple{Scale, Any}",
+   "MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}",
+   "MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.updatedata!-Tuple{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}, Vararg{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}}}",
+   "MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ],
+  "images": [],
+  "links": [
+   "#API-速查",
+   "./generated/guide/axes/layout.html",
+   "./generated/guide/legends.html",
+   "./generated/guide/legend_presets.html",
+   "./generated/guide/legend_presets/bubbles.html",
+   "./generated/guide/legend_presets/gallery.html",
+   "./generated/triangles.html",
+   "./generated/cases/correlation/staircase.html",
+   "./generated/cases/correlation/significance.html",
+   "./generated/cases/layout/blocks.html",
+   "./generated/cases/layout/annotations.html",
+   "./generated/cases/layout/trees.html",
+   "./generated/cases/data/flows.html",
+   "./generated/cases/data/intervals.html",
+   "./generated/cases/data/relations.html",
+   "./generated/cases/interaction/layers.html",
+   "./generated/cases/interaction/picking.html",
+   "./generated/cases/large/sparse.html",
+   "./generated/cases/custom/glyphs.html",
+   "./generated/cases/custom/mappings.html",
+   "./generated/cases/custom/legends.html",
+   "./generated/cases/custom/masks.html",
+   "#MatrixMakie.MatrixMakie",
+   "/api.html#MatrixMakie.matrixplot",
+   "#MatrixMakie.Diag",
+   "#MatrixMakie.Lower",
+   "#MatrixMakie.Upper",
+   "#MatrixMakie.ch",
+   "#MatrixMakie.cs",
+   "#MatrixMakie.cw",
+   "#MatrixMakie.px",
+   "#MatrixMakie.Bar",
+   "#MatrixMakie.Bins",
+   "#MatrixMakie.Bubble",
+   "#MatrixMakie.Dial",
+   "#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.Layer",
+   "#MatrixMakie.LevelGaps",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "#MatrixMakie.Levels",
+   "#MatrixMakie.Lollipop",
+   "/api.html#MatrixMakie.Bar",
+   "#MatrixMakie.Marker",
+   "#MatrixMakie.MatrixData",
+   "#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.LevelGaps",
+   "#MatrixMakie.MatrixPlot",
+   "#MatrixMakie.Nonzero",
+   "#MatrixMakie.NumberGlyph",
+   "#MatrixMakie.Scale",
+   "#MatrixMakie.Sector",
+   "#MatrixMakie.Source",
+   "#MatrixMakie.Tile",
+   "#MatrixMakie.Where",
+   "/api.html#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "#MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "/api.html#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "#MatrixMakie.cellrect-Tuple{MatrixLayout, Integer, Integer}",
+   "#MatrixMakie.colblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "#MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.domain-Tuple{MatrixMakie.PreparedScale}",
+   "#MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}",
+   "#MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "#MatrixMakie.get_ticklabels",
+   "#MatrixMakie.get_ticks",
+   "#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.Where",
+   "#MatrixMakie.matrixlayout-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "#MatrixMakie.matrixplot",
+   "/api.html#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.matrixplot!",
+   "#MatrixMakie.matrixplot!-Tuple{Makie.Axis, Union{NamedTuple, MatrixData, AbstractMatrix}}",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixplot",
+   "#MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "#MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "#MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.outputrange-Tuple{MatrixMakie.PreparedScale}",
+   "#MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "#MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}",
+   "#MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.LevelGaps",
+   "#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "#MatrixMakie.updatedata!-Tuple{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}, Vararg{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}}}",
+   "#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/api.html": {
+  "title": "API reference | MatrixMakie.jl",
+  "ids": [
+   "API-reference",
+   "MatrixMakie.MatrixMakie",
+   "MatrixMakie.Diag",
+   "MatrixMakie.Lower",
+   "MatrixMakie.Upper",
+   "MatrixMakie.ch",
+   "MatrixMakie.cs",
+   "MatrixMakie.cw",
+   "MatrixMakie.px",
+   "MatrixMakie.Bar",
+   "MatrixMakie.Bins",
+   "MatrixMakie.Bubble",
+   "MatrixMakie.Dial",
+   "MatrixMakie.GlyphLegend",
+   "MatrixMakie.Layer",
+   "MatrixMakie.LevelGaps",
+   "MatrixMakie.Levels",
+   "MatrixMakie.Lollipop",
+   "MatrixMakie.Marker",
+   "MatrixMakie.MatrixData",
+   "MatrixMakie.MatrixLayout",
+   "MatrixMakie.MatrixPlot",
+   "MatrixMakie.Nonzero",
+   "MatrixMakie.NumberGlyph",
+   "MatrixMakie.Scale",
+   "MatrixMakie.Sector",
+   "MatrixMakie.Source",
+   "MatrixMakie.Tile",
+   "MatrixMakie.Where",
+   "MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "MatrixMakie.cellrect-Tuple{MatrixLayout, Integer, Integer}",
+   "MatrixMakie.colblocks-Tuple{MatrixLayout}",
+   "MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.domain-Tuple{MatrixMakie.PreparedScale}",
+   "MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}",
+   "MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.get_ticklabels",
+   "MatrixMakie.get_ticks",
+   "MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.matrixlayout-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.matrixplot",
+   "MatrixMakie.matrixplot!",
+   "MatrixMakie.matrixplot!-Tuple{Makie.Axis, Union{NamedTuple, MatrixData, AbstractMatrix}}",
+   "MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.outputrange-Tuple{MatrixMakie.PreparedScale}",
+   "MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "MatrixMakie.prepare-Tuple{Scale, Any}",
+   "MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}",
+   "MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "MatrixMakie.updatedata!-Tuple{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}, Vararg{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}}}",
+   "MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ],
+  "images": [],
+  "links": [
+   "#API-reference",
+   "./generated/guide/axes/layout.html",
+   "./generated/guide/legends.html",
+   "./generated/guide/legend_presets.html",
+   "./generated/guide/legend_presets/bubbles.html",
+   "./generated/guide/legend_presets/gallery.html",
+   "./generated/triangles.html",
+   "./generated/cases/correlation/staircase.html",
+   "./generated/cases/correlation/significance.html",
+   "./generated/cases/layout/blocks.html",
+   "./generated/cases/layout/annotations.html",
+   "./generated/cases/layout/trees.html",
+   "./generated/cases/data/flows.html",
+   "./generated/cases/data/intervals.html",
+   "./generated/cases/data/relations.html",
+   "./generated/cases/interaction/layers.html",
+   "./generated/cases/interaction/picking.html",
+   "./generated/cases/large/sparse.html",
+   "./generated/cases/custom/glyphs.html",
+   "./generated/cases/custom/mappings.html",
+   "./generated/cases/custom/legends.html",
+   "./generated/cases/custom/masks.html",
+   "#MatrixMakie.MatrixMakie",
+   "#MatrixMakie.matrixplot",
+   "#MatrixMakie.Diag",
+   "#MatrixMakie.Lower",
+   "#MatrixMakie.Upper",
+   "#MatrixMakie.ch",
+   "#MatrixMakie.cs",
+   "#MatrixMakie.cw",
+   "#MatrixMakie.px",
+   "#MatrixMakie.Bar",
+   "#MatrixMakie.Bins",
+   "#MatrixMakie.Bubble",
+   "#MatrixMakie.Dial",
+   "#MatrixMakie.GlyphLegend",
+   "#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.Layer",
+   "#MatrixMakie.LevelGaps",
+   "#MatrixMakie.MatrixLayout",
+   "#MatrixMakie.Levels",
+   "#MatrixMakie.Lollipop",
+   "#MatrixMakie.Bar",
+   "#MatrixMakie.Marker",
+   "#MatrixMakie.MatrixData",
+   "#MatrixMakie.MatrixLayout",
+   "#MatrixMakie.LevelGaps",
+   "#MatrixMakie.MatrixPlot",
+   "#MatrixMakie.Nonzero",
+   "#MatrixMakie.NumberGlyph",
+   "#MatrixMakie.Scale",
+   "#MatrixMakie.Sector",
+   "#MatrixMakie.Source",
+   "#MatrixMakie.Tile",
+   "#MatrixMakie.Where",
+   "#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "#MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "#MatrixMakie.cellrect-Tuple{MatrixLayout, Integer, Integer}",
+   "#MatrixMakie.colblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "#MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.domain-Tuple{MatrixMakie.PreparedScale}",
+   "#MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}",
+   "#MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "#MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "#MatrixMakie.get_ticklabels",
+   "#MatrixMakie.get_ticks",
+   "#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.Where",
+   "#MatrixMakie.matrixlayout-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.GlyphLegend",
+   "#MatrixMakie.matrixplot",
+   "#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.GlyphLegend",
+   "#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.matrixplot!",
+   "#MatrixMakie.matrixplot!-Tuple{Makie.Axis, Union{NamedTuple, MatrixData, AbstractMatrix}}",
+   "#MatrixMakie.GlyphLegend",
+   "#MatrixMakie.matrixplot",
+   "#MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "#MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "#MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.outputrange-Tuple{MatrixMakie.PreparedScale}",
+   "#MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "#MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}",
+   "#MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "#MatrixMakie.LevelGaps",
+   "#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "#MatrixMakie.updatedata!-Tuple{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}, Vararg{Pair{<:Makie.Plot{MatrixMakie.matrixplot}}}}",
+   "#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/bubbles.html": {
+  "title": "From counts to bubbles | MatrixMakie.jl",
+  "ids": [
+   "From-counts-to-bubbles",
+   "Prepare-the-matrix-and-its-labels",
+   "Create-the-figure-and-axis",
+   "Map-counts-to-bubble-area",
+   "Draw-bubbles-with-a-single-fill-color",
+   "Map-counts-to-colors",
+   "Add-a-colorbar",
+   "Mark-counts-of-5-or-more",
+   "Update-a-cell-and-keep-colors-comparable",
+   "Replace-the-counts"
+  ],
+  "images": [
+   {
+    "src": "/assets/bubble_area.OTDWlCzv.png",
+    "alt": "Five teal bubbles differ only in size. North in Q2 shows an empty grid cell."
+   },
+   {
+    "src": "/assets/counts.DOcAZT1l.png",
+    "alt": "The same five bubbles now vary from light to dark blue. The colorbar shows teal at 3."
+   },
+   {
+    "src": "/assets/bubbles.BpBkqO8T.png",
+    "alt": "A white asterisk in the dark blue bubble for North in Q3"
+   },
+   {
+    "src": "/assets/updated.CN02STXw.png",
+    "alt": "North has asterisks in Q2 and Q3. All five existing bubbles keep their colors and sizes."
+   },
+   {
+    "src": "/assets/replaced.di8SYOzB.png",
+    "alt": "North in Q2 is empty again. The only asterisk marks the bubble for 6 orders in South in Q1."
+   }
+  ],
+  "links": [
+   "#From-counts-to-bubbles",
+   "./start/first_heatmap.html",
+   "#Prepare-the-matrix-and-its-labels",
+   "#Create-the-figure-and-axis",
+   "#Map-counts-to-bubble-area",
+   "#Draw-bubbles-with-a-single-fill-color",
+   "#Map-counts-to-colors",
+   "#Add-a-colorbar",
+   "#Mark-counts-of-5-or-more",
+   "#Update-a-cell-and-keep-colors-comparable",
+   "#Replace-the-counts",
+   "./triangles.html"
+  ]
+ },
+ "en/generated/builtin_glyphs.html": {
+  "title": "Choosing a glyph | MatrixMakie.jl",
+  "ids": [
+   "Choosing-a-glyph",
+   "Eight-built-in-glyphs",
+   "Choose-a-different-glyph-for-each-row",
+   "Compare-four-glyphs-on-monthly-deviations",
+   "Change-direction-and-outlines"
+  ],
+  "images": [
+   {
+    "src": "/assets/atlas.Bqqmtrc8.png",
+    "alt": "Eight rows of glyphs with red negatives and blue positives. At zero the bar shows its baseline and the needle points up."
+   },
+   {
+    "src": "/assets/glyphs.DiN7_Ccg.png",
+    "alt": "Coast meets plan in March and Ridge is 30% over plan in December."
+   },
+   {
+    "src": "/assets/glyphs-horizontal.Bp2Gylnj.png",
+    "alt": "Horizontal bars, vertical lollipops and dark sector outlines on the same monthly data."
+   }
+  ],
+  "links": [
+   "#Choosing-a-glyph",
+   "#Eight-built-in-glyphs",
+   "./guide/glyphs/tiles.html",
+   "./guide/glyphs/tiles.html",
+   "./guide/glyphs/markers.html",
+   "./guide/glyphs/markers.html",
+   "./guide/glyphs/sectors.html",
+   "./guide/glyphs/bars.html",
+   "./guide/glyphs/bars.html",
+   "./guide/glyphs/sectors.html",
+   "#Choose-a-different-glyph-for-each-row",
+   "#Compare-four-glyphs-on-monthly-deviations",
+   "#Change-direction-and-outlines",
+   "/en/api.html#MatrixMakie.Tile",
+   "/en/api.html#MatrixMakie.NumberGlyph",
+   "/en/api.html#MatrixMakie.Bubble",
+   "/en/api.html#MatrixMakie.Marker",
+   "/en/api.html#MatrixMakie.Sector",
+   "/en/api.html#MatrixMakie.Bar",
+   "/en/api.html#MatrixMakie.Lollipop",
+   "/en/api.html#MatrixMakie.Dial"
+  ]
+ },
+ "en/generated/cases/correlation/significance.html": {
+  "title": "Correlation strength markers and separate p-value bins | MatrixMakie.jl",
+  "ids": [
+   "Correlation-strength-markers-and-separate-p-value-bins",
+   "Align-both-tables-in-the-original-variable-order",
+   "Encode-sign-and-magnitude-above-the-diagonal",
+   "Highlight-strong-pairs-on-a-separate-layer",
+   "Assign-stars-by-p-value-below-the-diagonal"
+  ],
+  "images": [
+   {
+    "src": "/assets/strength.y9YJISJl.png",
+    "alt": "Upper triangles point up or down for sign and use three sizes for magnitude, with a key for each channel."
+   },
+   {
+    "src": "/assets/rings.BHUoSx4B.png",
+    "alt": "Orange rings surround 21 medium and large triangles, including gear with am and mpg with wt."
+   },
+   {
+    "src": "/assets/significance.CUg8z9b5.png",
+    "alt": "Seven orange rings remain above the diagonal. Below it, zero to three stars follow four simulated p-value intervals shown on the right."
+   }
+  ],
+  "links": [
+   "#Correlation-strength-markers-and-separate-p-value-bins",
+   "./staircase.html",
+   "#Align-both-tables-in-the-original-variable-order",
+   "#Encode-sign-and-magnitude-above-the-diagonal",
+   "#Highlight-strong-pairs-on-a-separate-layer",
+   "#Assign-stars-by-p-value-below-the-diagonal",
+   "./../correlation.html",
+   "/en/api.html#MatrixMakie.MatrixData",
+   "/en/api.html#MatrixMakie.Source",
+   "/en/api.html#MatrixMakie.Levels",
+   "/en/api.html#MatrixMakie.Bins",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/cases/correlation/staircase.html": {
+  "title": "Labeled bubbles and correlation ellipses on stepped grids | MatrixMakie.jl",
+  "ids": [
+   "Labeled-bubbles-and-correlation-ellipses-on-stepped-grids",
+   "Outline-the-lower-triangle",
+   "Give-bubbles-and-labels-the-same-filter",
+   "Keep-weak-correlations-visible",
+   "Finish-the-diagonal-with-line-segments"
+  ],
+  "images": [
+   {
+    "src": "/assets/lower.QIR8zQYw.png",
+    "alt": "Variables label the left edge and the top of each step. Eleven of the 55 lower cells have only a border."
+   },
+   {
+    "src": "/assets/lower_values.BiERgTFt.png",
+    "alt": "All 44 bubbles contain numbers. The dark red bubble at wt and mpg reads −0.87 in white."
+   },
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "alt": "Blue ellipses slope up to the right, red ones down to the right. Eleven blue lines mark the diagonal."
+   }
+  ],
+  "links": [
+   "#Labeled-bubbles-and-correlation-ellipses-on-stepped-grids",
+   "./../../triangles.html",
+   "#Outline-the-lower-triangle",
+   "#Give-bubbles-and-labels-the-same-filter",
+   "#Keep-weak-correlations-visible",
+   "#Finish-the-diagonal-with-line-segments",
+   "./significance.html",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "/en/api.html#MatrixMakie.Marker",
+   "/en/api.html#MatrixMakie.cs",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/cases/correlation.html": {
+  "title": "Correlation matrices | MatrixMakie.jl",
+  "ids": [
+   "Correlation-matrices",
+   "Start-with-the-full-matrix"
+  ],
+  "images": [
+   {
+    "src": "/assets/triangles.DquYiCwM.png",
+    "alt": "Bubbles and coefficients mirror each other across the teal variable names"
+   },
+   {
+    "src": "/assets/lower_values.BiERgTFt.png",
+    "alt": "Red and blue bubbles labeled to two decimal places on the lower steps"
+   },
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "alt": "Ellipse slope indicates sign and narrower ellipses represent stronger correlations"
+   },
+   {
+    "src": "/assets/significance.CUg8z9b5.png",
+    "alt": "Triangle direction and size show correlations, with stars for separate simulated p-values in the opposite cells"
+   },
+   {
+    "src": "/assets/vehicles.DUNXo4LY.png",
+    "alt": "A heatmap symmetric about a dark blue diagonal, with dark red cells at positions (1, 6) and (6, 1)."
+   }
+  ],
+  "links": [
+   "#Correlation-matrices",
+   "./../start/first_heatmap.html",
+   "../triangles.html",
+   "./correlation/staircase.html",
+   "./correlation/staircase.html#Keep-weak-correlations-visible",
+   "./correlation/significance.html",
+   "#Start-with-the-full-matrix",
+   "./../triangles.html"
+  ]
+ },
+ "en/generated/cases/custom/glyphs.html": {
+  "title": "Define a glyph with parameters | MatrixMakie.jl",
+  "ids": [
+   "Define-a-glyph-with-parameters",
+   "Measure-angles-from-the-top",
+   "Draw-two-arcs-and-a-needle-with-the-same-pen",
+   "Compare-three-cells"
+  ],
+  "images": [
+   {
+    "src": "/assets/dry_arc.B2Ol_m8l.png",
+    "alt": "The dry-season arc extends about 67 degrees to the left of the top of the track."
+   },
+   {
+    "src": "/assets/one_dial.jrNg5zWb.png",
+    "alt": "Both colored arcs extend left and the dark needle points up and to the right."
+   },
+   {
+    "src": "/assets/dials.CX1FDSLl.png",
+    "alt": "The first dial has opposing arcs and needle. All readings point right on the second dial and left on the third."
+   }
+  ],
+  "links": [
+   "#Define-a-glyph-with-parameters",
+   "./../custom.html",
+   "#Measure-angles-from-the-top",
+   "#Draw-two-arcs-and-a-needle-with-the-same-pen",
+   "#Compare-three-cells",
+   "./mappings.html",
+   "/en/api.html#MatrixMakie.matrixplot",
+   "/en/api.html#MatrixMakie.MatrixData",
+   "/en/api.html#MatrixMakie.cs"
+  ]
+ },
+ "en/generated/cases/custom/legends.html": {
+  "title": "Build a custom legend | MatrixMakie.jl",
+  "ids": [
+   "Build-a-custom-legend",
+   "Sample-the-dial-layer",
+   "Fix-two-raw-fields-and-vary-the-pooled-value",
+   "Draw-reference-symbols-from-final-parameters",
+   "Return-to-three-pairs-in-the-matrix",
+   "Align-three-readings-under-each-sample"
+  ],
+  "images": [
+   {
+    "src": "/assets/needles.4XTiC9zZ.png",
+    "alt": "The orange and blue arcs stay to the left while the needle points left, straight up and right."
+   },
+   {
+    "src": "/assets/patterns.C0OkNFkB.png",
+    "alt": "Explicit angles illustrate a sign reversal, three positive values and three negative values."
+   },
+   {
+    "src": "/assets/realpairs.JF4HtPOT.png",
+    "alt": "Actual cells for Turb and Chl a, TP and TN, and Turb and SD. The last needle nearly reaches the left end."
+   },
+   {
+    "src": "/assets/comparisons.14Huoxhi.png",
+    "alt": "The key enlarges three cells. Turb and Chl a read −0.75, −0.77 and +0.60."
+   }
+  ],
+  "links": [
+   "#Build-a-custom-legend",
+   "./mappings.html",
+   "#Sample-the-dial-layer",
+   "#Fix-two-raw-fields-and-vary-the-pooled-value",
+   "#Draw-reference-symbols-from-final-parameters",
+   "#Return-to-three-pairs-in-the-matrix",
+   "./glyphs.html",
+   "#Align-three-readings-under-each-sample",
+   "./masks.html",
+   "/en/api.html#MatrixMakie.GlyphLegend",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "en/generated/cases/custom/mappings.html": {
+  "title": "Define custom mappings | MatrixMakie.jl",
+  "ids": [
+   "Define-custom-mappings",
+   "Keep-the-three-coefficients-in-their-original-tables",
+   "Map-the-dry-season-first",
+   "Map-one-keyword-at-a-time",
+   "Return-the-complete-set-of-keywords"
+  ],
+  "images": [
+   {
+    "src": "/assets/dry.BxKrsEkk.png",
+    "alt": "Dry-season arcs above the diagonal and pooled correlations below. The first arc extends left, opposite a pooled value of +0.60."
+   },
+   {
+    "src": "/assets/seasons.DqNYCvoX.png",
+    "alt": "Twenty-eight dials in the upper triangle. Turb and Chl a have leftward arcs and a rightward needle. All three readings for TP and TN point right."
+   }
+  ],
+  "links": [
+   "#Define-custom-mappings",
+   "./glyphs.html",
+   "#Keep-the-three-coefficients-in-their-original-tables",
+   "./../custom.html",
+   "#Map-the-dry-season-first",
+   "#Map-one-keyword-at-a-time",
+   "#Return-the-complete-set-of-keywords",
+   "./legends.html",
+   "/en/api.html#MatrixMakie.Source",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "/en/api.html#MatrixMakie.Upper",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "en/generated/cases/custom/masks.html": {
+  "title": "Define custom masking rules | MatrixMakie.jl",
+  "ids": [
+   "Define-custom-masking-rules",
+   "Apply-the-filter-to-a-background-layer",
+   "Check-magnitude-and-sample-counts",
+   "Raise-the-minimum-to-30-per-season"
+  ],
+  "images": [
+   {
+    "src": "/assets/signs.0RVMdkxv.png",
+    "alt": "Thirteen cells above the diagonal are yellow. Some arc tips nearly coincide with zero."
+   },
+   {
+    "src": "/assets/reversals.CDa5URuU.png",
+    "alt": "At least twenty pairs per season leave five highlighted cells. They are Turb with Chl a, Turb with EC, Chl a with DO, Chl a with SD, and EC with SD."
+   },
+   {
+    "src": "/assets/stricter.D-u6SSmU.png",
+    "alt": "Three highlights remain at thirty pairs per season. Turb with Chl a stays yellow while the two EC cells return to white."
+   }
+  ],
+  "links": [
+   "#Define-custom-masking-rules",
+   "#Apply-the-filter-to-a-background-layer",
+   "./../custom.html",
+   "./glyphs.html",
+   "./legends.html",
+   "#Check-magnitude-and-sample-counts",
+   "#Raise-the-minimum-to-30-per-season",
+   "./../custom.html",
+   "/en/api.html#MatrixMakie.Upper",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.Tile",
+   "/en/api.html#MatrixMakie.matrixplot!",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "en/generated/cases/custom.html": {
+  "title": "Customization | MatrixMakie.jl",
+  "ids": [
+   "Customization",
+   "Start-with-the-pooled-heatmap",
+   "Find-chlorophyll-a-in-the-first-row"
+  ],
+  "images": [
+   {
+    "src": "/assets/dials.CX1FDSLl.png",
+    "alt": "Three enlarged dials with an orange outer arc, a blue inner arc and a dark needle"
+   },
+   {
+    "src": "/assets/seasons.DqNYCvoX.png",
+    "alt": "Twenty-eight dials above the diagonal and pooled correlations below"
+   },
+   {
+    "src": "/assets/comparisons.14Huoxhi.png",
+    "alt": "Three enlarged pairs with dry, wet and pooled readings beside the matrix"
+   },
+   {
+    "src": "/assets/reversals.CDa5URuU.png",
+    "alt": "Five pairs with a reversal between seasonal and pooled signs have a yellow background"
+   },
+   {
+    "src": "/assets/pooled.CTF833_e.png",
+    "alt": "Heatmap of eight water measurements. The green Turb and Chl a cell in row one, column two reads +0.60."
+   }
+  ],
+  "links": [
+   "#Customization",
+   "./../start/first_heatmap.html",
+   "./custom/glyphs.html",
+   "./custom/mappings.html",
+   "./custom/legends.html",
+   "./custom/masks.html",
+   "#Start-with-the-pooled-heatmap",
+   "#Find-chlorophyll-a-in-the-first-row",
+   "./custom/glyphs.html"
+  ]
+ },
+ "en/generated/cases/data/flows.html": {
+  "title": "A matrix of records and transfer shares | MatrixMakie.jl",
+  "ids": [
+   "A-matrix-of-records-and-transfer-shares",
+   "Keep-both-directions-in-one-cell",
+   "Compute-the-two-sets-of-totals",
+   "Two-shares-and-two-keys",
+   "Recover-both-records-from-a-bubble"
+  ],
+  "images": [
+   {
+    "src": "/assets/shares.Ct6BdhoP.png",
+    "alt": "Larger bubbles have a greater share of their row. Darker blues indicate a greater share of the column. Both keys are at right."
+   }
+  ],
+  "links": [
+   "#A-matrix-of-records-and-transfer-shares",
+   "./../data.html",
+   "#Keep-both-directions-in-one-cell",
+   "#Compute-the-two-sets-of-totals",
+   "#Two-shares-and-two-keys",
+   "#Recover-both-records-from-a-bubble",
+   "./intervals.html",
+   "/en/api.html#MatrixMakie.MatrixData",
+   "/en/api.html#MatrixMakie.Source",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.Bubble",
+   "/en/api.html#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "/en/api.html#MatrixMakie.GlyphLegend",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "en/generated/cases/data/intervals.html": {
+  "title": "Two directions on one width scale | MatrixMakie.jl",
+  "ids": [
+   "Two-directions-on-one-width-scale",
+   "Start-with-the-first-four-cells",
+   "Share-one-width-scale",
+   "Return-to-all-nine-rows-and-twelve-columns"
+  ],
+  "images": [
+   {
+    "src": "/assets/directions.QlnUv6er.png",
+    "alt": "Each top cell has two arrows of equal width. The lower left has only an upward arrow and the lower right has two dashed lines."
+   },
+   {
+    "src": "/assets/widths.D_XZy3qV.png",
+    "alt": "After scaling, the read arrow in the upper right is about 1.85 times as thick as the write arrow."
+   },
+   {
+    "src": "/assets/volumes.DZvGI5nk.png",
+    "alt": "Three node groups with single-color arrows. J07 and I03 have a thick read arrow and a thin write arrow. Three daily volumes appear at right."
+   }
+  ],
+  "links": [
+   "#Two-directions-on-one-width-scale",
+   "./flows.html",
+   "#Start-with-the-first-four-cells",
+   "./../../guide/glyphs/units.html",
+   "#Share-one-width-scale",
+   "#Return-to-all-nine-rows-and-twelve-columns",
+   "./relations.html",
+   "/en/api.html#MatrixMakie.cs",
+   "/en/api.html#MatrixMakie.Source",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.Layer",
+   "/en/api.html#MatrixMakie.MatrixLayout",
+   "/en/api.html#MatrixMakie.GlyphLegend",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/cases/data/relations.html": {
+  "title": "Transfer rates and paired arrow legends | MatrixMakie.jl",
+  "ids": [
+   "Transfer-rates-and-paired-arrow-legends",
+   "Follow-the-same-pair-of-nodes",
+   "Round-the-half-arrows",
+   "Share-a-colorbar-between-directions",
+   "Hold-rate-fixed-to-compare-direction-and-volume",
+   "Find-large-slow-transfers-between-groups"
+  ],
+  "images": [
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "In the nine-by-twelve matrix, J07 and I03 have a thick pale read arrow and a thin dark write arrow. The full-height rate scale is at right and direction and volume keys are below."
+   },
+   {
+    "src": "/assets/cross_group.BU8HL1TN.png",
+    "alt": "Only J04 with I09 and J07 with I03 remain. J04 shows just a write and J07 still shows both directions."
+   }
+  ],
+  "links": [
+   "#Transfer-rates-and-paired-arrow-legends",
+   "./intervals.html",
+   "#Follow-the-same-pair-of-nodes",
+   "#Round-the-half-arrows",
+   "./../../guide/glyphs/custom_glyphs.html",
+   "#Share-a-colorbar-between-directions",
+   "./intervals.html",
+   "#Hold-rate-fixed-to-compare-direction-and-volume",
+   "#Find-large-slow-transfers-between-groups",
+   "./../data.html",
+   "/en/api.html#MatrixMakie.Layer",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.cs",
+   "/en/api.html#MatrixMakie.GlyphLegend",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "en/generated/cases/data.html": {
+  "title": "Different data types | MatrixMakie.jl",
+  "ids": [
+   "Different-data-types",
+   "Start-with-daily-totals"
+  ],
+  "images": [
+   {
+    "src": "/assets/shares.Ct6BdhoP.png",
+    "alt": "Bubble area shows row share and blue intensity shows column share"
+   },
+   {
+    "src": "/assets/directions.QlnUv6er.png",
+    "alt": "Four enlarged cells with half arrows for transfers and dashes for idle directions"
+   },
+   {
+    "src": "/assets/volumes.DZvGI5nk.png",
+    "alt": "Read and write arrows share one width scale across nine blocks"
+   },
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "Blue arrows with a vertical rate scale at right and direction and volume keys below"
+   },
+   {
+    "src": "/assets/transfer_totals.C58vUXIy.png",
+    "alt": "Dark cells form three clusters from top left to bottom right. J07 and I03 stand out in the lower left."
+   }
+  ],
+  "links": [
+   "#Different-data-types",
+   "./../start/first_heatmap.html",
+   "./data/flows.html",
+   "./data/intervals.html",
+   "./data/intervals.html#Share-one-width-scale",
+   "./data/relations.html",
+   "#Start-with-daily-totals",
+   "./data/flows.html"
+  ]
+ },
+ "en/generated/cases/interaction/layers.html": {
+  "title": "Replacing data, resizing matrices and removing layers | MatrixMakie.jl",
+  "ids": [
+   "Replacing-data,-resizing-matrices-and-removing-layers",
+   "Plot-mean-speed-and-downwind-direction",
+   "Mark-strong-gusts-with-rings",
+   "Add-a-separate-rain-feed",
+   "Correct-two-readings-in-one-cell",
+   "Update-a-station-label-and-enlarge-its-row",
+   "Append-four-evening-columns-together",
+   "Hide-and-remove-layers"
+  ],
+  "images": [
+   {
+    "src": "/assets/arrows.D1bBCQWl.png",
+    "alt": "Eight columns through 14:00. Arrows turn from up to right. The third row is temporarily labeled Station 03."
+   },
+   {
+    "src": "/assets/preliminary.D25r9mIP.png",
+    "alt": "Orange rings appear in the first two rows. Station 03 has a drop at noon but only an arrow at 14:00."
+   },
+   {
+    "src": "/assets/corrected.H2boWFcJ.png",
+    "alt": "The enlarged East Pier row ends with a rightward white arrow, an orange gust ring and a blue drop."
+   },
+   {
+    "src": "/assets/day.BV0VfM2a.png",
+    "alt": "A full day across twelve columns. The East Pier ring and drop remain in column eight as darker tiles reach inland stations."
+   },
+   {
+    "src": "/assets/wind_only.D1yY-ZAI.png",
+    "alt": "The tiles, arrows, six gust rings and colorbar remain after removal of the separate rain layer."
+   }
+  ],
+  "links": [
+   "#Replacing-data,-resizing-matrices-and-removing-layers",
+   "#Plot-mean-speed-and-downwind-direction",
+   "./../../start/first_heatmap.html",
+   "#Mark-strong-gusts-with-rings",
+   "#Add-a-separate-rain-feed",
+   "#Correct-two-readings-in-one-cell",
+   "#Update-a-station-label-and-enlarge-its-row",
+   "#Append-four-evening-columns-together",
+   "#Hide-and-remove-layers",
+   "./picking.html",
+   "/en/api.html#MatrixMakie.MatrixData",
+   "/en/api.html#MatrixMakie.MatrixLayout",
+   "/en/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "/en/api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "/en/api.html#MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/cases/interaction/picking.html": {
+  "title": "Dynamic thresholds, cell lookup and glyph picking | MatrixMakie.jl",
+  "ids": [
+   "Dynamic-thresholds,-cell-lookup-and-glyph-picking",
+   "Filter-a-day-of-gust-observations",
+   "Add-a-threshold-slider",
+   "Read-a-cell-on-hover",
+   "Identify-the-clicked-layer",
+   "Plot-the-selected-station",
+   "Check-the-selection-after-reordering,-zooming-and-updating",
+   "Try-the-GLMakie-window"
+  ],
+  "images": [
+   {
+    "src": "/assets/threshold.D1jW5OjX.png",
+    "alt": "Only one orange ring remains at 19 m/s. The East Pier arrow and drop at 14:00 are still visible."
+   },
+   {
+    "src": "/assets/slider.DQ4e4-f6.png",
+    "alt": "The slider reads 16. Six rings are visible again, including column eight at East Pier."
+   },
+   {
+    "src": "/assets/station.BGj4RNY4.png",
+    "alt": "East Pier curves align with the matrix columns. At 14:00 the orange gust is above the dashed cutoff and the blue mean is below."
+   },
+   {
+    "src": "/assets/zoom.yOspNtH5.png",
+    "alt": "East Pier is now first. Both panels show 06:00 to 20:00. The 14:00 gust is below 16."
+   }
+  ],
+  "links": [
+   "#Dynamic-thresholds,-cell-lookup-and-glyph-picking",
+   "./../../start/first_heatmap.html",
+   "#Filter-a-day-of-gust-observations",
+   "./layers.html",
+   "#Add-a-threshold-slider",
+   "#Read-a-cell-on-hover",
+   "#Identify-the-clicked-layer",
+   "#Plot-the-selected-station",
+   "#Check-the-selection-after-reordering,-zooming-and-updating",
+   "#Try-the-GLMakie-window",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "/en/api.html#MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/en/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "en/generated/cases/interaction.html": {
+  "title": "Updates and interaction | MatrixMakie.jl",
+  "ids": [
+   "Updates-and-interaction",
+   "Read-a-day-at-East-Pier"
+  ],
+  "images": [
+   {
+    "src": "/assets/arrows.D1bBCQWl.png",
+    "alt": "Mean wind speed and downwind arrows through 14:00"
+   },
+   {
+    "src": "/assets/day.BV0VfM2a.png",
+    "alt": "Gust rings and rain drops over twelve columns of wind observations"
+   },
+   {
+    "src": "/assets/slider.DQ4e4-f6.png",
+    "alt": "Six orange rings with the gust slider at 16 m/s"
+   },
+   {
+    "src": "/assets/station.BGj4RNY4.png",
+    "alt": "East Pier mean speed and gust curves aligned with the columns of the wind matrix"
+   },
+   {
+    "src": "/assets/east_pier.DjMxBuP7.png",
+    "alt": "Mean speeds at East Pier from midnight to 22:00. The 14:00 cell reads 10.5."
+   }
+  ],
+  "links": [
+   "#Updates-and-interaction",
+   "./../start/first_heatmap.html",
+   "./interaction/layers.html",
+   "./interaction/layers.html#Append-four-evening-columns-together",
+   "./interaction/picking.html",
+   "./interaction/picking.html#Plot-the-selected-station",
+   "#Read-a-day-at-East-Pier",
+   "./interaction/layers.html",
+   "./interaction/picking.html"
+  ]
+ },
+ "en/generated/cases/large/sparse.html": {
+  "title": "Filtering nonzeros, exploring regions and measuring performance in sparse matrices | MatrixMakie.jl",
+  "ids": [
+   "Filtering-nonzeros,-exploring-regions-and-measuring-performance-in-sparse-matrices",
+   "Build-sparse-matrices-from-checklists",
+   "Plot-only-nonzero-cells",
+   "Encode-report-counts-with-color",
+   "Group-columns-by-year",
+   "Zoom-in-on-Wuxi",
+   "Select-localities-surveyed-in-all-four-seasons",
+   "Compare-seasons-with-petals",
+   "Keep-cells-reported-on-more-than-half-of-winter-checklists",
+   "Compare-construction-and-redraw-costs",
+   "Source-and-reproduction"
+  ],
+  "images": [
+   {
+    "src": "/assets/nonzero.d3JjIlKt.png",
+    "alt": "Annual nonzero cells form horizontal bands crossed by a few dense columns."
+   },
+   {
+    "src": "/assets/years.BDTdWXZo.png",
+    "alt": "Three blocks for 2005, 2006 and 2007, each denser at the left. The color saturates at 20 checklists."
+   },
+   {
+    "src": "/assets/window.D9O5rNX6.png",
+    "alt": "The middle Wuxi column has adjacent bubbles of the same color for the pratincole and redstart."
+   },
+   {
+    "src": "/assets/counts.CdjvQpEb.png",
+    "alt": "Annual counts for six species at seven localities. Both highlighted Wuxi cells read nine."
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "At Wuxi, spring and summer dominate the pratincole glyph. The redstart has its largest petal on the left, in winter."
+   },
+   {
+    "src": "/assets/winter.DHT_3RyO.png",
+    "alt": "All petals remain for qualifying cells. At Wuxi the pratincole disappears while the redstart remains."
+   }
+  ],
+  "links": [
+   "#Filtering-nonzeros,-exploring-regions-and-measuring-performance-in-sparse-matrices",
+   "./../large.html",
+   "./../../start/first_heatmap.html",
+   "#Build-sparse-matrices-from-checklists",
+   "#Plot-only-nonzero-cells",
+   "#Encode-report-counts-with-color",
+   "#Group-columns-by-year",
+   "#Zoom-in-on-Wuxi",
+   "#Select-localities-surveyed-in-all-four-seasons",
+   "#Compare-seasons-with-petals",
+   "./../large.html",
+   "./../../guide/glyphs/custom_glyphs.html",
+   "#Keep-cells-reported-on-more-than-half-of-winter-checklists",
+   "#Compare-construction-and-redraw-costs",
+   "#Source-and-reproduction",
+   "https://ipt.taibif.tw/resource?r=cwbfbrd&v=1.6",
+   "https://creativecommons.org/licenses/by/4.0/",
+   "https://ipt.taibif.tw/archive.do?r=cwbfbrd&v=1.6",
+   "/en/api.html#MatrixMakie.MatrixData",
+   "/en/api.html#MatrixMakie.Nonzero",
+   "/en/api.html#MatrixMakie.Source",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.MatrixLayout",
+   "/en/api.html#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.GlyphLegend",
+   "/en/api.html#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}"
+  ]
+ },
+ "en/generated/cases/large.html": {
+  "title": "Large matrices | MatrixMakie.jl",
+  "ids": [
+   "Large-matrices",
+   "Break-down-the-two-annual-totals"
+  ],
+  "images": [
+   {
+    "src": "/assets/nonzero.d3JjIlKt.png",
+    "alt": "Dots mark species reported on at least one checklist"
+   },
+   {
+    "src": "/assets/years.BDTdWXZo.png",
+    "alt": "Teal dots grouped into blocks for 2005, 2006 and 2007"
+   },
+   {
+    "src": "/assets/window.D9O5rNX6.png",
+    "alt": "The pratincole and redstart are adjacent after sorting by reports at Wuxi"
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "Yellow highlights behind two seasonal glyphs at Wuxi"
+   },
+   {
+    "src": "/assets/wuxi.uRd3j6j_.png",
+    "alt": "The pratincole has four reports in both spring and summer, one in autumn and none in winter. Redstart reports peak at five in winter."
+   }
+  ],
+  "links": [
+   "#Large-matrices",
+   "./../start/first_heatmap.html",
+   "./large/sparse.html#Plot-only-nonzero-cells",
+   "./large/sparse.html#Group-columns-by-year",
+   "./large/sparse.html#Zoom-in-on-Wuxi",
+   "./large/sparse.html#Compare-seasons-with-petals",
+   "#Break-down-the-two-annual-totals",
+   "./large/sparse.html",
+   "https://ipt.taibif.tw/resource?r=cwbfbrd&v=1.6",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ "en/generated/cases/layout/annotations.html": {
+  "title": "Heatmaps with categorical annotations and marginal statistics | MatrixMakie.jl",
+  "ids": [
+   "Heatmaps-with-categorical-annotations-and-marginal-statistics",
+   "Keep-the-blocks-and-add-variable-types",
+   "Draw-two-strips-above-and-two-on-the-left",
+   "Compare-means-above-and-count-strong-pairs-on-the-right",
+   "Zoom-into-the-last-block"
+  ],
+  "images": [
+   {
+    "src": "/assets/strips.B4w66dWj.png",
+    "alt": "The outer strips show three families. The inner strips mark drat, am and gear in light blue, pink and dark blue."
+   },
+   {
+    "src": "/assets/annotations.C5IdzHxH.png",
+    "alt": "Bars follow the unequal cells. The bar above mpg reaches about 0.67, and the bar on its right reaches 4."
+   },
+   {
+    "src": "/assets/road.CLsfrYFx.png",
+    "alt": "Only mpg, wt and qsec remain in view. The strips and bars expand with the cells and the mpg count stays at 4."
+   }
+  ],
+  "links": [
+   "#Heatmaps-with-categorical-annotations-and-marginal-statistics",
+   "./blocks.html",
+   "#Keep-the-blocks-and-add-variable-types",
+   "#Draw-two-strips-above-and-two-on-the-left",
+   "#Compare-means-above-and-count-strong-pairs-on-the-right",
+   "#Zoom-into-the-last-block",
+   "./trees.html",
+   "/en/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "/en/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/cases/layout/blocks.html": {
+  "title": "Unequal cell sizes, block gaps and region masks | MatrixMakie.jl",
+  "ids": [
+   "Unequal-cell-sizes,-block-gaps-and-region-masks",
+   "Enlarge-two-columns-and-their-matching-rows",
+   "Arrange-the-three-families-in-contiguous-blocks",
+   "Label-strong-pairs-within-each-family"
+  ],
+  "images": [
+   {
+    "src": "/assets/weighted.Bj04_doN.png",
+    "alt": "The first and sixth rows and columns are enlarged in the original order. Their off-diagonal intersections are dark red."
+   },
+   {
+    "src": "/assets/blocks.C4Bwztrt.png",
+    "alt": "Three families form nine blocks. The second gap is twice as wide as the first, with mpg and wt adjacent in the bottom right block."
+   },
+   {
+    "src": "/assets/within.DgLYAXOk.png",
+    "alt": "Eleven strong pairs are labeled in the upper halves of the diagonal blocks. Only mpg and wt carry a label of −0.87 in the last block."
+   }
+  ],
+  "links": [
+   "#Unequal-cell-sizes,-block-gaps-and-region-masks",
+   "./../layout.html",
+   "#Enlarge-two-columns-and-their-matching-rows",
+   "#Arrange-the-three-families-in-contiguous-blocks",
+   "#Label-strong-pairs-within-each-family",
+   "./annotations.html",
+   "/en/api.html#MatrixMakie.MatrixData",
+   "/en/api.html#MatrixMakie.MatrixLayout",
+   "/en/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "/en/api.html#MatrixMakie.Upper",
+   "/en/api.html#MatrixMakie.Where"
+  ]
+ },
+ "en/generated/cases/layout/trees.html": {
+  "title": "Aligning matrices with external dendrograms | MatrixMakie.jl",
+  "ids": [
+   "Aligning-matrices-with-external-dendrograms",
+   "Read-the-leaf-order-and-merge-table",
+   "Use-the-same-leaf-order-on-both-axes",
+   "Create-the-matrix-plot",
+   "Create-the-category-strips",
+   "Add-strong-correlation-counts-on-the-right",
+   "Align-leaves-with-Makie’s-dendrogram!",
+   "Open-gaps-at-the-tree-cut"
+  ],
+  "images": [
+   {
+    "src": "/assets/ordered.C3mUU7QN.png",
+    "alt": "The heatmap in leaf order places wt and mpg side by side. Both have purple outer strips and bars reaching 4."
+   },
+   {
+    "src": "/assets/leaves.DXfIouVw.png",
+    "alt": "Trees above and to the left meet the column and row centers. Leaves seven and eight align with the enlarged wt and mpg cells."
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "Colored branches align with three blocks. The middle cluster mixes engine and road variables, with −0.87 at wt and mpg."
+   }
+  ],
+  "links": [
+   "#Aligning-matrices-with-external-dendrograms",
+   "./annotations.html",
+   "#Read-the-leaf-order-and-merge-table",
+   "#Use-the-same-leaf-order-on-both-axes",
+   "#Create-the-matrix-plot",
+   "#Create-the-category-strips",
+   "./annotations.html",
+   "#Add-strong-correlation-counts-on-the-right",
+   "#Align-leaves-with-Makie’s-dendrogram!",
+   "https://docs.makie.org/stable/reference/plots/dendrogram",
+   "https://docs.makie.org/dev/reference/plots/dendrogram#absolute",
+   "#Open-gaps-at-the-tree-cut",
+   "./blocks.html",
+   "/en/api.html#MatrixMakie.MatrixLayout",
+   "/en/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "/en/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/en/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "en/generated/cases/layout.html": {
+  "title": "Layout and alignment | MatrixMakie.jl",
+  "ids": [
+   "Layout-and-alignment",
+   "Start-with-a-single-row"
+  ],
+  "images": [
+   {
+    "src": "/assets/within.DgLYAXOk.png",
+    "alt": "Nine blocks of unequal cells with labels on strong pairs within each family"
+   },
+   {
+    "src": "/assets/strips.B4w66dWj.png",
+    "alt": "Two strips above and to the left encode family and variable type"
+   },
+   {
+    "src": "/assets/annotations.C5IdzHxH.png",
+    "alt": "Bars above show mean absolute correlations and bars on the right count strong pairs"
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "Trees above and to the left align with cells of unequal sizes"
+   },
+   {
+    "src": "/assets/mpg.CL53Nmsd.png",
+    "alt": "Eleven correlations for mpg in original order. The sixth cell, wt, is dark red and labeled −0.87."
+   }
+  ],
+  "links": [
+   "#Layout-and-alignment",
+   "./correlation.html",
+   "./../start/first_heatmap.html",
+   "./layout/blocks.html",
+   "./layout/annotations.html",
+   "./layout/annotations.html#Compare-means-above-and-count-strong-pairs-on-the-right",
+   "./layout/trees.html",
+   "#Start-with-a-single-row",
+   "./layout/blocks.html"
+  ]
+ },
+ "en/generated/cases.html": {
+  "title": "Examples | MatrixMakie.jl",
+  "ids": [
+   "Examples"
+  ],
+  "images": [
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "alt": "Red and blue ellipses above blue diagonal lines in a matrix of vehicle correlations"
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "A clustered heatmap of vehicle variables with tree leaves, strips and bars aligned to unequal cells"
+   },
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "Paired blue arrows show the volume and rate of reads and writes between storage and compute nodes"
+   },
+   {
+    "src": "/assets/day.BV0VfM2a.png",
+    "alt": "Arrows, gust rings and rain drops over wind tiles at seven weather stations"
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "Seasonal petals for six birds at seven localities with two Wuxi records highlighted"
+   },
+   {
+    "src": "/assets/reversals.CDa5URuU.png",
+    "alt": "Double arcs for eight lake measurements with five sign reversals in yellow"
+   }
+  ],
+  "links": [
+   "#Examples",
+   "./cases/correlation.html",
+   "./cases/layout.html",
+   "./cases/data.html",
+   "./cases/interaction.html",
+   "./cases/large.html",
+   "./cases/custom.html",
+   "./triangles.html",
+   "./cases/correlation/staircase.html",
+   "./cases/correlation/significance.html",
+   "./cases/layout/blocks.html",
+   "./cases/layout/annotations.html",
+   "./cases/layout/trees.html",
+   "./cases/data/flows.html",
+   "./cases/data/intervals.html",
+   "./cases/data/relations.html",
+   "./cases/interaction/layers.html",
+   "./cases/interaction/picking.html",
+   "./cases/large/sparse.html",
+   "./cases/custom/glyphs.html",
+   "./cases/custom/mappings.html",
+   "./cases/custom/legends.html",
+   "./cases/custom/masks.html"
+  ]
+ },
+ "en/generated/guide/axes/cells.html": {
+  "title": "Cell positions and coordinate lookup | MatrixMakie.jl",
+  "ids": [
+   "Cell-positions-and-coordinate-lookup",
+   "Distinguish-original-and-display-indices",
+   "Use-bounds-and-anchors-for-Makie-annotations",
+   "Look-up-a-cell-from-data-coordinates",
+   "Edges-and-gaps",
+   "Data-coordinates-and-two-pixel-origins"
+  ],
+  "images": [
+   {
+    "src": "/assets/cells.B-M69TpA.png",
+    "alt": "An orange outline marks F10 in S1. The white dot on the red bubble marks the center and the orange dot the top right corner."
+   }
+  ],
+  "links": [
+   "#Cell-positions-and-coordinate-lookup",
+   "#Distinguish-original-and-display-indices",
+   "./layout.html",
+   "#Use-bounds-and-anchors-for-Makie-annotations",
+   "./layers.html",
+   "#Look-up-a-cell-from-data-coordinates",
+   "#Edges-and-gaps",
+   "#Data-coordinates-and-two-pixel-origins",
+   "./picking.html",
+   "./layout.html",
+   "/en/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/en/api.html#MatrixMakie.cellrect-Tuple{MatrixLayout, Integer, Integer}",
+   "/en/api.html#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "/en/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "en/generated/guide/axes/data.html": {
+  "title": "Matrices and row and column metadata | MatrixMakie.jl",
+  "ids": [
+   "Matrices-and-row-and-column-metadata",
+   "One-matrix-or-several-named-matrices",
+   "Choose-fields-for-labels-and-weights",
+   "Read-several-fields-in-one-cell",
+   "Sparse-input"
+  ],
+  "images": [
+   {
+    "src": "/assets/metadata.BVQc0Glr.png",
+    "alt": "The third row, S1, is taller. White labels show flagged values including minus 0.92 at S1 and F10."
+   },
+   {
+    "src": "/assets/sparse.Cb1SU0lS.png",
+    "alt": "The sparse matrix retains only the red and blue bubbles labeled in the previous plot."
+   }
+  ],
+  "links": [
+   "#Matrices-and-row-and-column-metadata",
+   "#One-matrix-or-several-named-matrices",
+   "#Choose-fields-for-labels-and-weights",
+   "./updates.html",
+   "#Read-several-fields-in-one-cell",
+   "#Sparse-input",
+   "/en/api.html#MatrixMakie.MatrixData",
+   "/en/api.html#MatrixMakie.Nonzero",
+   "/en/api.html#MatrixMakie.Source"
+  ]
+ },
+ "en/generated/guide/axes/grid.html": {
+  "title": "Axes, ticks and grids | MatrixMakie.jl",
+  "ids": [
+   "Axes,-ticks-and-grids",
+   "Control-aspect,-limits-and-ticks",
+   "Distinguish-cell-borders-from-block-outlines",
+   "Select-glyphs-and-grid-lines-separately",
+   "Outline-only-the-two-diagonal-blocks"
+  ],
+  "images": [
+   {
+    "src": "/assets/grid.COtsG0yF.png",
+    "alt": "Ticks align with bubbles. Light gray lines separate cells and dark outlines enclose four blocks."
+   },
+   {
+    "src": "/assets/zoom.BPsKbti5.png",
+    "alt": "Zooming shows the four rows and five columns with negative means. F10 remains wider."
+   },
+   {
+    "src": "/assets/regions.C1ztK-3S.png",
+    "alt": "Identical upper-triangle bubbles on a full grid and a staircase grid."
+   },
+   {
+    "src": "/assets/diagonal-blocks.DaqpTt02.png",
+    "alt": "Two dark squares meet at one corner. Cross-group bubbles and thin grid lines remain visible outside the squares."
+   },
+   {
+    "src": "/assets/one-block.Tq69Fdrp.png",
+    "alt": "Only the upper right block of five rows by six columns is outlined."
+   }
+  ],
+  "links": [
+   "#Axes,-ticks-and-grids",
+   "#Control-aspect,-limits-and-ticks",
+   "#Distinguish-cell-borders-from-block-outlines",
+   "#Select-glyphs-and-grid-lines-separately",
+   "./cells.html",
+   "#Outline-only-the-two-diagonal-blocks",
+   "./layout.html",
+   "/en/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.Upper",
+   "/en/api.html#MatrixMakie.Lower",
+   "/en/api.html#MatrixMakie.Diag",
+   "/en/api.html#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "/en/api.html#MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "/en/api.html#MatrixMakie.Where"
+  ]
+ },
+ "en/generated/guide/axes/layers.html": {
+  "title": "Creating plots and adding layers | MatrixMakie.jl",
+  "ids": [
+   "Creating-plots-and-adding-layers",
+   "Create-a-figure-and-axis",
+   "Add-markers-to-an-existing-layer",
+   "Reuse-a-configuration-on-an-existing-Axis",
+   "Choose-a-calling-form"
+  ],
+  "images": [
+   {
+    "src": "/assets/layers.Bsu_vOs6.png",
+    "alt": "White stars on large blue bubbles and gold diamonds on large red bubbles, with a colorbar from minus one to one."
+   },
+   {
+    "src": "/assets/reuse.B3D7Idc8.png",
+    "alt": "Only F8 in S4 at the bottom right retains a star at the higher threshold."
+   }
+  ],
+  "links": [
+   "#Creating-plots-and-adding-layers",
+   "#Create-a-figure-and-axis",
+   "#Add-markers-to-an-existing-layer",
+   "#Reuse-a-configuration-on-an-existing-Axis",
+   "#Choose-a-calling-form",
+   "./grid.html",
+   "./updates.html",
+   "/en/api.html#MatrixMakie.matrixplot",
+   "/en/api.html#MatrixMakie.matrixplot!",
+   "/en/api.html#MatrixMakie.MatrixPlot",
+   "/en/api.html#MatrixMakie.Layer"
+  ]
+ },
+ "en/generated/guide/axes/layout.html": {
+  "title": "Row and column layout | MatrixMakie.jl",
+  "ids": [
+   "Row-and-column-layout",
+   "Rows-run-down-and-columns-run-across",
+   "Reorder-rows-and-columns-independently",
+   "Split-consecutive-groups-after-reordering",
+   "Read-input-values-by-block",
+   "Plot-and-inspect-the-current-layout",
+   "From-fixed-distances-to-a-boundary-function",
+   "Set-distances-by-category-level",
+   "Keep-separators-and-labels-in-sync",
+   "Shade-the-viewport-or-just-the-matrix"
+  ],
+  "images": [
+   {
+    "src": "/assets/layout.DMbvAwsC.png",
+    "alt": "Four blocks of bubbles. The taller third row and wider third column intersect at S1 and F10."
+   },
+   {
+    "src": "/assets/gap-team.s2BPaRCa.png",
+    "alt": "Labels identify each gap. The top purple line marks a change of team."
+   },
+   {
+    "src": "/assets/gap-campus.ErdfmXbZ.png",
+    "alt": "The top line turns green and reads campus. All other separators and cells stay in place."
+   }
+  ],
+  "links": [
+   "#Row-and-column-layout",
+   "#Rows-run-down-and-columns-run-across",
+   "#Reorder-rows-and-columns-independently",
+   "#Split-consecutive-groups-after-reordering",
+   "#Read-input-values-by-block",
+   "#Plot-and-inspect-the-current-layout",
+   "./marginals.html",
+   "#From-fixed-distances-to-a-boundary-function",
+   "#Set-distances-by-category-level",
+   "#Keep-separators-and-labels-in-sync",
+   "./updates.html",
+   "#Shade-the-viewport-or-just-the-matrix",
+   "/en/api.html#MatrixMakie.MatrixLayout",
+   "/en/api.html#MatrixMakie.matrixlayout-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/en/api.html#MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "/en/api.html#MatrixMakie.colblocks-Tuple{MatrixLayout}",
+   "/en/api.html#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "/en/api.html#MatrixMakie.LevelGaps",
+   "/en/api.html#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "/en/api.html#MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "/en/api.html#MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}",
+   "/en/api.html#MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "en/generated/guide/axes/marginals.html": {
+  "title": "Marginal axes and external plots | MatrixMakie.jl",
+  "ids": [
+   "Marginal-axes-and-external-plots",
+   "Reserve-space-for-the-matrix-and-its-margins",
+   "Read-positions-and-data-in-display-order",
+   "Align-the-line-and-row-densities",
+   "Update-data-and-zoom-linked-axes"
+  ],
+  "images": [
+   {
+    "src": "/assets/marginals.edzJQycd.png",
+    "alt": "Ten markers align with column centers. Eight red and blue density curves show the row distributions."
+   },
+   {
+    "src": "/assets/marginals_zoom.-pNqf0VV.png",
+    "alt": "After zooming into the top left block, the F10 mean is just above zero and the S1 density aligns with the third row."
+   }
+  ],
+  "links": [
+   "#Marginal-axes-and-external-plots",
+   "#Reserve-space-for-the-matrix-and-its-margins",
+   "#Read-positions-and-data-in-display-order",
+   "#Align-the-line-and-row-densities",
+   "#Update-data-and-zoom-linked-axes",
+   "./layout.html",
+   "/en/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "/en/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/en/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "en/generated/guide/axes/picking.html": {
+  "title": "Mouse position and glyph picking | MatrixMakie.jl",
+  "ids": [
+   "Mouse-position-and-glyph-picking",
+   "Set-up-empty-cells,-a-gap-and-overlapping-markers",
+   "Click-in-a-GLMakie-window",
+   "Try-four-positions-in-the-third-row",
+   "Stop-listening"
+  ],
+  "images": [
+   {
+    "src": "/assets/picking.CTvQOhyK.png",
+    "alt": "A white star covers the red F10 bubble in row 3. The first cell past the gap, F6, is empty."
+   }
+  ],
+  "links": [
+   "#Mouse-position-and-glyph-picking",
+   "#Set-up-empty-cells,-a-gap-and-overlapping-markers",
+   "./cells.html",
+   "#Click-in-a-GLMakie-window",
+   "#Try-four-positions-in-the-third-row",
+   "#Stop-listening",
+   "/en/api.html#MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/guide/axes/updates.html": {
+  "title": "Updates, visibility and removal | MatrixMakie.jl",
+  "ids": [
+   "Updates,-visibility-and-removal",
+   "Set-up-two-data-bindings",
+   "Replace-matrices-or-report-in-place-edits",
+   "Update-shared-metadata",
+   "Layer-attributes-and-group-visibility",
+   "Change-shape-and-layout-together",
+   "Remove-one-layer-or-the-whole-matrix"
+  ],
+  "images": [
+   {
+    "src": "/assets/before.6n71rGhj.png",
+    "alt": "White stars flag values of at least 0.90. The red F10 bubble in S1 has a gold review marker."
+   },
+   {
+    "src": "/assets/changed.DCHP_2pw.png",
+    "alt": "Row three is taller and relabeled S1a. The blue F10 and F6 bubbles both have stars."
+   },
+   {
+    "src": "/assets/resized.BrTEVzhR.png",
+    "alt": "Back at eight rows and ten columns, F10 in S1a retains a star while F6 shows only a blue bubble."
+   }
+  ],
+  "links": [
+   "#Updates,-visibility-and-removal",
+   "#Set-up-two-data-bindings",
+   "#Replace-matrices-or-report-in-place-edits",
+   "#Update-shared-metadata",
+   "#Layer-attributes-and-group-visibility",
+   "#Change-shape-and-layout-together",
+   "./grid.html",
+   "#Remove-one-layer-or-the-whole-matrix",
+   "./layout.html",
+   "/en/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "/en/api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "/en/api.html#MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/guide/axes.html": {
+  "title": "Grids and axes | MatrixMakie.jl",
+  "ids": [
+   "Grids-and-axes",
+   "Start-with-one-cell"
+  ],
+  "images": [
+   {
+    "src": "/assets/layers.Bsu_vOs6.png",
+    "alt": "Stars and diamonds mark large positive and negative deviations"
+   },
+   {
+    "src": "/assets/metadata.BVQc0Glr.png",
+    "alt": "A taller sample row and labeled bubbles"
+   },
+   {
+    "src": "/assets/layout.DMbvAwsC.png",
+    "alt": "Four blocks ordered by mean with a taller S1 and wider F10"
+   },
+   {
+    "src": "/assets/grid.COtsG0yF.png",
+    "alt": "Light cell borders and four dark block outlines"
+   },
+   {
+    "src": "/assets/cells.B-M69TpA.png",
+    "alt": "Center and top right corner of the cell at S1 and F10"
+   },
+   {
+    "src": "/assets/marginals.edzJQycd.png",
+    "alt": "Column means and row densities aligned with the bubbles"
+   },
+   {
+    "src": "/assets/resized.BrTEVzhR.png",
+    "alt": "All eight rows restored with updated thresholds and row heights"
+   },
+   {
+    "src": "/assets/picking.CTvQOhyK.png",
+    "alt": "A star on a red bubble, an empty cell and a gap"
+   }
+  ],
+  "links": [
+   "#Grids-and-axes",
+   "./../start/first_heatmap.html",
+   "./axes/layers.html",
+   "./axes/data.html",
+   "./axes/layout.html",
+   "./axes/grid.html",
+   "./axes/cells.html",
+   "./axes/marginals.html",
+   "./axes/updates.html",
+   "./axes/picking.html",
+   "#Start-with-one-cell",
+   "./axes/cells.html"
+  ]
+ },
+ "en/generated/guide/glyphs/bars.html": {
+  "title": "Bars and lollipops | MatrixMakie.jl",
+  "ids": [
+   "Bars-and-lollipops",
+   "Signed-heights-from-the-cell-center",
+   "Units-when-switching-direction",
+   "Distinguish-the-baseline,-stem-and-endpoint"
+  ],
+  "images": [
+   {
+    "src": "/assets/bars.BK0ok7BD.png",
+    "alt": "Blue bars rise and orange bars fall. March at Hub 1 shows only a baseline."
+   },
+   {
+    "src": "/assets/horizontal.BaTeWJW7.png",
+    "alt": "The same flows as horizontal bars with positive values to the right of a dashed vertical baseline."
+   },
+   {
+    "src": "/assets/lollipops.BG9rTK2L.png",
+    "alt": "Solid stems connect each baseline to an orange diamond on the left or a blue circle on the right."
+   }
+  ],
+  "links": [
+   "#Bars-and-lollipops",
+   "#Signed-heights-from-the-cell-center",
+   "#Units-when-switching-direction",
+   "#Distinguish-the-baseline,-stem-and-endpoint",
+   "/en/api.html#MatrixMakie.Bar",
+   "/en/api.html#MatrixMakie.Lollipop",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.Levels"
+  ]
+ },
+ "en/generated/guide/glyphs/custom_glyphs.html": {
+  "title": "Custom glyphs | MatrixMakie.jl",
+  "ids": [
+   "Custom-glyphs",
+   "Summarize-each-cell",
+   "Combine-polygons,-lines,-markers-and-text-with-pen",
+   "Trace-the-mapping-in-one-cell",
+   "Draw-a-droplet-with-a-Bézier-path",
+   "Choose-a-path-mode-and-export-vectors"
+  ],
+  "images": [
+   {
+    "src": "/assets/interval.C_9uA7To.png",
+    "alt": "Each track shares a millimeter scale. Bands show interquartile ranges and dots and labels show medians."
+   },
+   {
+    "src": "/assets/interval_detail.PVvK-UZz.png",
+    "alt": "June at G6. The gray track spans the shared scale. The band and end caps mark the interquartile range. The dot locates the median and 138 gives its rounded value."
+   },
+   {
+    "src": "/assets/rainfall.BGhlklbP.svg",
+    "alt": "In the exported SVG, drop area follows median rainfall. The wet season has larger, darker drops."
+   }
+  ],
+  "links": [
+   "#Custom-glyphs",
+   "#Summarize-each-cell",
+   "#Combine-polygons,-lines,-markers-and-text-with-pen",
+   "#Trace-the-mapping-in-one-cell",
+   "./units.html",
+   "#Draw-a-droplet-with-a-Bézier-path",
+   "#Choose-a-path-mode-and-export-vectors",
+   "/en/api.html#MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}",
+   "/en/api.html#MatrixMakie.cw",
+   "/en/api.html#MatrixMakie.ch",
+   "/en/api.html#MatrixMakie.cs",
+   "/en/api.html#MatrixMakie.px"
+  ]
+ },
+ "en/generated/guide/glyphs/custom_scales.html": {
+  "title": "Custom scales | MatrixMakie.jl",
+  "ids": [
+   "Custom-scales",
+   "Start-with-a-linear-mapping",
+   "Prepare-the-scale-and-map-one-observation",
+   "Describe-bounds-and-colorbar-ticks",
+   "Apply-the-custom-scale-and-verify-the-ticks",
+   "Update-the-data"
+  ],
+  "images": [
+   {
+    "src": "/assets/linear.C-jFIZWS.png",
+    "alt": "Two bright spikes dominate the linear heatmap and routine readings have similar colors."
+   },
+   {
+    "src": "/assets/rank.zKlCfKWs.png",
+    "alt": "Empirical ranks separate typical readings. Tick positions show ranks and labels show milliseconds."
+   },
+   {
+    "src": "/assets/rank_update.B-9AMfQX.png",
+    "alt": "The largest tick and matrix colors update after retesting both spikes."
+   }
+  ],
+  "links": [
+   "#Custom-scales",
+   "#Start-with-a-linear-mapping",
+   "#Prepare-the-scale-and-map-one-observation",
+   "#Describe-bounds-and-colorbar-ticks",
+   "#Apply-the-custom-scale-and-verify-the-ticks",
+   "./scales.html",
+   "#Update-the-data",
+   "/en/api.html#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "/en/api.html#MatrixMakie.domain-Tuple{MatrixMakie.PreparedScale}",
+   "/en/api.html#MatrixMakie.outputrange-Tuple{MatrixMakie.PreparedScale}",
+   "/en/api.html#MatrixMakie.get_ticks",
+   "/en/api.html#MatrixMakie.get_ticklabels"
+  ]
+ },
+ "en/generated/guide/glyphs/encoding.html": {
+  "title": "Mapping data to glyph parameters | MatrixMakie.jl",
+  "ids": [
+   "Mapping-data-to-glyph-parameters",
+   "Constants,-named-matrices-and-cell-functions",
+   "Derive-observations-before-mapping",
+   "Return-a-complete-set-of-channels",
+   "Choose-the-statistical-sample-with-scope"
+  ],
+  "images": [
+   {
+    "src": "/assets/encoding.XdJ21Vsf.png",
+    "alt": "Large bubbles at peak hours. Outlines indicate at least 90% occupancy and color shows minutes late."
+   },
+   {
+    "src": "/assets/occupancy.BTxo0seU.png",
+    "alt": "Area now represents occupancy. Labels identify departures near capacity."
+   },
+   {
+    "src": "/assets/late_only.S5DZhxTJ.png",
+    "alt": "On-time cells are blank. The colorbar begins at the smallest positive delay."
+   }
+  ],
+  "links": [
+   "#Mapping-data-to-glyph-parameters",
+   "#Constants,-named-matrices-and-cell-functions",
+   "#Derive-observations-before-mapping",
+   "#Return-a-complete-set-of-channels",
+   "#Choose-the-statistical-sample-with-scope",
+   "/en/api.html#MatrixMakie.Source",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.Bins",
+   "/en/api.html#MatrixMakie.Nonzero"
+  ]
+ },
+ "en/generated/guide/glyphs/markers.html": {
+  "title": "Bubbles and markers | MatrixMakie.jl",
+  "ids": [
+   "Bubbles-and-markers",
+   "Compare-hours-by-area",
+   "Show-direction-with-shape,-dimensions-and-rotation"
+  ],
+  "images": [
+   {
+    "src": "/assets/bubbles.CYBCLNfp.png",
+    "alt": "Area grows with windy hours. Samples show 25, 100 and 400 hours."
+   },
+   {
+    "src": "/assets/wind.DIB6hnLv.png",
+    "alt": "Triangle tips show direction of travel. Darker triangles indicate higher mean speeds."
+   }
+  ],
+  "links": [
+   "#Bubbles-and-markers",
+   "#Compare-hours-by-area",
+   "#Show-direction-with-shape,-dimensions-and-rotation",
+   "./scales.html",
+   "/en/api.html#MatrixMakie.Bubble",
+   "/en/api.html#MatrixMakie.Marker",
+   "/en/api.html#MatrixMakie.cs",
+   "/en/api.html#MatrixMakie.cw",
+   "/en/api.html#MatrixMakie.ch"
+  ]
+ },
+ "en/generated/guide/glyphs/masks.html": {
+  "title": "Selecting cells | MatrixMakie.jl",
+  "ids": [
+   "Selecting-cells",
+   "Split-the-display-into-regions",
+   "Combine-position-and-data-filters",
+   "Select-nonzero-sparse-entries"
+  ],
+  "images": [
+   {
+    "src": "/assets/masks.D2YI_0ky.png",
+    "alt": "Three units form diagonal blocks with bubbles below and coefficients above."
+   },
+   {
+    "src": "/assets/sparse_pairs.CgNj2x_q.png",
+    "alt": "Strong off-diagonal pairs remain. Reversed sensors form red bubbles in each block."
+   }
+  ],
+  "links": [
+   "#Selecting-cells",
+   "#Split-the-display-into-regions",
+   "#Combine-position-and-data-filters",
+   "./encoding.html",
+   "#Select-nonzero-sparse-entries",
+   "./../axes/grid.html",
+   "/en/api.html#MatrixMakie.Upper",
+   "/en/api.html#MatrixMakie.Lower",
+   "/en/api.html#MatrixMakie.Diag",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.Nonzero"
+  ]
+ },
+ "en/generated/guide/glyphs/scales.html": {
+  "title": "Continuous, categorical and binned scales | MatrixMakie.jl",
+  "ids": [
+   "Continuous,-categorical-and-binned-scales",
+   "Input-domain-and-output-range",
+   "Prepare-scales-per-row,-column-or-group",
+   "Categories-and-bins",
+   "Share-domains-across-channels-and-layers"
+  ],
+  "images": [
+   {
+    "src": "/assets/sales.C8qm2E37.png",
+    "alt": "Bubble areas use a common sales scale. Larger stores dominate the lower rows."
+   },
+   {
+    "src": "/assets/within.Ddt3LuNA.png",
+    "alt": "Per-store normalization makes seasonal peaks visible in smaller stores."
+   },
+   {
+    "src": "/assets/levels.Bpe04fO5.png",
+    "alt": "Circles and diamonds distinguish store formats. Orange and teal flag sales outside the target band."
+   },
+   {
+    "src": "/assets/shared.GAFXf9gs.png",
+    "alt": "Solid blue-green disks and orange target rings share a diameter scale. Color shows actual sales."
+   }
+  ],
+  "links": [
+   "#Continuous,-categorical-and-binned-scales",
+   "#Input-domain-and-output-range",
+   "./styles.html",
+   "#Prepare-scales-per-row,-column-or-group",
+   "#Categories-and-bins",
+   "#Share-domains-across-channels-and-layers",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.Levels",
+   "/en/api.html#MatrixMakie.Bins",
+   "/en/api.html#MatrixMakie.Source"
+  ]
+ },
+ "en/generated/guide/glyphs/sectors.html": {
+  "title": "Sectors and dials | MatrixMakie.jl",
+  "ids": [
+   "Sectors-and-dials",
+   "Show-fractions-by-sector-area",
+   "Configure-the-arc-and-needle-separately"
+  ],
+  "images": [
+   {
+    "src": "/assets/sectors.DZbnHR48.png",
+    "alt": "Clockwise fills from twelve o’clock. The first station starts full, half full, quarter full and empty."
+   },
+   {
+    "src": "/assets/sector_turn.B4WM2ZZs.png",
+    "alt": "Counterclockwise fills start at three o’clock. The quarter disk in row one points up and right."
+   },
+   {
+    "src": "/assets/dials.UZ7kUGQw.png",
+    "alt": "Dials run from empty on the left to full on the right. Residential and office stations move in opposite directions."
+   }
+  ],
+  "links": [
+   "#Sectors-and-dials",
+   "#Show-fractions-by-sector-area",
+   "#Configure-the-arc-and-needle-separately",
+   "/en/api.html#MatrixMakie.Sector",
+   "/en/api.html#MatrixMakie.Dial",
+   "/en/api.html#MatrixMakie.Bins",
+   "/en/api.html#MatrixMakie.Scale"
+  ]
+ },
+ "en/generated/guide/glyphs/styles.html": {
+  "title": "Colors, styles and missing values | MatrixMakie.jl",
+  "ids": [
+   "Colors,-styles-and-missing-values",
+   "Theme,-shared-defaults-and-layer-overrides",
+   "Map-fill-and-stroke-separately",
+   "What-a-missing-color-can-replace"
+  ],
+  "images": [
+   {
+    "src": "/assets/theme.D9GKpll-.png",
+    "alt": "Teal disks use shared defaults. White diamonds mark months with fewer than 17 valid days."
+   },
+   {
+    "src": "/assets/styles.BqguLvKj.png",
+    "alt": "T1 starts with zero, a cold extreme, a hot extreme and a missing observation. Outlines show valid days independently."
+   },
+   {
+    "src": "/assets/missing.BfM5i33E.png",
+    "alt": "With no replacement color three cells are blank. Zero retains its pale fill and outline."
+   }
+  ],
+  "links": [
+   "#Colors,-styles-and-missing-values",
+   "#Theme,-shared-defaults-and-layer-overrides",
+   "#Map-fill-and-stroke-separately",
+   "#What-a-missing-color-can-replace",
+   "./../axes/grid.html",
+   "/en/api.html#MatrixMakie.matrixplot",
+   "/en/api.html#MatrixMakie.Layer",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "en/generated/guide/glyphs/tiles.html": {
+  "title": "Tiles and text | MatrixMakie.jl",
+  "ids": [
+   "Tiles-and-text",
+   "Default-heatmap",
+   "Fix-the-color-domain-and-label-readings",
+   "Label-only-station-extremes"
+  ],
+  "images": [
+   {
+    "src": "/assets/heatmap.N4KtPV7F.png",
+    "alt": "The default heatmap shows warmer temperatures around midyear."
+   },
+   {
+    "src": "/assets/tiles.1fiOfQ3L.png",
+    "alt": "Monthly means at cell centers with white labels on dark fills and dark labels on pale fills."
+   },
+   {
+    "src": "/assets/extremes.Q2ZRYhCT.png",
+    "alt": "Only the coldest and warmest months of each station retain labels."
+   }
+  ],
+  "links": [
+   "#Tiles-and-text",
+   "#Default-heatmap",
+   "./scales.html",
+   "#Fix-the-color-domain-and-label-readings",
+   "./custom_glyphs.html",
+   "#Label-only-station-extremes",
+   "/en/api.html#MatrixMakie.Tile",
+   "/en/api.html#MatrixMakie.NumberGlyph",
+   "/en/api.html#MatrixMakie.Where",
+   "/en/api.html#MatrixMakie.Scale"
+  ]
+ },
+ "en/generated/guide/glyphs/units.html": {
+  "title": "Local coordinates and sizes | MatrixMakie.jl",
+  "ids": [
+   "Local-coordinates-and-sizes",
+   "Cell-center-and-four-length-units",
+   "A-track-that-follows-cell-width",
+   "Unequal-columns-and-zoom"
+  ],
+  "images": [
+   {
+    "src": "/assets/cell_units.Dw18cVV0.png",
+    "alt": "The right and top edges are half a cell width and height from the origin. In this 600 by 400 cell the shaded square has side 400 and the orange scale bar spans 80 logical pixels."
+   },
+   {
+    "src": "/assets/units.B5RLyq8L.png",
+    "alt": "Shift widths follow duration. Orange dots fall short of 80% and teal dots reach it."
+   },
+   {
+    "src": "/assets/tracks_zoom.DX-IqiQ1.png",
+    "alt": "Zoomed tracks and ticks stretch with their cells while strokes keep their width."
+   }
+  ],
+  "links": [
+   "#Local-coordinates-and-sizes",
+   "#Cell-center-and-four-length-units",
+   "#A-track-that-follows-cell-width",
+   "#Unequal-columns-and-zoom",
+   "./custom_glyphs.html",
+   "/en/api.html#MatrixMakie.cw",
+   "/en/api.html#MatrixMakie.ch",
+   "/en/api.html#MatrixMakie.cs",
+   "/en/api.html#MatrixMakie.px",
+   "/en/api.html#MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}"
+  ]
+ },
+ "en/generated/guide/glyphs.html": {
+  "title": "Glyphs and mappings | MatrixMakie.jl",
+  "ids": [
+   "Glyphs-and-mappings",
+   "Try-a-mapping"
+  ],
+  "images": [
+   {
+    "src": "/assets/atlas.Bqqmtrc8.png",
+    "alt": "One series shown with all eight built-in glyphs"
+   },
+   {
+    "src": "/assets/masks.D2YI_0ky.png",
+    "alt": "Sensor correlations as numbers above and bubbles below the diagonal"
+   },
+   {
+    "src": "/assets/occupancy.BTxo0seU.png",
+    "alt": "Bus occupancy by area and delay by color"
+   },
+   {
+    "src": "/assets/shared.GAFXf9gs.png",
+    "alt": "Sales and target rings with a shared scale"
+   },
+   {
+    "src": "/assets/units.B5RLyq8L.png",
+    "alt": "Runtime tracks scale with shift length"
+   },
+   {
+    "src": "/assets/styles.BqguLvKj.png",
+    "alt": "Temperature anomalies and coverage on separate palettes"
+   },
+   {
+    "src": "/assets/tiles.1fiOfQ3L.png",
+    "alt": "Monthly temperatures labeled to one decimal place"
+   },
+   {
+    "src": "/assets/wind.DIB6hnLv.png",
+    "alt": "Oriented triangles show wind direction and speed"
+   },
+   {
+    "src": "/assets/bars.BK0ok7BD.png",
+    "alt": "Signed monthly pallet flows by depot"
+   },
+   {
+    "src": "/assets/sectors.DZbnHR48.png",
+    "alt": "Sectors show the fraction of occupied bike docks"
+   },
+   {
+    "src": "/assets/drops.RirTQDJU.png",
+    "alt": "Bézier drops show median precipitation"
+   },
+   {
+    "src": "/assets/rank.zKlCfKWs.png",
+    "alt": "Service latencies colored by empirical rank"
+   },
+   {
+    "src": "/assets/routes.DkGnuKKg.png",
+    "alt": "Monthly on-time rates for eight routes. Dark stars flag rates below 80%."
+   }
+  ],
+  "links": [
+   "#Glyphs-and-mappings",
+   "./../start/first_heatmap.html",
+   "../builtin_glyphs.html",
+   "./glyphs/masks.html",
+   "./glyphs/encoding.html",
+   "./glyphs/scales.html",
+   "./glyphs/units.html",
+   "./glyphs/styles.html",
+   "./glyphs/tiles.html",
+   "./glyphs/markers.html",
+   "./glyphs/bars.html",
+   "./glyphs/sectors.html",
+   "./glyphs/custom_glyphs.html",
+   "./glyphs/custom_scales.html",
+   "#Try-a-mapping",
+   "./axes.html"
+  ]
+ },
+ "en/generated/guide/legend_presets/bubbles.html": {
+  "title": "Bubble sizes and endpoint labels | MatrixMakie.jl",
+  "ids": [
+   "Bubble-sizes-and-endpoint-labels",
+   "Place-both-keys-below-the-matrix",
+   "How-many-labels-for-sixteen-circles?",
+   "Fixed-values-and-samples-that-follow-the-data"
+  ],
+  "images": [
+   {
+    "src": "/assets/range.BCd4gMQv.png",
+    "alt": "Temperature and occupancy for five routes. A blue Min to red Max bar sits beside four black circles labeled only 25 and 100."
+   },
+   {
+    "src": "/assets/density.IL9V6C-i.png",
+    "alt": "Five rows of sixteen circles with 16, 2, 6, 0 and 2 labels. Row three reads 25%, 40%, 55%, 70%, 85%, 100%. The last row places both labels underneath."
+   },
+   {
+    "src": "/assets/resample.Bysgk9f_.png",
+    "alt": "After the maximum rises to 175, the fixed key still reads 25, 50, 75, 100. The lower key reads 25, 75, 125, 175."
+   }
+  ],
+  "links": [
+   "#Bubble-sizes-and-endpoint-labels",
+   "#Place-both-keys-below-the-matrix",
+   "#How-many-labels-for-sixteen-circles?",
+   "#Fixed-values-and-samples-that-follow-the-data",
+   "./../legends/colorbars.html",
+   "./../legends/channels.html",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.matrixplot",
+   "/en/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "en/generated/guide/legend_presets/gallery.html": {
+  "title": "Built-in glyph legend presets | MatrixMakie.jl",
+  "ids": [
+   "Built-in-glyph-legend-presets",
+   "Read-a-key-from-its-mapping",
+   "Rows,-columns-and-four-label-positions",
+   "When-there-is-no-matching-channel"
+  ],
+  "images": [
+   {
+    "src": "/assets/gallery.BtW147d9.png",
+    "alt": "Eight rows from bubbles to dials. Overrides show hollow circles, spaced swatches, smaller markers, larger letters, sectors starting at the right, horizontal bars, larger lollipop dots and longer dial arcs."
+   },
+   {
+    "src": "/assets/sides.DOQK7yFm.png",
+    "alt": "Circles, squares and triangles in rows and columns. A, B and C sit to the left, right, above or below each symbol."
+   }
+  ],
+  "links": [
+   "#Built-in-glyph-legend-presets",
+   "#Read-a-key-from-its-mapping",
+   "#Rows,-columns-and-four-label-positions",
+   "#When-there-is-no-matching-channel",
+   "./../legends/colorbars.html",
+   "./../legends/samples.html",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.GlyphLegend",
+   "/en/api.html#MatrixMakie.matrixplot!"
+  ]
+ },
+ "en/generated/guide/legend_presets.html": {
+  "title": "Legend presets | MatrixMakie.jl",
+  "ids": [
+   "Legend-presets",
+   "Choose-a-preset-by-glyph"
+  ],
+  "images": [
+   {
+    "src": "/assets/first_key.C1zwIrK0.png",
+    "alt": "Below four blue bubbles, a row of black circles grows in diameter from 25 to 100 with only the ends labeled."
+   },
+   {
+    "src": "/assets/range.BCd4gMQv.png",
+    "alt": "A route matrix with a temperature bar and occupancy key side by side"
+   },
+   {
+    "src": "/assets/gallery.BtW147d9.png",
+    "alt": "Eight rows comparing matrix cells, default presets and customized legends"
+   }
+  ],
+  "links": [
+   "#Legend-presets",
+   "./legend_presets/bubbles.html",
+   "./legend_presets/gallery.html",
+   "#Choose-a-preset-by-glyph",
+   "./legends/placement.html",
+   "./legends/colorbars.html",
+   "./legends/channels.html",
+   "./legends/samples.html",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.matrixplot"
+  ]
+ },
+ "en/generated/guide/legends/channels.html": {
+  "title": "Single-channel glyph legends | MatrixMakie.jl",
+  "ids": [
+   "Single-channel-glyph-legends",
+   "Continuous-sizes-and-sample-labels",
+   "Fixed-counts-or-evenly-spaced-inputs?",
+   "Categories-for-shapes-and-bins-for-sizes",
+   "From-a-text-key-to-complete-parameter-sets"
+  ],
+  "images": [
+   {
+    "src": "/assets/counts.CnO7bpd_.png",
+    "alt": "Monthly parcel volumes for eight hubs. The samples for one, four and nine thousand parcels have diameters in the ratio one to two to three."
+   },
+   {
+    "src": "/assets/even_counts.BlJ73t9T.png",
+    "alt": "A row with a label at zero and growing circles for four, eight and twelve thousand parcels."
+   },
+   {
+    "src": "/assets/modes.Ogl6MXNd.png",
+    "alt": "The top key varies shape at one size. The lower key uses circles to show three volume bands."
+   },
+   {
+    "src": "/assets/letters.C2eCpbog.png",
+    "alt": "Each cell shows A, B or C. The text key lists the corresponding intervals automatically."
+   },
+   {
+    "src": "/assets/grades.B2wmCStf.png",
+    "alt": "Teal A, golden B and red C appear together in both the matrix and the key."
+   }
+  ],
+  "links": [
+   "#Single-channel-glyph-legends",
+   "#Continuous-sizes-and-sample-labels",
+   "#Fixed-counts-or-evenly-spaced-inputs?",
+   "./../legend_presets/bubbles.html",
+   "#Categories-for-shapes-and-bins-for-sizes",
+   "./colorbars.html",
+   "#From-a-text-key-to-complete-parameter-sets",
+   "./samples.html",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.Scale",
+   "/en/api.html#MatrixMakie.Levels",
+   "/en/api.html#MatrixMakie.Bins",
+   "/en/api.html#MatrixMakie.Marker",
+   "/en/api.html#MatrixMakie.NumberGlyph"
+  ]
+ },
+ "en/generated/guide/legends/colorbars.html": {
+  "title": "Continuous colorbars | MatrixMakie.jl",
+  "ids": [
+   "Continuous-colorbars",
+   "Horizontal-fill-bar-and-vertical-stroke-bar",
+   "Trace-a-raw-value-to-its-tick-position",
+   "Reverse-the-output-range",
+   "Keep-the-ticks-and-show-fewer-labels",
+   "Relative-ticks-and-raw-ticks-for-one-group"
+  ],
+  "images": [
+   {
+    "src": "/assets/ports.CUXc6Uzh.png",
+    "alt": "Blue interiors use the logarithmic cargo bar below. Outlines use the wait time bar on the right. Bay exceeds 12 hours in September."
+   },
+   {
+    "src": "/assets/reversed.Ns3103uH.png",
+    "alt": "The horizontal bar now decreases from 100 to 1 thousand tonnes. Stroke colors and wait time ticks stay unchanged."
+   },
+   {
+    "src": "/assets/cargo_ticks.CWhMQod7.png",
+    "alt": "Two reversed logarithmic bars share four tick positions. The upper one reads 100 kt at left and 1 kt at right. The lower one has no labels."
+   },
+   {
+    "src": "/assets/port_groups.Dt7qSw2N.png",
+    "alt": "Ports use their own peaks. The two horizontal midpoints represent different tonnages but both match 50% on the vertical bar."
+   }
+  ],
+  "links": [
+   "#Continuous-colorbars",
+   "#Horizontal-fill-bar-and-vertical-stroke-bar",
+   "./../glyphs/styles.html",
+   "#Trace-a-raw-value-to-its-tick-position",
+   "./samples.html",
+   "#Reverse-the-output-range",
+   "#Keep-the-ticks-and-show-fewer-labels",
+   "./../legend_presets/bubbles.html",
+   "#Relative-ticks-and-raw-ticks-for-one-group",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.Source",
+   "/en/api.html#MatrixMakie.Scale"
+  ]
+ },
+ "en/generated/guide/legends/placement.html": {
+  "title": "Choosing and placing legends | MatrixMakie.jl",
+  "ids": [
+   "Choosing-and-placing-legends",
+   "Add-legends-on-the-right-when-creating-the-plot",
+   "Separate-size,-fill-and-red-outlines",
+   "Choose-the-layer,-channel-and-source",
+   "Place-a-legend-on-an-existing-axis-or-overlay"
+  ],
+  "images": [
+   {
+    "src": "/assets/automatic.ik5hg-Nh.png",
+    "alt": "Eight traffic sources by month, with an automatic fill colorbar and a visitor count legend on the right."
+   },
+   {
+    "src": "/assets/comparison.CTRYuIzi.png",
+    "alt": "Area shows visitors, the bottom scale runs from favoring A to favoring B, and three red rims mark adjusted values below 0.01."
+   },
+   {
+    "src": "/assets/read_bubble.D4WtCsYB.png",
+    "alt": "Email in April. Arrows link the q threshold to the red rim, log odds ratio to the fill, and visitor count to the diameter."
+   }
+  ],
+  "links": [
+   "#Choosing-and-placing-legends",
+   "#Add-legends-on-the-right-when-creating-the-plot",
+   "#Separate-size,-fill-and-red-outlines",
+   "#Choose-the-layer,-channel-and-source",
+   "./../legend_presets.html",
+   "#Place-a-legend-on-an-existing-axis-or-overlay",
+   "./channels.html",
+   "./samples.html",
+   "/en/api.html#MatrixMakie.matrixplot",
+   "/en/api.html#MatrixMakie.matrixplot!",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.GlyphLegend"
+  ]
+ },
+ "en/generated/guide/legends/samples.html": {
+  "title": "Multichannel and custom glyph legends | MatrixMakie.jl",
+  "ids": [
+   "Multichannel-and-custom-glyph-legends",
+   "One-glyph-with-two-sets-of-raw-samples",
+   "Follow-a-position-or-an-original-index",
+   "Final-parameters-and-data-updates",
+   "Arrange-the-same-samples-in-a-row",
+   "Choose-local-positions-yourself",
+   "Handle-out-of-bounds-samples-before-shrinking-the-matrix"
+  ],
+  "images": [
+   {
+    "src": "/assets/shifts.qb1j6Sia.png",
+    "alt": "Monthly waiting time changes by route with separate keys for minutes and counts."
+   },
+   {
+    "src": "/assets/indices.C3JCeNEQ.png",
+    "alt": "After reversing routes, Top row follows R8 with three dots on the right. R1 keeps its three dots on the left."
+   },
+   {
+    "src": "/assets/corrected.DnzVT3xB.png",
+    "alt": "Guide stays fixed. The R1 January sample and the first cell in the bottom row both turn orange."
+   },
+   {
+    "src": "/assets/wait_auto.BikVF6CQ.png",
+    "alt": "An automatic row of three waiting time samples, each with its label below."
+   },
+   {
+    "src": "/assets/wait_row.Dd_hDJcT.png",
+    "alt": "Three waiting time samples in a row, with a teal dot left of zero, a gray dot at zero and an orange dot to the right. Each label sits below its zero tick."
+   },
+   {
+    "src": "/assets/ten_months.D_BPxysg.png",
+    "alt": "Two horizontal keys below the ten-column matrix. Guide shows three sample symbols on the left and R1 shows January, June and October on the right."
+   }
+  ],
+  "links": [
+   "#Multichannel-and-custom-glyph-legends",
+   "#One-glyph-with-two-sets-of-raw-samples",
+   "./../glyphs/custom_glyphs.html",
+   "./channels.html",
+   "#Follow-a-position-or-an-original-index",
+   "#Final-parameters-and-data-updates",
+   "#Arrange-the-same-samples-in-a-row",
+   "#Choose-local-positions-yourself",
+   "./../legend_presets/gallery.html",
+   "#Handle-out-of-bounds-samples-before-shrinking-the-matrix",
+   "./../axes/updates.html",
+   "/en/api.html#MatrixMakie.GlyphLegend",
+   "/en/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/en/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/en/api.html#MatrixMakie.MatrixLayout"
+  ]
+ },
+ "en/generated/guide/legends.html": {
+  "title": "Legends and colorbars | MatrixMakie.jl",
+  "ids": [
+   "Legends-and-colorbars",
+   "Put-units-on-your-first-plot"
+  ],
+  "images": [
+   {
+    "src": "/assets/comparison.CTRYuIzi.png",
+    "alt": "Separate keys for visitor counts, differences between variants and red outlines"
+   },
+   {
+    "src": "/assets/ports.CUXc6Uzh.png",
+    "alt": "Horizontal and vertical colorbars explain port volumes and wait times"
+   },
+   {
+    "src": "/assets/modes.Ogl6MXNd.png",
+    "alt": "Shapes show transport modes and three sizes show parcel volumes"
+   },
+   {
+    "src": "/assets/shifts.qb1j6Sia.png",
+    "alt": "Two keys explain changes in waiting times and observation counts by fixing one variable at a time"
+   },
+   {
+    "src": "/assets/rides.CmS12C-0.png",
+    "alt": "Monthly changes in rides for eight stations. Orange indicates a decline and teal an increase, with zero at the middle of the colorbar."
+   }
+  ],
+  "links": [
+   "#Legends-and-colorbars",
+   "./../start/first_heatmap.html",
+   "./legend_presets.html",
+   "./legend_presets/bubbles.html",
+   "./legends/placement.html",
+   "./legends/colorbars.html",
+   "./legends/channels.html",
+   "./legends/samples.html",
+   "#Put-units-on-your-first-plot"
+  ]
+ },
+ "en/generated/guide.html": {
+  "title": "API guide | MatrixMakie.jl",
+  "ids": [
+   "API-guide"
+  ],
+  "images": [],
+  "links": [
+   "#API-guide"
+  ]
+ },
+ "en/generated/start/first_heatmap.html": {
+  "title": "Installation and your first heatmap | MatrixMakie.jl",
+  "ids": [
+   "Installation-and-your-first-heatmap",
+   "Build-from-source",
+   "Install-with-Pkg-after-release",
+   "Draw-your-first-heatmap",
+   "Add-a-colorbar",
+   "Save-the-figure"
+  ],
+  "images": [
+   {
+    "src": "/assets/heatmap.D63NOBUT.png",
+    "alt": "A two-by-three heatmap with a dark purple cell in row 1, column 2, a bright yellow cell in row 1, column 3 and a colorbar from 0 to 6"
+   }
+  ],
+  "links": [
+   "#Installation-and-your-first-heatmap",
+   "#Build-from-source",
+   "#Install-with-Pkg-after-release",
+   "#Draw-your-first-heatmap",
+   "#Add-a-colorbar",
+   "#Save-the-figure",
+   "./../bubbles.html"
+  ]
+ },
+ "en/generated/start.html": {
+  "title": "Getting started | MatrixMakie.jl",
+  "ids": [
+   "Getting-started",
+   "A-minimal-heatmap"
+  ],
+  "images": [
+   {
+    "src": "/assets/heatmap.D63NOBUT.png",
+    "alt": "The top middle tile is dark purple and the top right tile is bright yellow"
+   },
+   {
+    "src": "/assets/bubbles.BpBkqO8T.png",
+    "alt": "North has an empty cell in Q2 and a large bubble with a white asterisk in Q3"
+   }
+  ],
+  "links": [
+   "#Getting-started",
+   "./start/first_heatmap.html",
+   "./bubbles.html",
+   "#A-minimal-heatmap",
+   "./start/first_heatmap.html",
+   "./bubbles.html"
+  ]
+ },
+ "en/generated/triangles.html": {
+  "title": "Bubbles above the diagonal, values below and labels on the diagonal | MatrixMakie.jl",
+  "ids": [
+   "Bubbles-above-the-diagonal,-values-below-and-labels-on-the-diagonal",
+   "Put-both-axes-in-the-same-order",
+   "Compare-magnitudes-with-bubbles-above-the-diagonal",
+   "Print-two-decimal-places-below-the-diagonal",
+   "Label-the-diagonal"
+  ],
+  "images": [
+   {
+    "src": "/assets/upper.Dck5A98o.png",
+    "alt": "Among the 55 upper bubbles, mpg and wt have a large red disk while gear and am have a large blue one."
+   },
+   {
+    "src": "/assets/coefficients.Dzu2s2xw.png",
+    "alt": "Bubbles and numbers mirror each other across the empty diagonal. Row wt, column mpg reads −0.87."
+   },
+   {
+    "src": "/assets/triangles.DquYiCwM.png",
+    "alt": "Teal variable names run down the diagonal. The mpg and wt rows and columns meet at a red bubble and the number −0.87."
+   }
+  ],
+  "links": [
+   "#Bubbles-above-the-diagonal,-values-below-and-labels-on-the-diagonal",
+   "#Put-both-axes-in-the-same-order",
+   "./cases/correlation.html",
+   "#Compare-magnitudes-with-bubbles-above-the-diagonal",
+   "#Print-two-decimal-places-below-the-diagonal",
+   "#Label-the-diagonal",
+   "./cases/correlation/staircase.html",
+   "/en/api.html#MatrixMakie.MatrixLayout",
+   "/en/api.html#MatrixMakie.matrixplot",
+   "/en/api.html#MatrixMakie.matrixplot!",
+   "/en/api.html#MatrixMakie.Upper",
+   "/en/api.html#MatrixMakie.Lower",
+   "/en/api.html#MatrixMakie.Diag",
+   "/en/api.html#MatrixMakie.Bubble",
+   "/en/api.html#MatrixMakie.NumberGlyph"
+  ]
+ },
+ "en/index.html": {
+  "title": "MatrixMakie.jl",
+  "ids": [
+   "check-dark-mode",
+   "check-mac-os",
+   "app",
+   "local-search",
+   "main-nav-aria-label",
+   "VPContent"
+  ],
+  "images": [
+   {
+    "class": [
+     "VPImage",
+     "logo"
+    ],
+    "src": "/logo.png",
+    "width": "24",
+    "height": "24",
+    "alt": "",
+    "data-v-35a7d0b8": ""
+   },
+   {
+    "class": [
+     "VPImage",
+     "image-src"
+    ],
+    "src": "/logo.png",
+    "alt": "MatrixMakie.jl",
+    "data-v-35a7d0b8": ""
+   },
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "width": "1600",
+    "height": "1360",
+    "alt": "Red and blue ellipses show correlations between vehicle variables above a diagonal of blue lines"
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "Flowers for six bird species at seven sites, with petal size showing seasonal reporting rates",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "Paired arrows show reads and writes between storage and compute nodes",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/comparisons.14Huoxhi.png",
+    "alt": "Three enlarged dials show dry-season, wet-season and pooled correlations beside the matrix",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "Dendrograms above and beside a clustered heatmap with one bar per row",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/significance.CUg8z9b5.png",
+    "alt": "Orange rings highlight strong correlations above the diagonal. Stars below show simulated p-value ranges.",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/station.BGj4RNY4.png",
+    "alt": "Mean wind and gust curves for the selected station share the time axis of the weather matrix",
+    "loading": "lazy"
+   }
+  ],
+  "links": [
+   "#VPContent",
+   "/en/",
+   "/en/",
+   "/en/generated/start.html",
+   "/en/generated/guide/axes.html",
+   "/en/generated/guide/glyphs.html",
+   "/en/generated/guide/legends.html",
+   "/en/generated/guide/legend_presets.html",
+   "/en/generated/cases.html",
+   "/en/api.html",
+   "/",
+   "https://github.com/Peter/MatrixMakie.jl",
+   "/",
+   "https://github.com/Peter/MatrixMakie.jl",
+   "/en/generated/start.html",
+   "/en/generated/guide.html",
+   "/en/generated/cases.html",
+   "/en/api.html",
+   "./generated/start/first_heatmap.html#Install-with-Pkg-after-release",
+   "./generated/start/first_heatmap.html#Build-from-source",
+   "./generated/cases/correlation/staircase.html#Keep-weak-correlations-visible",
+   "./generated/cases/large/sparse.html#Compare-seasons-with-petals",
+   "./generated/cases/data/relations.html",
+   "./generated/cases/custom/legends.html",
+   "./generated/cases/layout/trees.html",
+   "./generated/cases/correlation/significance.html",
+   "./generated/cases/interaction/picking.html"
+  ]
+ },
+ "generated/bubbles.html": {
+  "title": "从计数到气泡图 | MatrixMakie.jl",
+  "ids": [
+   "从计数到气泡图",
+   "准备矩阵和行列标签",
+   "分别创建画布和坐标轴",
+   "用计数控制气泡面积",
+   "在坐标轴上画单色气泡",
+   "用色板表示计数",
+   "添加颜色条",
+   "给计数达到-5-的格子加星号",
+   "修改一格，保持颜色含义不变",
+   "换一批订单数据"
+  ],
+  "images": [
+   {
+    "src": "/assets/bubble_area.OTDWlCzv.png",
+    "alt": "五个青绿色气泡只有大小不同，North 的 Q2 只显示网格"
+   },
+   {
+    "src": "/assets/counts.DOcAZT1l.png",
+    "alt": "相同的五个气泡按计数从浅蓝过渡到深蓝，颜色条中点 3 对应青绿色"
+   },
+   {
+    "src": "/assets/bubbles.BpBkqO8T.png",
+    "alt": "北区第三季度的深蓝气泡中有一个白色星号"
+   },
+   {
+    "src": "/assets/updated.CN02STXw.png",
+    "alt": "北区第二和第三季度各有一个白色星号，原有五个气泡的颜色和大小保持不变"
+   },
+   {
+    "src": "/assets/replaced.di8SYOzB.png",
+    "alt": "北区第二季度恢复空白，唯一的星号出现在南区第一季度计数为 6 的气泡上"
+   }
+  ],
+  "links": [
+   "#从计数到气泡图",
+   "./start/first_heatmap.html",
+   "#准备矩阵和行列标签",
+   "#分别创建画布和坐标轴",
+   "#用计数控制气泡面积",
+   "#在坐标轴上画单色气泡",
+   "#用色板表示计数",
+   "#添加颜色条",
+   "#给计数达到-5-的格子加星号",
+   "#修改一格，保持颜色含义不变",
+   "#换一批订单数据",
+   "./triangles.html"
+  ]
+ },
+ "generated/builtin_glyphs.html": {
+  "title": "图元选型图鉴 | MatrixMakie.jl",
+  "ids": [
+   "图元选型图鉴",
+   "八种内置图元",
+   "让每一行使用不同图元",
+   "用四种图元读月度偏差",
+   "改变方向与描边"
+  ],
+  "images": [
+   {
+    "src": "/assets/atlas.Bqqmtrc8.png",
+    "alt": "八行图元对照，负值红色、正值蓝色，零值列的柱形只剩零线，仪表指针朝上"
+   },
+   {
+    "src": "/assets/glyphs.DiN7_Ccg.png",
+    "alt": "两个风场逐月对照，沿海风场三月偏差为零，山脊风场十二月达到正 30%"
+   },
+   {
+    "src": "/assets/glyphs-horizontal.Bp2Gylnj.png",
+    "alt": "相同月度数据换成水平柱形、竖直棒棒糖和深灰扇形轮廓"
+   }
+  ],
+  "links": [
+   "#图元选型图鉴",
+   "#八种内置图元",
+   "./guide/glyphs/tiles.html",
+   "./guide/glyphs/tiles.html",
+   "./guide/glyphs/markers.html",
+   "./guide/glyphs/markers.html",
+   "./guide/glyphs/sectors.html",
+   "./guide/glyphs/bars.html",
+   "./guide/glyphs/bars.html",
+   "./guide/glyphs/sectors.html",
+   "#让每一行使用不同图元",
+   "#用四种图元读月度偏差",
+   "#改变方向与描边",
+   "/api.html#MatrixMakie.Tile",
+   "/api.html#MatrixMakie.NumberGlyph",
+   "/api.html#MatrixMakie.Bubble",
+   "/api.html#MatrixMakie.Marker",
+   "/api.html#MatrixMakie.Sector",
+   "/api.html#MatrixMakie.Bar",
+   "/api.html#MatrixMakie.Lollipop",
+   "/api.html#MatrixMakie.Dial"
+  ]
+ },
+ "generated/cases/correlation/significance.html": {
+  "title": "相关强度标记与独立 p 值分档 | MatrixMakie.jl",
+  "ids": [
+   "相关强度标记与独立-p-值分档",
+   "按原始变量顺序对齐两张表",
+   "上三角用形状和大小分档",
+   "用独立图层圈出强相关",
+   "下三角按-p-值标星"
+  ],
+  "images": [
+   {
+    "src": "/assets/strength.y9YJISJl.png",
+    "alt": "上三角用三角形朝向区分正负，用三档尺寸表示强度，右边各有一个图例"
+   },
+   {
+    "src": "/assets/rings.BHUoSx4B.png",
+    "alt": "21 个橙色圆环围住中号和大号三角形，gear 与 am 以及 mpg 与 wt 都入选"
+   },
+   {
+    "src": "/assets/significance.CUg8z9b5.png",
+    "alt": "上三角有 7 个橙色圆环，下三角按模拟 p 值标零到三颗星，右侧图例列出四个区间"
+   }
+  ],
+  "links": [
+   "#相关强度标记与独立-p-值分档",
+   "./staircase.html",
+   "#按原始变量顺序对齐两张表",
+   "#上三角用形状和大小分档",
+   "#用独立图层圈出强相关",
+   "#下三角按-p-值标星",
+   "./../correlation.html",
+   "/api.html#MatrixMakie.MatrixData",
+   "/api.html#MatrixMakie.Source",
+   "/api.html#MatrixMakie.Levels",
+   "/api.html#MatrixMakie.Bins",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/cases/correlation/staircase.html": {
+  "title": "阶梯网格上的气泡叠字与相关椭圆 | MatrixMakie.jl",
+  "ids": [
+   "阶梯网格上的气泡叠字与相关椭圆",
+   "给下三角留出阶梯边界",
+   "让数字和气泡一起出现",
+   "让弱相关也有形状",
+   "用斜线补上对角线"
+  ],
+  "images": [
+   {
+    "src": "/assets/lower.QIR8zQYw.png",
+    "alt": "变量名沿左边和每级台阶的上沿排列，下三角的 55 格中有 11 格只留边框"
+   },
+   {
+    "src": "/assets/lower_values.BiERgTFt.png",
+    "alt": "44 个气泡都叠加了两位小数，wt 行 mpg 列的深红气泡中央写着白色的负 0.87"
+   },
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "alt": "上三角的蓝色椭圆向右上倾斜，红色椭圆向右下倾斜，沿对角线有 11 条蓝色斜线"
+   }
+  ],
+  "links": [
+   "#阶梯网格上的气泡叠字与相关椭圆",
+   "./../../triangles.html",
+   "#给下三角留出阶梯边界",
+   "#让数字和气泡一起出现",
+   "#让弱相关也有形状",
+   "#用斜线补上对角线",
+   "./significance.html",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "/api.html#MatrixMakie.Marker",
+   "/api.html#MatrixMakie.cs",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/cases/correlation.html": {
+  "title": "相关矩阵 | MatrixMakie.jl",
+  "ids": [
+   "相关矩阵",
+   "先看完整矩阵"
+  ],
+  "images": [
+   {
+    "src": "/assets/triangles.DquYiCwM.png",
+    "alt": "气泡与系数沿青色变量名所在的对角线对称排列"
+   },
+   {
+    "src": "/assets/lower_values.BiERgTFt.png",
+    "alt": "下三角阶梯网格里，红蓝气泡中央标出两位小数"
+   },
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "alt": "上三角用椭圆的倾斜方向区分正负，椭圆越细长相关越强"
+   },
+   {
+    "src": "/assets/significance.CUg8z9b5.png",
+    "alt": "三角形的方向和大小表示相关系数，对称位置的星号来自独立的模拟 p 值"
+   },
+   {
+    "src": "/assets/vehicles.DUNXo4LY.png",
+    "alt": "汽车指标热图，深蓝色对角线两侧的颜色完全对称，首行第六列和第六行首列都为深红色"
+   }
+  ],
+  "links": [
+   "#相关矩阵",
+   "./../start/first_heatmap.html",
+   "../triangles.html",
+   "./correlation/staircase.html",
+   "./correlation/staircase.html#让弱相关也有形状",
+   "./correlation/significance.html",
+   "#先看完整矩阵",
+   "./../triangles.html"
+  ]
+ },
+ "generated/cases/custom/glyphs.html": {
+  "title": "自定义带参数的图元 | MatrixMakie.jl",
+  "ids": [
+   "自定义带参数的图元",
+   "从正上方量角度",
+   "在同一个-pen-上组合两条弧和指针",
+   "放在一起读三个格子"
+  ],
+  "images": [
+   {
+    "src": "/assets/dry_arc.B2Ol_m8l.png",
+    "alt": "枯水期的橙弧从半圆顶端向左延伸约 67 度"
+   },
+   {
+    "src": "/assets/one_dial.jrNg5zWb.png",
+    "alt": "橙弧和蓝弧都指向左边，深色指针从圆心偏向右上方"
+   },
+   {
+    "src": "/assets/dials.CX1FDSLl.png",
+    "alt": "三个放大表盘从左到右依次是两弧与指针方向相反、全部向右、全部向左"
+   }
+  ],
+  "links": [
+   "#自定义带参数的图元",
+   "./../custom.html",
+   "#从正上方量角度",
+   "#在同一个-pen-上组合两条弧和指针",
+   "#放在一起读三个格子",
+   "./mappings.html",
+   "/api.html#MatrixMakie.matrixplot",
+   "/api.html#MatrixMakie.MatrixData",
+   "/api.html#MatrixMakie.cs"
+  ]
+ },
+ "generated/cases/custom/legends.html": {
+  "title": "自定义图例 | MatrixMakie.jl",
+  "ids": [
+   "自定义图例",
+   "从表盘图层取样",
+   "固定两个原始字段，只改变合并值",
+   "用最终参数画示意符号",
+   "让图例回到矩阵里的三对指标",
+   "在每个样本下方对齐三个读数"
+  ],
+  "images": [
+   {
+    "src": "/assets/needles.4XTiC9zZ.png",
+    "alt": "三个样本的橙弧和蓝弧都保持向左，指针依次偏左、竖直、偏右"
+   },
+   {
+    "src": "/assets/patterns.C0OkNFkB.png",
+    "alt": "手工设置角度得到方向反转、全正、全负三种示意表盘"
+   },
+   {
+    "src": "/assets/realpairs.JF4HtPOT.png",
+    "alt": "图例换成 Turb 与 Chl a、TP 与 TN、Turb 与 SD 的真实单元格，最后一根指针接近左端"
+   },
+   {
+    "src": "/assets/comparisons.14Huoxhi.png",
+    "alt": "右侧图例放大三个格子，浊度与叶绿素 a 下方依次标出 −0.75、−0.77 和 +0.60"
+   }
+  ],
+  "links": [
+   "#自定义图例",
+   "./mappings.html",
+   "#从表盘图层取样",
+   "#固定两个原始字段，只改变合并值",
+   "#用最终参数画示意符号",
+   "#让图例回到矩阵里的三对指标",
+   "./glyphs.html",
+   "#在每个样本下方对齐三个读数",
+   "./masks.html",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "generated/cases/custom/mappings.html": {
+  "title": "自定义映射 | MatrixMakie.jl",
+  "ids": [
+   "自定义映射",
+   "把三个系数留在原来的表里",
+   "先映射枯水期",
+   "逐个指定图元参数",
+   "一次返回整组参数"
+  ],
+  "images": [
+   {
+    "src": "/assets/dry.BxKrsEkk.png",
+    "alt": "上三角只画枯水期的橙弧，下三角是合并相关系数。第一行第二列的弧向左，对称位置标着 +0.60"
+   },
+   {
+    "src": "/assets/seasons.DqNYCvoX.png",
+    "alt": "28 个双弧表盘位于上三角。浊度与叶绿素 a 两弧向左、指针向右，总磷与总氮三个读数都向右"
+   }
+  ],
+  "links": [
+   "#自定义映射",
+   "./glyphs.html",
+   "#把三个系数留在原来的表里",
+   "./../custom.html",
+   "#先映射枯水期",
+   "#逐个指定图元参数",
+   "#一次返回整组参数",
+   "./legends.html",
+   "/api.html#MatrixMakie.Source",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "/api.html#MatrixMakie.Upper",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "generated/cases/custom/masks.html": {
+  "title": "自定义掩膜规则 | MatrixMakie.jl",
+  "ids": [
+   "自定义掩膜规则",
+   "把筛选条件放在底色层",
+   "依次检查强度和配对次数",
+   "把每期的下限提高到-30"
+  ],
+  "images": [
+   {
+    "src": "/assets/signs.0RVMdkxv.png",
+    "alt": "只按方向筛选，上三角有十三个浅黄色格子，其中一些弧端几乎落在零刻度上"
+   },
+   {
+    "src": "/assets/reversals.CDa5URuU.png",
+    "alt": "每期至少二十次配对观测时，浅黄色标出 Turb 与 Chl a、Turb 与 EC、Chl a 与 DO、Chl a 与 SD、EC 与 SD 五对指标"
+   },
+   {
+    "src": "/assets/stricter.D-u6SSmU.png",
+    "alt": "提高到每期三十次后只剩三个浅黄色格子，浊度与叶绿素 a 仍高亮，涉及电导率的两格恢复白底"
+   }
+  ],
+  "links": [
+   "#自定义掩膜规则",
+   "#把筛选条件放在底色层",
+   "./../custom.html",
+   "./glyphs.html",
+   "./legends.html",
+   "#依次检查强度和配对次数",
+   "#把每期的下限提高到-30",
+   "./../custom.html",
+   "/api.html#MatrixMakie.Upper",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.Tile",
+   "/api.html#MatrixMakie.matrixplot!",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "generated/cases/custom.html": {
+  "title": "自定义 | MatrixMakie.jl",
+  "ids": [
+   "自定义",
+   "先看两期合并的热图",
+   "沿着第一行找到叶绿素-a"
+  ],
+  "images": [
+   {
+    "src": "/assets/dials.CX1FDSLl.png",
+    "alt": "放大的三个双弧仪表盘，橙色外弧和蓝色内弧共用一根深色指针"
+   },
+   {
+    "src": "/assets/seasons.DqNYCvoX.png",
+    "alt": "上三角的 28 个表盘显示分季和合并相关，下三角标出合并值"
+   },
+   {
+    "src": "/assets/comparisons.14Huoxhi.png",
+    "alt": "矩阵右侧放大三对指标，按枯水期、丰水期、合并的顺序列出读数"
+   },
+   {
+    "src": "/assets/reversals.CDa5URuU.png",
+    "alt": "浅黄色背景标出五对分季和合并相关方向相反的指标"
+   },
+   {
+    "src": "/assets/pooled.CTF833_e.png",
+    "alt": "八项水质指标合并后的相关热图，第一行第二列 Turb 与 Chl a 的交点是绿色，标着 +0.60"
+   }
+  ],
+  "links": [
+   "#自定义",
+   "./../start/first_heatmap.html",
+   "./custom/glyphs.html",
+   "./custom/mappings.html",
+   "./custom/legends.html",
+   "./custom/masks.html",
+   "#先看两期合并的热图",
+   "#沿着第一行找到叶绿素-a",
+   "./custom/glyphs.html"
+  ]
+ },
+ "generated/cases/data/flows.html": {
+  "title": "结构体矩阵与读写量占比 | MatrixMakie.jl",
+  "ids": [
+   "结构体矩阵与读写量占比",
+   "一格保留两个方向",
+   "分别计算行总量和列总量",
+   "两组占比，两份图例",
+   "从气泡查回两条记录"
+  ],
+  "images": [
+   {
+    "src": "/assets/shares.Ct6BdhoP.png",
+    "alt": "同一行内气泡越大，所占读写量越高。同一列内蓝色越深，所占读写量越高。右侧分别给出大小图例和竖向颜色条"
+   }
+  ],
+  "links": [
+   "#结构体矩阵与读写量占比",
+   "./../data.html",
+   "#一格保留两个方向",
+   "#分别计算行总量和列总量",
+   "#两组占比，两份图例",
+   "#从气泡查回两条记录",
+   "./intervals.html",
+   "/api.html#MatrixMakie.MatrixData",
+   "/api.html#MatrixMakie.Source",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.Bubble",
+   "/api.html#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "generated/cases/data/intervals.html": {
+  "title": "双向箭头与共享宽度尺度 | MatrixMakie.jl",
+  "ids": [
+   "双向箭头与共享宽度尺度",
+   "先看左上角的四格",
+   "让两个方向共用宽度尺度",
+   "回到九行十二列"
+  ],
+  "images": [
+   {
+    "src": "/assets/directions.QlnUv6er.png",
+    "alt": "放大的四格中，第一行各有两支等宽单边箭头。第二行左格只有右上箭头，右格只有两条虚线"
+   },
+   {
+    "src": "/assets/widths.D_XZy3qV.png",
+    "alt": "同一组四格按传输量改变粗细，右上格的读取箭杆约为写回箭杆的 1.85 倍"
+   },
+   {
+    "src": "/assets/volumes.DZvGI5nk.png",
+    "alt": "单色双向箭头按三个节点组排列。J07 行 I03 列的左下箭头粗，右上箭头细，右侧图例给出三种日传输量"
+   }
+  ],
+  "links": [
+   "#双向箭头与共享宽度尺度",
+   "./flows.html",
+   "#先看左上角的四格",
+   "./../../guide/glyphs/units.html",
+   "#让两个方向共用宽度尺度",
+   "#回到九行十二列",
+   "./relations.html",
+   "/api.html#MatrixMakie.cs",
+   "/api.html#MatrixMakie.Source",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.Layer",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/cases/data/relations.html": {
+  "title": "传输速率与双向图例 | MatrixMakie.jl",
+  "ids": [
+   "传输速率与双向图例",
+   "沿用同一对节点",
+   "给单边箭头加圆角",
+   "两个方向共用一条颜色条",
+   "固定速率，比较方向和传输量",
+   "找出跨组的大流量慢传输"
+  ],
+  "images": [
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "九行十二列的双向传输矩阵，J07 与 I03 的读取箭头粗而浅，写回箭头细而深。右侧速率颜色条与矩阵等高，下方是方向和传输量图例"
+   },
+   {
+    "src": "/assets/cross_group.BU8HL1TN.png",
+    "alt": "筛选后只有 J04 与 I09、J07 与 I03 两格保留，J04 只有写回，J07 仍能看到两个方向"
+   }
+  ],
+  "links": [
+   "#传输速率与双向图例",
+   "./intervals.html",
+   "#沿用同一对节点",
+   "#给单边箭头加圆角",
+   "./../../guide/glyphs/custom_glyphs.html",
+   "#两个方向共用一条颜色条",
+   "./intervals.html",
+   "#固定速率，比较方向和传输量",
+   "#找出跨组的大流量慢传输",
+   "./../data.html",
+   "/api.html#MatrixMakie.Layer",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.cs",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "generated/cases/data.html": {
+  "title": "多类型数据 | MatrixMakie.jl",
+  "ids": [
+   "多类型数据",
+   "先看一天的传输总量"
+  ],
+  "images": [
+   {
+    "src": "/assets/shares.Ct6BdhoP.png",
+    "alt": "气泡面积表示行内占比，蓝色深浅表示列内占比"
+   },
+   {
+    "src": "/assets/directions.QlnUv6er.png",
+    "alt": "四格放大图中，两个方向分别用单边箭头或灰色虚线表示"
+   },
+   {
+    "src": "/assets/volumes.DZvGI5nk.png",
+    "alt": "矩阵分成九块，读写箭杆的粗细共用同一把尺"
+   },
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "深浅不同的蓝色单边箭头，右侧是速率颜色条，下方是方向和传输量图例"
+   },
+   {
+    "src": "/assets/transfer_totals.C58vUXIy.png",
+    "alt": "九行十二列的蓝色热图。深色格集中在从左上到右下的三块，J07 行 I03 列在左下方单独突出"
+   }
+  ],
+  "links": [
+   "#多类型数据",
+   "./../start/first_heatmap.html",
+   "./data/flows.html",
+   "./data/intervals.html",
+   "./data/intervals.html#让两个方向共用宽度尺度",
+   "./data/relations.html",
+   "#先看一天的传输总量",
+   "./data/flows.html"
+  ]
+ },
+ "generated/cases/interaction/layers.html": {
+  "title": "多图层数据替换、矩阵尺寸变更与图层删除 | MatrixMakie.jl",
+  "ids": [
+   "多图层数据替换、矩阵尺寸变更与图层删除",
+   "画出平均风速和吹向",
+   "给强阵风加环",
+   "接入独立的雨量记录",
+   "订正同一格的两份读数",
+   "更新站名并加高一行",
+   "一次补齐晚间四列",
+   "隐藏和删除图层"
+  ],
+  "images": [
+   {
+    "src": "/assets/arrows.D1bBCQWl.png",
+    "alt": "截至 14 时的八列平均风速，箭头从向上逐渐转向右侧，第三行暂标 Station 03"
+   },
+   {
+    "src": "/assets/preliminary.D25r9mIP.png",
+    "alt": "上方两个站出现橙环，Station 03 最右格只有箭头，左邻的 12 时有蓝色水滴"
+   },
+   {
+    "src": "/assets/corrected.H2boWFcJ.png",
+    "alt": "加高的 East Pier 行最右格同时出现橙色阵风环和蓝色水滴，白箭头仍指向右侧"
+   },
+   {
+    "src": "/assets/day.BV0VfM2a.png",
+    "alt": "全天十二列观测，东堤站的橙环和水滴仍在第八列，下午的深色区逐渐移向内陆站"
+   },
+   {
+    "src": "/assets/wind_only.D1yY-ZAI.png",
+    "alt": "删除独立雨量层后，风速底色、箭头、六个阵风环及颜色条仍在"
+   }
+  ],
+  "links": [
+   "#多图层数据替换、矩阵尺寸变更与图层删除",
+   "#画出平均风速和吹向",
+   "./../../start/first_heatmap.html",
+   "#给强阵风加环",
+   "#接入独立的雨量记录",
+   "#订正同一格的两份读数",
+   "#更新站名并加高一行",
+   "#一次补齐晚间四列",
+   "#隐藏和删除图层",
+   "./picking.html",
+   "/api.html#MatrixMakie.MatrixData",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "/api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "/api.html#MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/cases/interaction/picking.html": {
+  "title": "动态阈值、鼠标查格与图元拾取 | MatrixMakie.jl",
+  "ids": [
+   "动态阈值、鼠标查格与图元拾取",
+   "从全天观测筛选强阵风",
+   "用滑块调节阈值",
+   "悬停时读取整格",
+   "单击时辨认图层",
+   "展开所选站点的全天曲线",
+   "重排、缩放和订正后再查一次",
+   "在-GLMakie-窗口中操作"
+  ],
+  "images": [
+   {
+    "src": "/assets/threshold.D1jW5OjX.png",
+    "alt": "阈值升到每秒 19 米后只剩一个橙环，East Pier 14 时的箭头和雨滴还在"
+   },
+   {
+    "src": "/assets/slider.DQ4e4-f6.png",
+    "alt": "滑块指向 16，六个橙环重新出现，包括 East Pier 第八列"
+   },
+   {
+    "src": "/assets/station.BGj4RNY4.png",
+    "alt": "东堤站的全天曲线与矩阵列对齐。14 时的橙色阵风点高于阈值虚线，蓝色平均风速点在下方"
+   },
+   {
+    "src": "/assets/zoom.yOspNtH5.png",
+    "alt": "东堤站移到首行。矩阵和下方折线都从 06 时放大到 20 时，14 时的阵风点降到 16 以下"
+   }
+  ],
+  "links": [
+   "#动态阈值、鼠标查格与图元拾取",
+   "./../../start/first_heatmap.html",
+   "#从全天观测筛选强阵风",
+   "./layers.html",
+   "#用滑块调节阈值",
+   "#悬停时读取整格",
+   "#单击时辨认图层",
+   "#展开所选站点的全天曲线",
+   "#重排、缩放和订正后再查一次",
+   "#在-GLMakie-窗口中操作",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "/api.html#MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "generated/cases/interaction.html": {
+  "title": "更新与交互 | MatrixMakie.jl",
+  "ids": [
+   "更新与交互",
+   "先沿着东堤站读一天的风速"
+  ],
+  "images": [
+   {
+    "src": "/assets/arrows.D1bBCQWl.png",
+    "alt": "截至下午两点的八列平均风速和吹向箭头"
+   },
+   {
+    "src": "/assets/day.BV0VfM2a.png",
+    "alt": "全天十二列风速数据上叠加阵风环和雨滴"
+   },
+   {
+    "src": "/assets/slider.DQ4e4-f6.png",
+    "alt": "滑块将阵风阈值设为每秒十六米，图中有六个橙环"
+   },
+   {
+    "src": "/assets/station.BGj4RNY4.png",
+    "alt": "风场矩阵下方是与各列对齐的东堤站平均风速和阵风曲线"
+   },
+   {
+    "src": "/assets/east_pier.DjMxBuP7.png",
+    "alt": "东堤站从零点到二十二点的平均风速，14 时一格标着 10.5"
+   }
+  ],
+  "links": [
+   "#更新与交互",
+   "./../start/first_heatmap.html",
+   "./interaction/layers.html",
+   "./interaction/layers.html#一次补齐晚间四列",
+   "./interaction/picking.html",
+   "./interaction/picking.html#展开所选站点的全天曲线",
+   "#先沿着东堤站读一天的风速",
+   "./interaction/layers.html",
+   "./interaction/picking.html"
+  ]
+ },
+ "generated/cases/large/sparse.html": {
+  "title": "稀疏关联矩阵的非零筛选、局部浏览与性能 | MatrixMakie.jl",
+  "ids": [
+   "稀疏关联矩阵的非零筛选、局部浏览与性能",
+   "从清单构造稀疏矩阵",
+   "只画有记录的位置",
+   "让颜色表示清单数",
+   "按年份分块",
+   "放大乌溪南岸",
+   "选出四季都有调查的地点",
+   "用花瓣比较四季",
+   "只看冬季报告比例过半的格子",
+   "比较建图和重绘开销",
+   "数据来源与复现"
+  ],
+  "images": [
+   {
+    "src": "/assets/nonzero.d3JjIlKt.png",
+    "alt": "三年观鸟清单的非零点阵，密集的横带与几条较深的竖带相交。"
+   },
+   {
+    "src": "/assets/years.BDTdWXZo.png",
+    "alt": "2005、2006、2007 年的三个分块各自左侧较密，颜色在 20 份清单处饱和。"
+   },
+   {
+    "src": "/assets/window.D9O5rNX6.png",
+    "alt": "乌溪南岸列居中，燕鸻和黄尾鸲对应两个颜色相同的相邻气泡。"
+   },
+   {
+    "src": "/assets/counts.CdjvQpEb.png",
+    "alt": "六种鸟在七个地点的记录数，乌溪南岸高亮的两个格子都写着 9。"
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "乌溪南岸的燕鸻以向上和向右的绿、黄色花瓣为主，黄尾鸲向左的蓝色冬季花瓣最大。"
+   },
+   {
+    "src": "/assets/winter.DHT_3RyO.png",
+    "alt": "冬季报告比例过半的格子保留整朵花，乌溪南岸的燕鸻消失，黄尾鸲仍在。"
+   }
+  ],
+  "links": [
+   "#稀疏关联矩阵的非零筛选、局部浏览与性能",
+   "./../large.html",
+   "./../../start/first_heatmap.html",
+   "#从清单构造稀疏矩阵",
+   "#只画有记录的位置",
+   "#让颜色表示清单数",
+   "#按年份分块",
+   "#放大乌溪南岸",
+   "#选出四季都有调查的地点",
+   "#用花瓣比较四季",
+   "./../large.html",
+   "./../../guide/glyphs/custom_glyphs.html",
+   "#只看冬季报告比例过半的格子",
+   "#比较建图和重绘开销",
+   "#数据来源与复现",
+   "https://ipt.taibif.tw/resource?r=cwbfbrd&v=1.6",
+   "https://creativecommons.org/licenses/by/4.0/",
+   "https://ipt.taibif.tw/archive.do?r=cwbfbrd&v=1.6",
+   "/api.html#MatrixMakie.MatrixData",
+   "/api.html#MatrixMakie.Nonzero",
+   "/api.html#MatrixMakie.Source",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}"
+  ]
+ },
+ "generated/cases/large.html": {
+  "title": "大规模矩阵 | MatrixMakie.jl",
+  "ids": [
+   "大规模矩阵",
+   "先把两份全年合计拆开"
+  ],
+  "images": [
+   {
+    "src": "/assets/nonzero.d3JjIlKt.png",
+    "alt": "稀疏点阵中每个点对应至少一份记录到该鸟种的清单"
+   },
+   {
+    "src": "/assets/years.BDTdWXZo.png",
+    "alt": "三块蓝绿色点阵分别对应 2005、2006 和 2007 年"
+   },
+   {
+    "src": "/assets/window.D9O5rNX6.png",
+    "alt": "按乌溪南岸的记录数排序后，燕鸻和黄尾鸲在相邻两行"
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "四季花瓣图用淡黄色标出乌溪南岸的燕鸻和黄尾鸲"
+   },
+   {
+    "src": "/assets/wuxi.uRd3j6j_.png",
+    "alt": "燕鸻春夏各 4 份，秋季 1 份，冬季 0 份。黄尾鸲冬季最多，有 5 份。"
+   }
+  ],
+  "links": [
+   "#大规模矩阵",
+   "./../start/first_heatmap.html",
+   "./large/sparse.html#只画有记录的位置",
+   "./large/sparse.html#按年份分块",
+   "./large/sparse.html#放大乌溪南岸",
+   "./large/sparse.html#用花瓣比较四季",
+   "#先把两份全年合计拆开",
+   "./large/sparse.html",
+   "https://ipt.taibif.tw/resource?r=cwbfbrd&v=1.6",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ "generated/cases/layout/annotations.html": {
+  "title": "带分类注释和边缘统计的热图 | MatrixMakie.jl",
+  "ids": [
+   "带分类注释和边缘统计的热图",
+   "保留分块，补上变量类型",
+   "在上方和左侧各画两条色带",
+   "比较平均强度与强相关项数",
+   "放大最后一个块"
+  ],
+  "images": [
+   {
+    "src": "/assets/strips.B4w66dWj.png",
+    "alt": "外侧色带把指标分成三组，内侧色带中 drat、am、gear 依次是浅蓝、粉红、深蓝"
+   },
+   {
+    "src": "/assets/annotations.C5IdzHxH.png",
+    "alt": "柱子跟随非等宽行列，mpg 上方的柱高约为 0.67，右边的横柱到达 4"
+   },
+   {
+    "src": "/assets/road.CLsfrYFx.png",
+    "alt": "只显示 mpg、wt 和 qsec 的三行三列，色带和柱子一起放大，mpg 的横柱仍停在 4"
+   }
+  ],
+  "links": [
+   "#带分类注释和边缘统计的热图",
+   "./blocks.html",
+   "#保留分块，补上变量类型",
+   "#在上方和左侧各画两条色带",
+   "#比较平均强度与强相关项数",
+   "#放大最后一个块",
+   "./trees.html",
+   "/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/cases/layout/blocks.html": {
+  "title": "非等宽矩阵、分块间隙与区域筛选 | MatrixMakie.jl",
+  "ids": [
+   "非等宽矩阵、分块间隙与区域筛选",
+   "加宽两列，也加高对应的行",
+   "把三类指标排成连续的块",
+   "只标出组内的强相关"
+  ],
+  "images": [
+   {
+    "src": "/assets/weighted.Bj04_doN.png",
+    "alt": "原表顺序的热图，第一行和第六行较高，第一列和第六列较宽，交点为深红色"
+   },
+   {
+    "src": "/assets/blocks.C4Bwztrt.png",
+    "alt": "热图按三类指标切成九块，右下角的 mpg 和 wt 相邻，第二道间隙比第一道宽一倍"
+   },
+   {
+    "src": "/assets/within.DgLYAXOk.png",
+    "alt": "三个对角块的上三角共标出 11 对强相关指标，右下块只有 mpg 与 wt 标着负 0.87"
+   }
+  ],
+  "links": [
+   "#非等宽矩阵、分块间隙与区域筛选",
+   "./../layout.html",
+   "#加宽两列，也加高对应的行",
+   "#把三类指标排成连续的块",
+   "#只标出组内的强相关",
+   "./annotations.html",
+   "/api.html#MatrixMakie.MatrixData",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}",
+   "/api.html#MatrixMakie.Upper",
+   "/api.html#MatrixMakie.Where"
+  ]
+ },
+ "generated/cases/layout/trees.html": {
+  "title": "矩阵与外部聚类树对齐 | MatrixMakie.jl",
+  "ids": [
+   "矩阵与外部聚类树对齐",
+   "读入叶序和合并表",
+   "让两轴共用叶序",
+   "创建矩阵图",
+   "创建分类色带",
+   "在右侧添加强相关项数",
+   "用-Makie-的-dendrogram!-对齐树叶",
+   "按切树结果留出间隙"
+  ],
+  "images": [
+   {
+    "src": "/assets/ordered.C3mUU7QN.png",
+    "alt": "按叶序排列的热图，wt 和 mpg 的行列相邻，外侧色带均为紫色，右侧两根横柱都到达 4"
+   },
+   {
+    "src": "/assets/leaves.DXfIouVw.png",
+    "alt": "上方和左侧的树叶分别对准列和行中心，第七和第八个叶子对准较宽的 wt、mpg"
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "三簇的彩色分支对准三个矩阵块，中间一簇混合了发动机和燃耗性能指标，wt 与 mpg 的交点标出负 0.87"
+   }
+  ],
+  "links": [
+   "#矩阵与外部聚类树对齐",
+   "./annotations.html",
+   "#读入叶序和合并表",
+   "#让两轴共用叶序",
+   "#创建矩阵图",
+   "#创建分类色带",
+   "./annotations.html",
+   "#在右侧添加强相关项数",
+   "#用-Makie-的-dendrogram!-对齐树叶",
+   "https://docs.makie.org/stable/reference/plots/dendrogram",
+   "https://docs.makie.org/dev/reference/plots/dendrogram#absolute",
+   "#按切树结果留出间隙",
+   "./blocks.html",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "generated/cases/layout.html": {
+  "title": "布局与对齐 | MatrixMakie.jl",
+  "ids": [
+   "布局与对齐",
+   "先沿着一行读数"
+  ],
+  "images": [
+   {
+    "src": "/assets/within.DgLYAXOk.png",
+    "alt": "非等宽热图分成九块，只有同组且强相关的指标对标了数值"
+   },
+   {
+    "src": "/assets/strips.B4w66dWj.png",
+    "alt": "两层色带在列上方和行左侧标出类别和变量类型"
+   },
+   {
+    "src": "/assets/annotations.C5IdzHxH.png",
+    "alt": "上方柱高表示平均绝对相关系数，右侧横柱表示强相关项数"
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "上方和左侧的聚类树叶子对准非等宽热图的列中心和行中心"
+   },
+   {
+    "src": "/assets/mpg.CL53Nmsd.png",
+    "alt": "mpg 的十一项相关系数按原表顺序排列，第六格 wt 为深红色，标着负 0.87"
+   }
+  ],
+  "links": [
+   "#布局与对齐",
+   "./correlation.html",
+   "./../start/first_heatmap.html",
+   "./layout/blocks.html",
+   "./layout/annotations.html",
+   "./layout/annotations.html#比较平均强度与强相关项数",
+   "./layout/trees.html",
+   "#先沿着一行读数",
+   "./layout/blocks.html"
+  ]
+ },
+ "generated/cases.html": {
+  "title": "综合案例 | MatrixMakie.jl",
+  "ids": [
+   "综合案例"
+  ],
+  "images": [
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "alt": "汽车指标相关矩阵，红蓝椭圆沿上三角排列，对角线为蓝色斜线"
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "汽车指标热图按聚类树分块，树叶、分类色带和横柱与非等宽行列对齐"
+   },
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "每对存储与计算节点用两支蓝色单边箭头表示读写量和传输速率"
+   },
+   {
+    "src": "/assets/day.BV0VfM2a.png",
+    "alt": "七个气象站的全天风场，箭头、阵风环与水滴叠在风速色块上"
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "六种鸟在七个地点的四季花瓣图，黄色底色标出乌溪南岸的两条记录"
+   },
+   {
+    "src": "/assets/reversals.CDa5URuU.png",
+    "alt": "八项水质指标的双弧表盘，浅黄色标出五对分季与合并相关方向相反的指标"
+   }
+  ],
+  "links": [
+   "#综合案例",
+   "./cases/correlation.html",
+   "./cases/layout.html",
+   "./cases/data.html",
+   "./cases/interaction.html",
+   "./cases/large.html",
+   "./cases/custom.html",
+   "./triangles.html",
+   "./cases/correlation/staircase.html",
+   "./cases/correlation/significance.html",
+   "./cases/layout/blocks.html",
+   "./cases/layout/annotations.html",
+   "./cases/layout/trees.html",
+   "./cases/data/flows.html",
+   "./cases/data/intervals.html",
+   "./cases/data/relations.html",
+   "./cases/interaction/layers.html",
+   "./cases/interaction/picking.html",
+   "./cases/large/sparse.html",
+   "./cases/custom/glyphs.html",
+   "./cases/custom/mappings.html",
+   "./cases/custom/legends.html",
+   "./cases/custom/masks.html"
+  ]
+ },
+ "generated/guide/axes/cells.html": {
+  "title": "单元格定位与反查 | MatrixMakie.jl",
+  "ids": [
+   "单元格定位与反查",
+   "区分原始索引与显示索引",
+   "取边界和锚点，叠加-Makie-标注",
+   "从数据坐标反查单元格",
+   "边界和间隙归谁",
+   "数据坐标与两种像素坐标"
+  ],
+  "images": [
+   {
+    "src": "/assets/cells.B-M69TpA.png",
+    "alt": "橙色外框圈出 S1 的 F10，红色气泡上的白点是格心，橙点是右上角锚点"
+   }
+  ],
+  "links": [
+   "#单元格定位与反查",
+   "#区分原始索引与显示索引",
+   "./layout.html",
+   "#取边界和锚点，叠加-Makie-标注",
+   "./layers.html",
+   "#从数据坐标反查单元格",
+   "#边界和间隙归谁",
+   "#数据坐标与两种像素坐标",
+   "./picking.html",
+   "./layout.html",
+   "/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/api.html#MatrixMakie.cellrect-Tuple{MatrixLayout, Integer, Integer}",
+   "/api.html#MatrixMakie.cellanchor-Tuple{MatrixLayout, Integer, Integer, Any}",
+   "/api.html#MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}"
+  ]
+ },
+ "generated/guide/axes/data.html": {
+  "title": "矩阵与行列元数据 | MatrixMakie.jl",
+  "ids": [
+   "矩阵与行列元数据",
+   "单矩阵和命名矩阵组",
+   "用字段指定标签与权重",
+   "在同一个格子里读多个字段",
+   "稀疏输入"
+  ],
+  "images": [
+   {
+    "src": "/assets/metadata.BVQc0Glr.png",
+    "alt": "第三行 S1 较高，带标记的气泡内有白色数值，S1 的 F10 为负 0.92"
+   },
+   {
+    "src": "/assets/sparse.Cb1SU0lS.png",
+    "alt": "稀疏气泡图只保留上一张图中带有数字的红蓝气泡"
+   }
+  ],
+  "links": [
+   "#矩阵与行列元数据",
+   "#单矩阵和命名矩阵组",
+   "#用字段指定标签与权重",
+   "./updates.html",
+   "#在同一个格子里读多个字段",
+   "#稀疏输入",
+   "/api.html#MatrixMakie.MatrixData",
+   "/api.html#MatrixMakie.Nonzero",
+   "/api.html#MatrixMakie.Source"
+  ]
+ },
+ "generated/guide/axes/grid.html": {
+  "title": "坐标轴、刻度与网格 | MatrixMakie.jl",
+  "ids": [
+   "坐标轴、刻度与网格",
+   "控制比例、范围和刻度",
+   "区分格线与块边框",
+   "分别选择图元和网格",
+   "只框两个对角块"
+  ],
+  "images": [
+   {
+    "src": "/assets/grid.COtsG0yF.png",
+    "alt": "刻度对准气泡中心，浅灰线分隔单元格，深蓝边框围住四个分块"
+   },
+   {
+    "src": "/assets/zoom.BPsKbti5.png",
+    "alt": "放大后只显示均值为负的四行和五列，F10 仍比其他列宽"
+   },
+   {
+    "src": "/assets/regions.C1ztK-3S.png",
+    "alt": "两幅图的上三角气泡位置相同，左图网格完整，右图网格沿对角线呈阶梯状"
+   },
+   {
+    "src": "/assets/diagonal-blocks.DaqpTt02.png",
+    "alt": "两个深色方框在中间相接，框外的跨组气泡和全部细格线仍然可见"
+   },
+   {
+    "src": "/assets/one-block.Tq69Fdrp.png",
+    "alt": "同一矩阵只框出右上方的五行六列"
+   }
+  ],
+  "links": [
+   "#坐标轴、刻度与网格",
+   "#控制比例、范围和刻度",
+   "#区分格线与块边框",
+   "#分别选择图元和网格",
+   "./cells.html",
+   "#只框两个对角块",
+   "./layout.html",
+   "/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.Upper",
+   "/api.html#MatrixMakie.Lower",
+   "/api.html#MatrixMakie.Diag",
+   "/api.html#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}",
+   "/api.html#MatrixMakie.Where"
+  ]
+ },
+ "generated/guide/axes/layers.html": {
+  "title": "建图与叠层 | MatrixMakie.jl",
+  "ids": [
+   "建图与叠层",
+   "新建图和坐标轴",
+   "在已有图层上叠加标记",
+   "在已有-Axis-上复用配置",
+   "选用哪种调用"
+  ],
+  "images": [
+   {
+    "src": "/assets/layers.Bsu_vOs6.png",
+    "alt": "大的蓝色气泡中有白星，大的红色气泡中有金色菱形，右侧颜色条从负一到正一"
+   },
+   {
+    "src": "/assets/reuse.B3D7Idc8.png",
+    "alt": "提高阈值后，只有右下角 S4 的 F8 气泡保留白星"
+   }
+  ],
+  "links": [
+   "#建图与叠层",
+   "#新建图和坐标轴",
+   "#在已有图层上叠加标记",
+   "#在已有-Axis-上复用配置",
+   "#选用哪种调用",
+   "./grid.html",
+   "./updates.html",
+   "/api.html#MatrixMakie.matrixplot",
+   "/api.html#MatrixMakie.matrixplot!",
+   "/api.html#MatrixMakie.MatrixPlot",
+   "/api.html#MatrixMakie.Layer"
+  ]
+ },
+ "generated/guide/axes/layout.html": {
+  "title": "行列布局 | MatrixMakie.jl",
+  "ids": [
+   "行列布局",
+   "行从上到下，列从左到右",
+   "分别排列行和列",
+   "先排序，再按连续分组切块",
+   "按块取回输入矩阵中的值",
+   "绘制并查询当前布局",
+   "从指定间距到边界函数",
+   "用分类层级决定距离",
+   "让分隔线和文字跟随数据",
+   "填满视口或只填矩阵"
+  ],
+  "images": [
+   {
+    "src": "/assets/layout.DMbvAwsC.png",
+    "alt": "八行十列分成四块，第三行更高，第三列更宽，交点是 S1 的 F10"
+   },
+   {
+    "src": "/assets/gap-team.s2BPaRCa.png",
+    "alt": "矩阵右侧逐条标明间隔来源，第一条紫色分隔线标为 team"
+   },
+   {
+    "src": "/assets/gap-campus.ErdfmXbZ.png",
+    "alt": "第一条线变为绿色，文字改成 campus，其余五处和矩阵位置不变"
+   }
+  ],
+  "links": [
+   "#行列布局",
+   "#行从上到下，列从左到右",
+   "#分别排列行和列",
+   "#先排序，再按连续分组切块",
+   "#按块取回输入矩阵中的值",
+   "#绘制并查询当前布局",
+   "./marginals.html",
+   "#从指定间距到边界函数",
+   "#用分类层级决定距离",
+   "#让分隔线和文字跟随数据",
+   "./updates.html",
+   "#填满视口或只填矩阵",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.matrixlayout-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.cellcenter-Tuple{MatrixLayout, Integer, Integer}",
+   "/api.html#MatrixMakie.rowblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.colblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.matrixblocks-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.LevelGaps",
+   "/api.html#MatrixMakie.rowgaps-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.colgaps-Tuple{MatrixLayout}",
+   "/api.html#MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}",
+   "/api.html#MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "generated/guide/axes/marginals.html": {
+  "title": "边缘坐标轴与外部图表 | MatrixMakie.jl",
+  "ids": [
+   "边缘坐标轴与外部图表",
+   "为主图和边图留位置",
+   "按显示顺序读取位置与数据",
+   "对齐折线和逐行密度曲线",
+   "更新数据与联动缩放"
+  ],
+  "images": [
+   {
+    "src": "/assets/marginals.edzJQycd.png",
+    "alt": "上方十个点与列中心对齐，右侧八条红蓝密度曲线分别展示每行的取值分布"
+   },
+   {
+    "src": "/assets/marginals_zoom.-pNqf0VV.png",
+    "alt": "左上块放大后，第三列 F10 的均值刚超过零线，第三行 S1 的密度曲线与气泡对齐"
+   }
+  ],
+  "links": [
+   "#边缘坐标轴与外部图表",
+   "#为主图和边图留位置",
+   "#按显示顺序读取位置与数据",
+   "#对齐折线和逐行密度曲线",
+   "#更新数据与联动缩放",
+   "./layout.html",
+   "/api.html#MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.axismeta-Tuple{Any, Symbol}",
+   "/api.html#MatrixMakie.axisstat-Tuple{Any, Any, Symbol}",
+   "/api.html#MatrixMakie.marginalaxis-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "generated/guide/axes/picking.html": {
+  "title": "鼠标定位与图元拾取 | MatrixMakie.jl",
+  "ids": [
+   "鼠标定位与图元拾取",
+   "准备空格、间隙和重叠标记",
+   "在-GLMakie-窗口中点击",
+   "在第三行试四个位置",
+   "结束监听"
+  ],
+  "images": [
+   {
+    "src": "/assets/picking.CTvQOhyK.png",
+    "alt": "第三行的 F10 有白星覆盖红色气泡，跨过分块间隙后，F6 是零值空格"
+   }
+  ],
+  "links": [
+   "#鼠标定位与图元拾取",
+   "#准备空格、间隙和重叠标记",
+   "./cells.html",
+   "#在-GLMakie-窗口中点击",
+   "#在第三行试四个位置",
+   "#结束监听",
+   "/api.html#MatrixMakie.mousecell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.pickcell-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/guide/axes/updates.html": {
+  "title": "更新、显隐与删除 | MatrixMakie.jl",
+  "ids": [
+   "更新、显隐与删除",
+   "准备两份数据绑定",
+   "替换矩阵或通知原地修改",
+   "更新共享行列信息",
+   "单层属性和整体显隐",
+   "同时改变尺寸和布局",
+   "删除一层或整组矩阵"
+  ],
+  "images": [
+   {
+    "src": "/assets/before.6n71rGhj.png",
+    "alt": "白星标记不小于 0.90 的正偏差，S1 的 F10 为红色气泡，带金色复核标记"
+   },
+   {
+    "src": "/assets/changed.DCHP_2pw.png",
+    "alt": "第三行加高并改名为 S1a，F10 和 F6 两个蓝色气泡都带有白星"
+   },
+   {
+    "src": "/assets/resized.BrTEVzhR.png",
+    "alt": "恢复八行十列后，S1a 的 F10 仍有白星，F6 只显示蓝色气泡"
+   }
+  ],
+  "links": [
+   "#更新、显隐与删除",
+   "#准备两份数据绑定",
+   "#替换矩阵或通知原地修改",
+   "#更新共享行列信息",
+   "#单层属性和整体显隐",
+   "#同时改变尺寸和布局",
+   "./grid.html",
+   "#删除一层或整组矩阵",
+   "./layout.html",
+   "/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.notifydata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Vararg{Symbol}}",
+   "/api.html#MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.matrixvisible!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Bool}",
+   "/api.html#MatrixMakie.deletematrix!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/guide/axes.html": {
+  "title": "网格与坐标轴 | MatrixMakie.jl",
+  "ids": [
+   "网格与坐标轴",
+   "从一个格子开始"
+  ],
+  "images": [
+   {
+    "src": "/assets/layers.Bsu_vOs6.png",
+    "alt": "白星和菱形叠加在正负偏差较大的气泡上"
+   },
+   {
+    "src": "/assets/metadata.BVQc0Glr.png",
+    "alt": "加高的样本行和标有数值的气泡"
+   },
+   {
+    "src": "/assets/layout.DMbvAwsC.png",
+    "alt": "按均值排序后的四个分块，S1 行加高，F10 列加宽"
+   },
+   {
+    "src": "/assets/grid.COtsG0yF.png",
+    "alt": "浅灰格线与四个深色块边框"
+   },
+   {
+    "src": "/assets/cells.B-M69TpA.png",
+    "alt": "S1 与 F10 交点的格心和右上角"
+   },
+   {
+    "src": "/assets/marginals.edzJQycd.png",
+    "alt": "列均值折线和逐行密度曲线与气泡图对齐"
+   },
+   {
+    "src": "/assets/resized.BrTEVzhR.png",
+    "alt": "调整阈值和行高后恢复全部八行的气泡图"
+   },
+   {
+    "src": "/assets/picking.CTvQOhyK.png",
+    "alt": "白星覆盖红色气泡，右侧有空格和块间隙"
+   }
+  ],
+  "links": [
+   "#网格与坐标轴",
+   "./../start/first_heatmap.html",
+   "./axes/layers.html",
+   "./axes/data.html",
+   "./axes/layout.html",
+   "./axes/grid.html",
+   "./axes/cells.html",
+   "./axes/marginals.html",
+   "./axes/updates.html",
+   "./axes/picking.html",
+   "#从一个格子开始",
+   "./axes/cells.html"
+  ]
+ },
+ "generated/guide/glyphs/bars.html": {
+  "title": "柱形与棒棒糖 | MatrixMakie.jl",
+  "ids": [
+   "柱形与棒棒糖",
+   "从格心出发的有符号高度",
+   "换向时哪些单位跟着改变",
+   "区分零线、棒和端点"
+  ],
+  "images": [
+   {
+    "src": "/assets/bars.BK0ok7BD.png",
+    "alt": "蓝柱从格心向上，橙柱向下，第一行三月只剩零线"
+   },
+   {
+    "src": "/assets/horizontal.BaTeWJW7.png",
+    "alt": "同一批净流量改为水平柱，正值向右，零线改为竖直虚线"
+   },
+   {
+    "src": "/assets/lollipops.BG9rTK2L.png",
+    "alt": "水平实棒连接零线与端点，橙色菱形在左侧，蓝色圆点在右侧"
+   }
+  ],
+  "links": [
+   "#柱形与棒棒糖",
+   "#从格心出发的有符号高度",
+   "#换向时哪些单位跟着改变",
+   "#区分零线、棒和端点",
+   "/api.html#MatrixMakie.Bar",
+   "/api.html#MatrixMakie.Lollipop",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.Levels"
+  ]
+ },
+ "generated/guide/glyphs/custom_glyphs.html": {
+  "title": "自定义图元 | MatrixMakie.jl",
+  "ids": [
+   "自定义图元",
+   "准备每格的统计量",
+   "用-pen-组合面、线、点和文字",
+   "放大一个格子看映射",
+   "用贝塞尔路径画水滴",
+   "选择路径模式并导出矢量图"
+  ],
+  "images": [
+   {
+    "src": "/assets/interval.C_9uA7To.png",
+    "alt": "每格的短横线共用毫米范围，蓝带表示四分位区间，点和数字表示中位数"
+   },
+   {
+    "src": "/assets/interval_detail.PVvK-UZz.png",
+    "alt": "G6 站六月的单格放大图。灰线标出全表量程，浅蓝带和两条竖线标出四分位区间，蓝点和下方的 138 分别表示中位数的位置和取整读数"
+   },
+   {
+    "src": "/assets/rainfall.BGhlklbP.svg",
+    "alt": "导出的 SVG 中，水滴面积与中位降水量成正比，雨季水滴更大、颜色更深"
+   }
+  ],
+  "links": [
+   "#自定义图元",
+   "#准备每格的统计量",
+   "#用-pen-组合面、线、点和文字",
+   "#放大一个格子看映射",
+   "./units.html",
+   "#用贝塞尔路径画水滴",
+   "#选择路径模式并导出矢量图",
+   "/api.html#MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}",
+   "/api.html#MatrixMakie.cw",
+   "/api.html#MatrixMakie.ch",
+   "/api.html#MatrixMakie.cs",
+   "/api.html#MatrixMakie.px"
+  ]
+ },
+ "generated/guide/glyphs/custom_scales.html": {
+  "title": "自定义尺度 | MatrixMakie.jl",
+  "ids": [
+   "自定义尺度",
+   "先看线性映射",
+   "准备尺度并映射一个观测",
+   "描述输入域、输出范围和颜色条",
+   "换入自定义尺度并检查刻度",
+   "更新数据"
+  ],
+  "images": [
+   {
+    "src": "/assets/linear.C-jFIZWS.png",
+    "alt": "两次延迟尖峰在深色矩阵中格外明亮，常规时段颜色相近"
+   },
+   {
+    "src": "/assets/rank.zKlCfKWs.png",
+    "alt": "应用经验排名后，中间时段的差异显现，颜色条按排名放置毫秒刻度"
+   },
+   {
+    "src": "/assets/rank_update.B-9AMfQX.png",
+    "alt": "复测两处延迟后，颜色条最大毫秒刻度和矩阵颜色一起更新"
+   }
+  ],
+  "links": [
+   "#自定义尺度",
+   "#先看线性映射",
+   "#准备尺度并映射一个观测",
+   "#描述输入域、输出范围和颜色条",
+   "#换入自定义尺度并检查刻度",
+   "./scales.html",
+   "#更新数据",
+   "/api.html#MatrixMakie.prepare-Tuple{Scale, Any}",
+   "/api.html#MatrixMakie.domain-Tuple{MatrixMakie.PreparedScale}",
+   "/api.html#MatrixMakie.outputrange-Tuple{MatrixMakie.PreparedScale}",
+   "/api.html#MatrixMakie.get_ticks",
+   "/api.html#MatrixMakie.get_ticklabels"
+  ]
+ },
+ "generated/guide/glyphs/encoding.html": {
+  "title": "从数据到图元参数 | MatrixMakie.jl",
+  "ids": [
+   "从数据到图元参数",
+   "常量、命名矩阵和单元格函数",
+   "先派生观测值，再映射到通道",
+   "一次返回整组参数",
+   "用-scope-决定统计样本"
+  ],
+  "images": [
+   {
+    "src": "/assets/encoding.XdJ21Vsf.png",
+    "alt": "早晚高峰的气泡较大，深色边框表示载客率至少九成，颜色条以分钟为单位"
+   },
+   {
+    "src": "/assets/occupancy.BTxo0seU.png",
+    "alt": "面积改为载客率，接近满载的气泡内标有百分数"
+   },
+   {
+    "src": "/assets/late_only.S5DZhxTJ.png",
+    "alt": "准点班次留白，颜色条从实际发生的最短晚点时间开始"
+   }
+  ],
+  "links": [
+   "#从数据到图元参数",
+   "#常量、命名矩阵和单元格函数",
+   "#先派生观测值，再映射到通道",
+   "#一次返回整组参数",
+   "#用-scope-决定统计样本",
+   "/api.html#MatrixMakie.Source",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.Bins",
+   "/api.html#MatrixMakie.Nonzero"
+  ]
+ },
+ "generated/guide/glyphs/markers.html": {
+  "title": "气泡与标记 | MatrixMakie.jl",
+  "ids": [
+   "气泡与标记",
+   "用面积比较小时数",
+   "用形状、宽高和旋转表示风向"
+  ],
+  "images": [
+   {
+    "src": "/assets/bubbles.CYBCLNfp.png",
+    "alt": "大风小时数越多气泡面积越大，右侧给出二十五、一百和四百小时的参照"
+   },
+   {
+    "src": "/assets/wind.DIB6hnLv.png",
+    "alt": "每个细长三角的尖端表示气流去向，颜色越深表示平均风速越高"
+   }
+  ],
+  "links": [
+   "#气泡与标记",
+   "#用面积比较小时数",
+   "#用形状、宽高和旋转表示风向",
+   "./scales.html",
+   "/api.html#MatrixMakie.Bubble",
+   "/api.html#MatrixMakie.Marker",
+   "/api.html#MatrixMakie.cs",
+   "/api.html#MatrixMakie.cw",
+   "/api.html#MatrixMakie.ch"
+  ]
+ },
+ "generated/guide/glyphs/masks.html": {
+  "title": "选择单元格 | MatrixMakie.jl",
+  "ids": [
+   "选择单元格",
+   "按显示位置划分区域",
+   "组合位置和数据条件",
+   "从稀疏矩阵选非零值"
+  ],
+  "images": [
+   {
+    "src": "/assets/masks.D2YI_0ky.png",
+    "alt": "三个机组沿对角线成块，左下方显示红蓝气泡，右上方标出相关系数"
+   },
+   {
+    "src": "/assets/sparse_pairs.CgNj2x_q.png",
+    "alt": "只显示强相关的非对角元素，三块中的反向传感器对应红色气泡"
+   }
+  ],
+  "links": [
+   "#选择单元格",
+   "#按显示位置划分区域",
+   "#组合位置和数据条件",
+   "./encoding.html",
+   "#从稀疏矩阵选非零值",
+   "./../axes/grid.html",
+   "/api.html#MatrixMakie.Upper",
+   "/api.html#MatrixMakie.Lower",
+   "/api.html#MatrixMakie.Diag",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.Nonzero"
+  ]
+ },
+ "generated/guide/glyphs/scales.html": {
+  "title": "连续、分类与分箱尺度 | MatrixMakie.jl",
+  "ids": [
+   "连续、分类与分箱尺度",
+   "连续尺度的输入域和输出范围",
+   "按行、列或组准备尺度",
+   "分类和分箱",
+   "跨通道、跨图层共享输入域"
+  ],
+  "images": [
+   {
+    "src": "/assets/sales.C8qm2E37.png",
+    "alt": "按统一件数比较八家门店，底部大店的气泡明显更大"
+   },
+   {
+    "src": "/assets/within.Ddt3LuNA.png",
+    "alt": "每家店单独归一化，较小门店的旺季变化也清晰可见"
+   },
+   {
+    "src": "/assets/levels.Bpe04fO5.png",
+    "alt": "上四行为圆形，下四行为菱形，橙色和青色分别标记低于和高于目标区间的月份"
+   },
+   {
+    "src": "/assets/shared.GAFXf9gs.png",
+    "alt": "蓝绿色实心气泡和橙色目标圈共用直径尺度，右侧颜色条表示实际销量"
+   }
+  ],
+  "links": [
+   "#连续、分类与分箱尺度",
+   "#连续尺度的输入域和输出范围",
+   "./styles.html",
+   "#按行、列或组准备尺度",
+   "#分类和分箱",
+   "#跨通道、跨图层共享输入域",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.Levels",
+   "/api.html#MatrixMakie.Bins",
+   "/api.html#MatrixMakie.Source"
+  ]
+ },
+ "generated/guide/glyphs/sectors.html": {
+  "title": "扇形与仪表盘 | MatrixMakie.jl",
+  "ids": [
+   "扇形与仪表盘",
+   "让扇形面积表示比例",
+   "分开设置圆弧和指针"
+  ],
+  "images": [
+   {
+    "src": "/assets/sectors.DZbnHR48.png",
+    "alt": "从十二点方向顺时针填充，第一站依次出现满圆、半圆、四分之一圆和空圈"
+   },
+   {
+    "src": "/assets/sector_turn.B4WM2ZZs.png",
+    "alt": "改为从三点方向逆时针填充，第一行第三格的四分之一圆指向右上"
+   },
+   {
+    "src": "/assets/dials.UZ7kUGQw.png",
+    "alt": "仪表盘以左端表示空站，右端表示满站，住宅区与办公区的早高峰趋势相反"
+   }
+  ],
+  "links": [
+   "#扇形与仪表盘",
+   "#让扇形面积表示比例",
+   "#分开设置圆弧和指针",
+   "/api.html#MatrixMakie.Sector",
+   "/api.html#MatrixMakie.Dial",
+   "/api.html#MatrixMakie.Bins",
+   "/api.html#MatrixMakie.Scale"
+  ]
+ },
+ "generated/guide/glyphs/styles.html": {
+  "title": "颜色、样式与缺失值 | MatrixMakie.jl",
+  "ids": [
+   "颜色、样式与缺失值",
+   "主题、共享默认值和逐层覆盖",
+   "分别映射填色和描边",
+   "缺失色能替换什么"
+  ],
+  "images": [
+   {
+    "src": "/assets/theme.D9GKpll-.png",
+    "alt": "青色气泡采用共享样式，有效天数不足十七天的格子中叠有白色菱形"
+   },
+   {
+    "src": "/assets/styles.BqguLvKj.png",
+    "alt": "T1 前四个月依次为零温差、低端越界、高端越界与缺测，外圈独立表示有效天数"
+   },
+   {
+    "src": "/assets/missing.BfM5i33E.png",
+    "alt": "取消缺失色后，三处缺测位置留白，零温差保留浅色气泡和描边"
+   }
+  ],
+  "links": [
+   "#颜色、样式与缺失值",
+   "#主题、共享默认值和逐层覆盖",
+   "#分别映射填色和描边",
+   "#缺失色能替换什么",
+   "./../axes/grid.html",
+   "/api.html#MatrixMakie.matrixplot",
+   "/api.html#MatrixMakie.Layer",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}"
+  ]
+ },
+ "generated/guide/glyphs/tiles.html": {
+  "title": "色块与文字 | MatrixMakie.jl",
+  "ids": [
+   "色块与文字",
+   "默认热图",
+   "固定色域，标注温度",
+   "只标出每站的极值"
+  ],
+  "images": [
+   {
+    "src": "/assets/heatmap.N4KtPV7F.png",
+    "alt": "默认热图呈现年中升温、年末降温的季节模式"
+   },
+   {
+    "src": "/assets/tiles.1fiOfQ3L.png",
+    "alt": "各站月均温按一位小数标在格心，深色底上用白字，浅色底上用深色字"
+   },
+   {
+    "src": "/assets/extremes.Q2ZRYhCT.png",
+    "alt": "每个站点只在最冷和最热的月份标注温度"
+   }
+  ],
+  "links": [
+   "#色块与文字",
+   "#默认热图",
+   "./scales.html",
+   "#固定色域，标注温度",
+   "./custom_glyphs.html",
+   "#只标出每站的极值",
+   "/api.html#MatrixMakie.Tile",
+   "/api.html#MatrixMakie.NumberGlyph",
+   "/api.html#MatrixMakie.Where",
+   "/api.html#MatrixMakie.Scale"
+  ]
+ },
+ "generated/guide/glyphs/units.html": {
+  "title": "局部坐标与尺寸 | MatrixMakie.jl",
+  "ids": [
+   "局部坐标与尺寸",
+   "格心和四种长度单位",
+   "一条随格宽改变的轨道",
+   "非等宽列与缩放"
+  ],
+  "images": [
+   {
+    "src": "/assets/cell_units.Dw18cVV0.png",
+    "alt": "格心为原点，右边界和上边界距格心分别为半格宽和半格高。格宽 600、格高 400，浅色正方形边长 400，橙色标尺长 80 个逻辑像素"
+   },
+   {
+    "src": "/assets/units.B5RLyq8L.png",
+    "alt": "每天三列宽度随工时变化，橙色端点未达八成，青色端点达到或超过八成"
+   },
+   {
+    "src": "/assets/tracks_zoom.DX-IqiQ1.png",
+    "alt": "放大后的轨道和参考刻度随格子伸展，线宽保持不变"
+   }
+  ],
+  "links": [
+   "#局部坐标与尺寸",
+   "#格心和四种长度单位",
+   "#一条随格宽改变的轨道",
+   "#非等宽列与缩放",
+   "./custom_glyphs.html",
+   "/api.html#MatrixMakie.cw",
+   "/api.html#MatrixMakie.ch",
+   "/api.html#MatrixMakie.cs",
+   "/api.html#MatrixMakie.px",
+   "/api.html#MatrixMakie.resolve-Tuple{MatrixMakie.LocalLength, Any}"
+  ]
+ },
+ "generated/guide/glyphs.html": {
+  "title": "图元与映射 | MatrixMakie.jl",
+  "ids": [
+   "图元与映射",
+   "先试一次映射"
+  ],
+  "images": [
+   {
+    "src": "/assets/atlas.Bqqmtrc8.png",
+    "alt": "同一列数值分别画成八种内置图元"
+   },
+   {
+    "src": "/assets/masks.D2YI_0ky.png",
+    "alt": "传感器相关矩阵上三角标数值，下三角画气泡"
+   },
+   {
+    "src": "/assets/occupancy.BTxo0seU.png",
+    "alt": "气泡面积表示载客率，颜色表示晚点分钟数"
+   },
+   {
+    "src": "/assets/shared.GAFXf9gs.png",
+    "alt": "门店的实际销量和目标圈共用尺度"
+   },
+   {
+    "src": "/assets/units.B5RLyq8L.png",
+    "alt": "产线进度轨道随班次宽度伸缩"
+   },
+   {
+    "src": "/assets/styles.BqguLvKj.png",
+    "alt": "气泡内外分别表示温差与有效观测天数"
+   },
+   {
+    "src": "/assets/tiles.1fiOfQ3L.png",
+    "alt": "八站月均温叠加一位小数的标签"
+   },
+   {
+    "src": "/assets/wind.DIB6hnLv.png",
+    "alt": "三角方向表示气流去向，颜色表示风速"
+   },
+   {
+    "src": "/assets/bars.BK0ok7BD.png",
+    "alt": "正负柱形表示仓库每月净入库量"
+   },
+   {
+    "src": "/assets/sectors.DZbnHR48.png",
+    "alt": "扇形显示共享单车在架比例"
+   },
+   {
+    "src": "/assets/drops.RirTQDJU.png",
+    "alt": "贝塞尔水滴显示中位降水量"
+   },
+   {
+    "src": "/assets/rank.zKlCfKWs.png",
+    "alt": "服务响应延迟按经验排名着色"
+   },
+   {
+    "src": "/assets/routes.DkGnuKKg.png",
+    "alt": "八条线路的月准时率，橙色扇形中的深蓝色星号标出不足八成的月份"
+   }
+  ],
+  "links": [
+   "#图元与映射",
+   "./../start/first_heatmap.html",
+   "../builtin_glyphs.html",
+   "./glyphs/masks.html",
+   "./glyphs/encoding.html",
+   "./glyphs/scales.html",
+   "./glyphs/units.html",
+   "./glyphs/styles.html",
+   "./glyphs/tiles.html",
+   "./glyphs/markers.html",
+   "./glyphs/bars.html",
+   "./glyphs/sectors.html",
+   "./glyphs/custom_glyphs.html",
+   "./glyphs/custom_scales.html",
+   "#先试一次映射",
+   "./axes.html"
+  ]
+ },
+ "generated/guide/legend_presets/bubbles.html": {
+  "title": "气泡尺寸与端点标签 | MatrixMakie.jl",
+  "ids": [
+   "气泡尺寸与端点标签",
+   "把两种读法并排放在图下",
+   "画-16-个圆，标几个数？",
+   "固定原值和跟随数据的等分"
+  ],
+  "images": [
+   {
+    "src": "/assets/range.BCd4gMQv.png",
+    "alt": "五条线路的温差和载客率。下方左侧色条从蓝色 Min 过渡到红色 Max，右侧四个黑圆只标 25 和 100"
+   },
+   {
+    "src": "/assets/density.IL9V6C-i.png",
+    "alt": "五行各有 16 个圆，分别显示 16、2、6、0、2 个标签。第三行标 25%、40%、55%、70%、85%、100%，末行只在首尾圆下方标注"
+   },
+   {
+    "src": "/assets/resample.Bysgk9f_.png",
+    "alt": "最大人数改为 175 后，右侧仍标 25、50、75、100，下方改标 25、75、125、175"
+   }
+  ],
+  "links": [
+   "#气泡尺寸与端点标签",
+   "#把两种读法并排放在图下",
+   "#画-16-个圆，标几个数？",
+   "#固定原值和跟随数据的等分",
+   "./../legends/colorbars.html",
+   "./../legends/channels.html",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.matrixplot",
+   "/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}"
+  ]
+ },
+ "generated/guide/legend_presets/gallery.html": {
+  "title": "内置图元预设图鉴 | MatrixMakie.jl",
+  "ids": [
+   "内置图元预设图鉴",
+   "从映射读出图例",
+   "横纵排列与四侧标签",
+   "找不到对应通道时"
+  ],
+  "images": [
+   {
+    "src": "/assets/gallery.BtW147d9.png",
+    "alt": "八行从气泡到仪表盘。右列依次改为空心圆、分隔色块、小标记、大字母、从右侧起画的扇形、横柱、横向大端点棒棒糖和加长表盘弧"
+   },
+   {
+    "src": "/assets/sides.DOQK7yFm.png",
+    "alt": "同一组圆、方块、三角形横排和纵排各一次，四列的 A、B、C 分别在符号左、右、上、下"
+   }
+  ],
+  "links": [
+   "#内置图元预设图鉴",
+   "#从映射读出图例",
+   "#横纵排列与四侧标签",
+   "#找不到对应通道时",
+   "./../legends/colorbars.html",
+   "./../legends/samples.html",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixplot!"
+  ]
+ },
+ "generated/guide/legend_presets.html": {
+  "title": "图例预设 | MatrixMakie.jl",
+  "ids": [
+   "图例预设",
+   "按图元选预设"
+  ],
+  "images": [
+   {
+    "src": "/assets/first_key.C1zwIrK0.png",
+    "alt": "四个蓝色气泡下方是一行按直径递增的黑色气泡，两端标出 25 和 100"
+   },
+   {
+    "src": "/assets/range.BCd4gMQv.png",
+    "alt": "各线路的气泡矩阵下方并列着温差色条和载客率尺寸图例"
+   },
+   {
+    "src": "/assets/gallery.BtW147d9.png",
+    "alt": "逐行比较八种图元的矩阵、默认图例和调整后的图例"
+   }
+  ],
+  "links": [
+   "#图例预设",
+   "./legend_presets/bubbles.html",
+   "./legend_presets/gallery.html",
+   "#按图元选预设",
+   "./legends/placement.html",
+   "./legends/colorbars.html",
+   "./legends/channels.html",
+   "./legends/samples.html",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.matrixplot"
+  ]
+ },
+ "generated/guide/legends/channels.html": {
+  "title": "单通道图元图例 | MatrixMakie.jl",
+  "ids": [
+   "单通道图元图例",
+   "连续尺寸和样本标签",
+   "选定件数，还是等分量程？",
+   "类别控制形状，分箱控制大小",
+   "从文字图例到整组参数"
+  ],
+  "images": [
+   {
+    "src": "/assets/counts.CnO7bpd_.png",
+    "alt": "八个转运中心的月度包裹量。右侧三个圆分别代表一千、四千、九千件，直径之比为一比二比三"
+   },
+   {
+    "src": "/assets/even_counts.BlJ73t9T.png",
+    "alt": "横排四个件数，零件处只见标签，四千、八千和一万二千件的圆依次增大"
+   },
+   {
+    "src": "/assets/modes.Ogl6MXNd.png",
+    "alt": "右上图例固定尺寸，只改变运输方式的形状。右下图例固定为圆，只改变三个包裹量档位的尺寸"
+   },
+   {
+    "src": "/assets/letters.C2eCpbog.png",
+    "alt": "每格显示延误等级 A、B 或 C，右侧文字图例自动列出三个区间"
+   },
+   {
+    "src": "/assets/grades.B2wmCStf.png",
+    "alt": "蓝绿色 A、深黄色 B 和红色 C 同时出现在矩阵与图例中"
+   }
+  ],
+  "links": [
+   "#单通道图元图例",
+   "#连续尺寸和样本标签",
+   "#选定件数，还是等分量程？",
+   "./../legend_presets/bubbles.html",
+   "#类别控制形状，分箱控制大小",
+   "./colorbars.html",
+   "#从文字图例到整组参数",
+   "./samples.html",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.Scale",
+   "/api.html#MatrixMakie.Levels",
+   "/api.html#MatrixMakie.Bins",
+   "/api.html#MatrixMakie.Marker",
+   "/api.html#MatrixMakie.NumberGlyph"
+  ]
+ },
+ "generated/guide/legends/colorbars.html": {
+  "title": "连续颜色条 | MatrixMakie.jl",
+  "ids": [
+   "连续颜色条",
+   "填色用横条，描边用竖条",
+   "从原值追到颜色条上的位置",
+   "反转输出范围",
+   "保留刻度，减少文字",
+   "组内相对刻度和指定组的原值"
+  ],
+  "images": [
+   {
+    "src": "/assets/ports.CUXc6Uzh.png",
+    "alt": "蓝色矩形内部对应下方的货运量对数颜色条。描边对应右侧的等待时间，Bay 港九月等待超过 12 小时"
+   },
+   {
+    "src": "/assets/reversed.Ns3103uH.png",
+    "alt": "反转后横条从左侧的 100 千吨降到右侧的 1 千吨，等待时间的颜色和刻度保持原样"
+   },
+   {
+    "src": "/assets/cargo_ticks.CWhMQod7.png",
+    "alt": "两条反向对数色条，四根刻度线的位置相同，上条左标 100 千吨、右标 1 千吨，下条无文字"
+   },
+   {
+    "src": "/assets/port_groups.Dt7qSw2N.png",
+    "alt": "各港按自己的峰值着色。两条横向颜色条中点的吨数不同，右侧相对刻度均为 50%"
+   }
+  ],
+  "links": [
+   "#连续颜色条",
+   "#填色用横条，描边用竖条",
+   "./../glyphs/styles.html",
+   "#从原值追到颜色条上的位置",
+   "./samples.html",
+   "#反转输出范围",
+   "#保留刻度，减少文字",
+   "./../legend_presets/bubbles.html",
+   "#组内相对刻度和指定组的原值",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.Source",
+   "/api.html#MatrixMakie.Scale"
+  ]
+ },
+ "generated/guide/legends/placement.html": {
+  "title": "选择与放置图例 | MatrixMakie.jl",
+  "ids": [
+   "选择与放置图例",
+   "建图时把图例放在右侧",
+   "把大小、填色和红圈分开解释",
+   "选择图层、通道和数据源",
+   "给已有坐标轴或叠加层指定图例位置"
+  ],
+  "images": [
+   {
+    "src": "/assets/automatic.ik5hg-Nh.png",
+    "alt": "按月比较八个流量来源，默认填色条和访客数气泡图例依次排在矩阵右侧"
+   },
+   {
+    "src": "/assets/comparison.CTRYuIzi.png",
+    "alt": "气泡面积表示访客数，底部颜色条左端偏向 A、右端偏向 B，三个红圈标出 q 小于 0.01 的格子"
+   },
+   {
+    "src": "/assets/read_bubble.D4WtCsYB.png",
+    "alt": "Email 四月的单个气泡。箭头分别指向由 q 决定的红边、表示对数优势比的填色和表示访客数的直径"
+   }
+  ],
+  "links": [
+   "#选择与放置图例",
+   "#建图时把图例放在右侧",
+   "#把大小、填色和红圈分开解释",
+   "#选择图层、通道和数据源",
+   "./../legend_presets.html",
+   "#给已有坐标轴或叠加层指定图例位置",
+   "./channels.html",
+   "./samples.html",
+   "/api.html#MatrixMakie.matrixplot",
+   "/api.html#MatrixMakie.matrixplot!",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.GlyphLegend"
+  ]
+ },
+ "generated/guide/legends/samples.html": {
+  "title": "多通道与自定义图元图例 | MatrixMakie.jl",
+  "ids": [
+   "多通道与自定义图元图例",
+   "同一个图元，两组原值样本",
+   "真实单元格跟随显示位置还是原始索引",
+   "最终参数样本与数据更新",
+   "把同一组样本横向排开",
+   "自己指定局部位置",
+   "缩小矩阵前处理越界样本"
+  ],
+  "images": [
+   {
+    "src": "/assets/shifts.qb1j6Sia.png",
+    "alt": "左侧矩阵按线路和月份显示候车变化，右侧两组图例分别改变分钟数和观测次数"
+   },
+   {
+    "src": "/assets/indices.C3JCeNEQ.png",
+    "alt": "倒序后第一行是 R8，Top row 的三个圆都在零线右侧，R1 图例的三个圆仍在左侧"
+   },
+   {
+    "src": "/assets/corrected.DnzVT3xB.png",
+    "alt": "手工给出的 Guide 保持固定，R1 一月的真实样本与矩阵最后一行第一格一起变成橙色"
+   },
+   {
+    "src": "/assets/wait_auto.BikVF6CQ.png",
+    "alt": "自动横排的三个候车时间样本，各自的标签位于下方"
+   },
+   {
+    "src": "/assets/wait_row.Dd_hDJcT.png",
+    "alt": "横排三个候车时间样本，蓝绿色点在零线左侧，灰点居中，橙点在右侧，标签位于各自零线下方"
+   },
+   {
+    "src": "/assets/ten_months.D_BPxysg.png",
+    "alt": "十列矩阵下方并排显示两个横向图例，左边为 Guide 的三个示意符号，右边为 R1 的一月、六月和十月"
+   }
+  ],
+  "links": [
+   "#多通道与自定义图元图例",
+   "#同一个图元，两组原值样本",
+   "./../glyphs/custom_glyphs.html",
+   "./channels.html",
+   "#真实单元格跟随显示位置还是原始索引",
+   "#最终参数样本与数据更新",
+   "#把同一组样本横向排开",
+   "#自己指定局部位置",
+   "./../legend_presets/gallery.html",
+   "#缩小矩阵前处理越界样本",
+   "./../axes/updates.html",
+   "/api.html#MatrixMakie.GlyphLegend",
+   "/api.html#MatrixMakie.matrixlegend-Tuple{Any, Makie.Plot{MatrixMakie.matrixplot}}",
+   "/api.html#MatrixMakie.updatedata!-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}",
+   "/api.html#MatrixMakie.MatrixLayout"
+  ]
+ },
+ "generated/guide/legends.html": {
+  "title": "图例与颜色条 | MatrixMakie.jl",
+  "ids": [
+   "图例与颜色条",
+   "给第一张图加上单位"
+  ],
+  "images": [
+   {
+    "src": "/assets/comparison.CTRYuIzi.png",
+    "alt": "访客数看面积，版本差异看填色，红圈另作说明"
+   },
+   {
+    "src": "/assets/ports.CUXc6Uzh.png",
+    "alt": "用横向和纵向颜色条分别解释港口货运量与等待时间"
+   },
+   {
+    "src": "/assets/modes.Ogl6MXNd.png",
+    "alt": "用形状区分运输方式，用三档尺寸区分包裹量"
+   },
+   {
+    "src": "/assets/shifts.qb1j6Sia.png",
+    "alt": "同时看候车时间的变化和记录数，两组图例各固定一个变量"
+   },
+   {
+    "src": "/assets/rides.CmS12C-0.png",
+    "alt": "八个自行车站的月度骑行量同比变化，橙色表示下降，青色表示增长，颜色条以零为中心"
+   }
+  ],
+  "links": [
+   "#图例与颜色条",
+   "./../start/first_heatmap.html",
+   "./legend_presets.html",
+   "./legend_presets/bubbles.html",
+   "./legends/placement.html",
+   "./legends/colorbars.html",
+   "./legends/channels.html",
+   "./legends/samples.html",
+   "#给第一张图加上单位"
+  ]
+ },
+ "generated/guide.html": {
+  "title": "API 解说 | MatrixMakie.jl",
+  "ids": [
+   "API-解说"
+  ],
+  "images": [],
+  "links": [
+   "#API-解说"
+  ]
+ },
+ "generated/start/first_heatmap.html": {
+  "title": "安装与第一张热图 | MatrixMakie.jl",
+  "ids": [
+   "安装与第一张热图",
+   "从源码构建",
+   "通过-Pkg-安装（正式版发布后）",
+   "绘制第一张热图",
+   "添加颜色条",
+   "保存图片"
+  ],
+  "images": [
+   {
+    "src": "/assets/heatmap.D63NOBUT.png",
+    "alt": "两行三列的热图，第一行第二列为深紫色，第三列为亮黄色，右侧颜色条从 0 到 6"
+   }
+  ],
+  "links": [
+   "#安装与第一张热图",
+   "#从源码构建",
+   "#通过-Pkg-安装（正式版发布后）",
+   "#绘制第一张热图",
+   "#添加颜色条",
+   "#保存图片",
+   "./../bubbles.html"
+  ]
+ },
+ "generated/start.html": {
+  "title": "快速上手 | MatrixMakie.jl",
+  "ids": [
+   "快速上手",
+   "最简热图"
+  ],
+  "images": [
+   {
+    "src": "/assets/heatmap.D63NOBUT.png",
+    "alt": "第一行中间的色块为深紫色，右侧的色块为亮黄色"
+   },
+   {
+    "src": "/assets/bubbles.BpBkqO8T.png",
+    "alt": "North 的 Q2 留空，Q3 的大气泡中有白色星号"
+   }
+  ],
+  "links": [
+   "#快速上手",
+   "./start/first_heatmap.html",
+   "./bubbles.html",
+   "#最简热图",
+   "./start/first_heatmap.html",
+   "./bubbles.html"
+  ]
+ },
+ "generated/triangles.html": {
+  "title": "上三角气泡、下三角数值与对角线标签 | MatrixMakie.jl",
+  "ids": [
+   "上三角气泡、下三角数值与对角线标签",
+   "让两轴按同一顺序排列",
+   "上三角用气泡比较强弱",
+   "下三角写出两位小数",
+   "对角线放变量名"
+  ],
+  "images": [
+   {
+    "src": "/assets/upper.Dck5A98o.png",
+    "alt": "上三角的 55 个气泡中，mpg 与 wt 对应大红圆，gear 与 am 对应大蓝圆"
+   },
+   {
+    "src": "/assets/coefficients.Dzu2s2xw.png",
+    "alt": "上三角气泡和下三角数字隔着空白对角线相互对应，wt 行 mpg 列为负 0.87"
+   },
+   {
+    "src": "/assets/triangles.DquYiCwM.png",
+    "alt": "青色变量名沿对角线排列，mpg 和 wt 所在两行两列的交点分别是红色气泡和负 0.87"
+   }
+  ],
+  "links": [
+   "#上三角气泡、下三角数值与对角线标签",
+   "#让两轴按同一顺序排列",
+   "./cases/correlation.html",
+   "#上三角用气泡比较强弱",
+   "#下三角写出两位小数",
+   "#对角线放变量名",
+   "./cases/correlation/staircase.html",
+   "/api.html#MatrixMakie.MatrixLayout",
+   "/api.html#MatrixMakie.matrixplot",
+   "/api.html#MatrixMakie.matrixplot!",
+   "/api.html#MatrixMakie.Upper",
+   "/api.html#MatrixMakie.Lower",
+   "/api.html#MatrixMakie.Diag",
+   "/api.html#MatrixMakie.Bubble",
+   "/api.html#MatrixMakie.NumberGlyph"
+  ]
+ },
+ "index.html": {
+  "title": "MatrixMakie.jl",
+  "ids": [
+   "check-dark-mode",
+   "check-mac-os",
+   "app",
+   "local-search",
+   "main-nav-aria-label",
+   "VPContent"
+  ],
+  "images": [
+   {
+    "class": [
+     "VPImage",
+     "logo"
+    ],
+    "src": "/logo.png",
+    "width": "24",
+    "height": "24",
+    "alt": "",
+    "data-v-35a7d0b8": ""
+   },
+   {
+    "class": [
+     "VPImage",
+     "image-src"
+    ],
+    "src": "/logo.png",
+    "alt": "MatrixMakie.jl",
+    "data-v-35a7d0b8": ""
+   },
+   {
+    "src": "/assets/upper_ellipses.yrwAYSCr.png",
+    "width": "1600",
+    "height": "1360",
+    "alt": "汽车指标相关矩阵，上三角用红蓝椭圆表示相关系数，对角线为蓝色斜线"
+   },
+   {
+    "src": "/assets/seasons.CYLKQ-8D.png",
+    "alt": "六种鸟与七个观测地点组成矩阵，花瓣方向表示季节，大小表示报告比例",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/duplex.DQc7Kuyg.png",
+    "alt": "每对节点有两支方向相反的箭头，分别表示读取和写回",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/comparisons.14Huoxhi.png",
+    "alt": "右侧图例放大三个双弧表盘，分别列出枯水期、丰水期与合并后的相关系数",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/trees.DstfI_d1.png",
+    "alt": "分块热图上方和左侧是聚类树，右侧是逐行对齐的条形图",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/significance.CUg8z9b5.png",
+    "alt": "上三角用橙色圈标出强相关，下三角按模拟 p 值显示不同数量的星号",
+    "loading": "lazy"
+   },
+   {
+    "src": "/assets/station.BGj4RNY4.png",
+    "alt": "风场矩阵下方的平均风速和阵风曲线与所选站点的观测时刻对齐",
+    "loading": "lazy"
+   }
+  ],
+  "links": [
+   "#VPContent",
+   "/",
+   "/",
+   "/generated/start.html",
+   "/generated/guide/axes.html",
+   "/generated/guide/glyphs.html",
+   "/generated/guide/legends.html",
+   "/generated/guide/legend_presets.html",
+   "/generated/cases.html",
+   "/api.html",
+   "/en/",
+   "https://github.com/Peter/MatrixMakie.jl",
+   "/en/",
+   "https://github.com/Peter/MatrixMakie.jl",
+   "/generated/start.html",
+   "/generated/guide.html",
+   "/generated/cases.html",
+   "/api.html",
+   "./generated/start/first_heatmap.html#通过-Pkg-安装（正式版发布后）",
+   "./generated/start/first_heatmap.html#从源码构建",
+   "./generated/cases/correlation/staircase.html#让弱相关也有形状",
+   "./generated/cases/large/sparse.html#用花瓣比较四季",
+   "./generated/cases/data/relations.html",
+   "./generated/cases/custom/legends.html",
+   "./generated/cases/layout/trees.html",
+   "./generated/cases/correlation/significance.html",
+   "./generated/cases/interaction/picking.html"
+  ]
+ }
+}

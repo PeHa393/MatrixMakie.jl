@@ -41,6 +41,19 @@ L2 布局 + L5 拾取索引 → M3 坐标轴与交互
 | [M2 样式](notebooks/reference/M2-样式.md) | 管理图元、网格、图例与坐标轴的默认外观，以及显式参数的优先级。 |
 | [M3 坐标轴与交互](notebooks/reference/M3-坐标轴与交互.md) | 用布局坐标对齐刻度和外部图表，并从鼠标位置或拾取结果找回矩阵元素。 |
 
+<a id="block-roadmap"></a>
+### 分块扩展路线
+
+保留现有分组、置换、连续块、间隙和单元格查询行为。分块扩展的三个阶段单独编号，详见 [L2 三阶段路线](notebooks/reference/L2-布局.md#block-roadmap)。第一、二阶段已实现，第三阶段保留规划。
+
+- **第一阶段**　[L2 布局](notebooks/reference/L2-布局.md#block-index)提供块索引、原始行列回查与几何查询。[L3b 掩膜](notebooks/reference/L3b-掩膜.md#block-selection)选择要描边的块，[L5 绘制](notebooks/reference/L5-绘制.md#block-lines)合批边线，[M2 样式](notebooks/reference/M2-样式.md#block-style)保留统一外观，[M3 坐标轴与交互](notebooks/reference/M3-坐标轴与交互.md#block-grid)协调共享更新。见[实施计划与进度](notebooks/plan/分块扩展第一阶段-块索引、几何查询与条件式边框.md#status)。
+  - 通过 `rowblocks`、`colblocks`、`matrixblocks` 查询布局或有效图层。`b = matrixblocks(p)[r,c]` 使用显示块编号，`view(A,b.originalrows,b.originalcols)` 按显示顺序回查输入值。`b.rect`、`b.center` 和 `blockanchor(b, anchor)` 使用数据坐标。索引视图按只读使用，布局更新后重新查询。
+  - 首层与 `matrixgrid!` 接受 `blockmask`。`blockvisible=true` 开启边框，`blockmask=Diag` 只框对角块。显式坐标、结构掩膜或 `Where` 只选边框，不影响图层 `mask` 或 `gridmask`。若候选布局使显式坐标越界，先拒绝整次更新。
+- **第二阶段**　[实施计划与进度](notebooks/plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#status)落实 [D1–D6](notebooks/plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#decisions)。[L2 布局](notebooks/reference/L2-布局.md#gap-layout)在已有块边界解析条件式间隙与首变层级，提供静态条带和数据坐标反查。[M3](notebooks/reference/M3-坐标轴与交互.md#gapvars)用独立的 `gapvars(p, :row)` 和 `gapvars(p, :col)` 暴露响应式边界数据，保留 `axisvars`。填色、分隔线与文字交给 [Makie 原生绘图](notebooks/plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#native)。
+  - `rowgap`、`colgap` 接受标量、向量、相邻块函数或 `LevelGaps(:region=>1, :team=>0.2; fallback=0)`。回调依赖同轴所有命名字段，多级配置按声明顺序检查前块末项和后块首项。首变字段与距离同步保存，分类不改变块身份。
+  - `rowgaps`、`colgaps` 返回查询时的只读条带，包含零宽项。`gapat(p, x, y)` 在交叉处同时返回行、列带。`gapvars` 按边界提供响应式节点，辅助图形应同时关闭 `xautolimits` 与 `yautolimits`。见[双语教程](docs/tutorials/guide/axes/layout.jl)和[间隙测试](test/gaps.jl)。
+- **第三阶段**　研究块级标注、统计、独立样式、选择与拾取，以及保持行列对齐的局部内边距。
+
 ### 内置图元与图例维护
 
 [src/MatrixMakie.jl](src/MatrixMakie.jl) 统一导入、导出并显式加载文件。所有图元都在同一个 `MatrixMakie` 模块内。[src/glyphs/](src/glyphs/) 按图元分文件，[src/glyphs.jl](src/glyphs.jl) 放局部长度单位、`resolve`、共享圆弧构造和函数图元入口。

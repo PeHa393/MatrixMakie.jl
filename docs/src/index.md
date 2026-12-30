@@ -79,10 +79,10 @@ julia --project=.
     <small>从矩阵中选取真实单元格作为图例</small>
     <img src="./generated/cases/custom/comparisons.png" alt="右侧图例放大三个双弧表盘，分别列出枯水期、丰水期与合并后的相关系数" loading="lazy">
   </a>
-  <a href="./generated/cases/layout/trees.html">
+  <a href="./generated/cases/layout/trees.html#多级间距与对角框">
     <span>灵活布局与对齐</span>
-    <small>让聚类树、色带和边缘统计对齐不等宽的行列</small>
-    <img src="./generated/cases/layout/trees.png" alt="分块热图上方和左侧是聚类树，右侧是逐行对齐的条形图" loading="lazy">
+    <small>按簇留出宽窄间距，让树叶、色带与对角框对齐</small>
+    <img src="./generated/cases/layout/tree-blocks.png" alt="两棵树与色带对齐三个对角框，宽缝分开父簇" loading="lazy">
   </a>
   <a href="./generated/cases/correlation/significance.html">
     <span>条件筛选与图层叠加</span>

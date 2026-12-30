@@ -1,6 +1,7 @@
 using Test, GLMakie, MatrixMakie, Printf
 import Makie
 include("phase5_probe.jl")
+include("gap_fixture.jl")
 include("../examples/phase5_interaction.jl")
 
 function on_screen(run,f)
@@ -136,7 +137,9 @@ end
     L = MatrixLayout(D;rowgroups=:group,colgroups=:group,rowgap=[0.5,0.25,0.75],colgap=[0.2,0.8,0.4])
     f,a,p = matrixplot(D;layout=L,gridvisible=true,blockvisible=true)
     on_screen(f) do frame
-        for empty in (false,true,false)
+        # Check the same centers and gap with full and conditional outlines.
+        for (empty, outlines) in ((false,nothing),(true,nothing),(false,nothing),(false,Diag),(true,Diag))
+            matrixgrid!(p;blockmask=outlines)
             Makie.update!(p;mask=empty ? Where(_->false) : nothing)
             frame()
             for r in 1:11,c in 1:11
@@ -264,5 +267,71 @@ end
                 end
             end
         end
+    end
+end
+
+@testset "5.4e Gap geometry, visibility and topmost native ink" begin
+    D,order,_ = gap_fixture()
+    L = MatrixLayout(D;order...,rowgap=e -> e.index == 1 ? e.data.area[1]/8 : 0.75,colgap=0.5)
+    f,a,p = matrixplot(D;layout=L,figure=(size=(700,650),))
+    pixel(x,y) = Makie.project(a.scene,Point2d(x,y)) .+ minimum(a.scene.viewport[])
+    on_screen(f) do frame
+        for step in (:initial,:rejected,:updated,:empty,:reversed)
+            if step === :rejected
+                @test_throws ArgumentError updatemeta!(p;rowdata=(area=[-1,1,3],))
+                @test matrixlayout(p) === L
+            elseif step === :updated
+                updatemeta!(p;rowdata=(area=[4,1,3],))
+            elseif step === :empty
+                Makie.update!(p;mask=Where(_ -> false))
+            elseif step === :reversed
+                Makie.update!(p;mask=nothing)
+                limits!(a,5.45,0.1,5.2,0.1)
+            end
+            frame()
+            if step === :reversed
+                @test all(pixel(1,1) .> pixel(4,4))
+            end
+            for i in 1:3,j in 1:4
+                xy = cellcenter(p,i,j;space=:figure)
+                pos,hit,obj,k = sample(p,xy)
+                value = D.value[order.rowperm[i],order.colperm[j]]
+                @test (pos.row,pos.col,pos.value) == (i,j,value)
+                @test step === :empty ? isnothing(hit) : hit.layer === p && hit.cell.value == value
+                @test isnothing(gapat(p,cellcenter(p,i,j)))
+                println(step," cell ",(i,j)," pixel=",xy," value=",value," pick=",typeof(obj)," ",k)
+            end
+            for (x,y) in ((0.5,first(rowgaps(p)).center),(0.5,2.375),(3.25,1.0),
+                          (3.25,first(rowgaps(p)).center),(3.25,2.375))
+                xy = pixel(x,y)
+                pos,hit,obj,k = sample(p,xy)
+                gap = gapat(p,x,y)
+                @test isnothing(pos) && isnothing(hit) && isnothing(cellat(p,x,y))
+                @test !isnothing(gap.row) == (y != 1) && !isnothing(gap.col) == (x == 3.25)
+                println(step," gap ",(x,y)," pixel=",xy," pick=",typeof(obj)," ",k)
+            end
+        end
+        matrixvisible!(p,false)
+        frame()
+        @test !isnothing(gapat(p,3.25,2.375)) && all(isnothing,sample(p,pixel(3.25,2.375))[1:2])
+        matrixvisible!(p,true)
+        a.xreversed = a.yreversed = false
+        autolimits!(a)
+        dot!(pen) = Makie.scatter!(pen,0.625cw,0;markersize=0.32cs,color=:red)
+        q = matrixplot!(p;glyph=dot!,mask=c -> c.row == 2 && c.col == 2)
+        frame()
+        target = pixel(3.25,3.25)
+        pos,hit,plot,k = sample(p,target)
+        @test isnothing(pos) && hit.layer === q && (hit.cell.row,hit.cell.col) == (2,2)
+        @test gapat(p,3.25,3.25).col.index == 1
+        println("cross-cell pixel=",target," pick=",typeof(plot)," ",k)
+        rg,cg = gapvars(p,:row),gapvars(p,:col)
+        opts = (inspectable=false,xautolimits=false,yautolimits=false)
+        hlines!(a,rg.centers;color=:steelblue,linewidth=3,opts...)
+        overlay = vlines!(a,cg.centers;color=:orange,linewidth=7,opts...)
+        save5(frame(),"gl-cross")
+        pos,hit,plot,k = sample(p,target)
+        @test isnothing(pos) && isnothing(hit) && plot === only(overlay.plots)
+        println("decorated pixel=",target," pick=",typeof(plot)," ",k)
     end
 end

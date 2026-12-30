@@ -69,6 +69,20 @@ save("within.png", fig); # hide
 # ## 分类和分箱
 #en ## Categories and bins
 #
+# 假设门店类型按 A、B、A 连续出现。两段 A 共用统计分组。只调间距不会改动分组或尺度。
+#en Suppose store types form three runs A, B, A. Both A runs share a statistical group. Changing spacing alone leaves groups and scales intact.
+#
+# | 设置 | A、B、A 的含义 |
+# |---|---|
+# | `Scale(by=:rowgroup)` | 两个统计键 A 和 B |
+# | `Levels` | 为两个类别各选一个输出 |
+# | [`LevelGaps`](../axes/gaps.md) | 在三个连续块的两处边界决定距离 |
+#en | Setting | Meaning for A, B, A |
+#en |---|---|
+#en | `Scale(by=:rowgroup)` | Two statistical keys A and B |
+#en | `Levels` | Choose one output for each category |
+#en | [`LevelGaps`](../axes/gaps.md) | Set distances at two boundaries between three runs |
+#
 # 用 `Levels` 把门店类型精确映射到形状，圆形是小店，菱形是枢纽店。`Bins` 按销量除以目标的比值着色。低于 90% 为橙色，90% 到不足 110% 为灰蓝色，达到 110% 为青色。
 #en `Levels` maps exact categories to shapes. Circles indicate local stores and diamonds indicate hubs. `Bins` colors the ratio of sales to target. Orange is below 90%, blue-gray is 90% to below 110%, and teal starts at 110%.
 

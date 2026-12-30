@@ -1,0 +1,23 @@
+  Activating project at `E:\Julia_project\MatrixMakie`
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-0c5e-1b641e50f496 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                         | Pass  Total   Time
+5.2a Context grid, ticks and layering |   46     46  14.3s
+Test Summary:                               | Pass  Total  Time
+5.2b Repeated groups, gap pixels, C7 and E7 |   45     45  9.7s
+Test Summary:                                                  | Pass  Total  Time
+5.2c All six region figures, staircase edges and label updates |   42     42  9.9s
+Test Summary:                                | Pass  Total  Time
+5.2d Block coordinates and logical selection |   28     28  2.0s
+Test Summary:                                 | Pass  Total  Time
+5.2e Exact block edges, shared sides and gaps |   12     12  2.2s
+Test Summary:                                    | Pass  Total  Time
+5.2f Shared block selection, redraws and cleanup |   66     66  2.2s
+Test Summary:                                     | Pass  Total  Time
+5.2g Candidate block indices and layout snapshots |   17     17  2.9s

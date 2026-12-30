@@ -38,7 +38,10 @@ xy = cellcenter(dots, 3, 3)
 @assert cellat(dots, xy).value == -0.92
 @assert cellat(flags, xy).value == 1
 @assert cellat(dots, cellcenter(dots, 3, 6)).value == 0
-gap = (L.x.hi[5] + L.x.lo[6]) / 2
+gap = only(colgaps(dots)).center
+@assert gap == 5.125
+@assert isnothing(gapat(dots, xy)) && isnothing(gapat(dots, cellcenter(dots, 3, 6)))
+@assert gapat(dots, gap, xy[2]).col.index == 1 && isnothing(gapat(dots, gap, xy[2]).row)
 @assert isnothing(cellat(dots, gap, xy[2]))
 
 # ## 在 GLMakie 窗口中点击
@@ -56,6 +59,7 @@ gap = (L.x.hi[5] + L.x.lo[6]) / 2
 #md #     event.button == Mouse.left && event.action == Mouse.press || return
 #md #     c = mousecell(dots)
 #md #     hit = pickcell(dots)
+#md #     println("gap = ", gapat(dots, Makie.mouseposition(ax)))
 #md #     if isnothing(c)
 #md #         println("position = nothing")
 #md #     else
@@ -74,24 +78,27 @@ gap = (L.x.hi[5] + L.x.lo[6]) / 2
 # ## 在第三行试四个位置
 #en ## Try four positions in the third row
 #
-# | 点击位置 | `mousecell(dots)` | `pickcell(dots)` |
-# |:---|:---|:---|
-# | F10 白星中心 | `A[1, 10]` 为 `-0.92` | 星号层 `flags`，`P[1, 10]` 为 1 |
-# | F10 红色气泡内，避开白星 | 同一格，仍为 `-0.92` | 气泡层 `dots`，值为 `-0.92` |
-# | F6 空格中心 | `A[1, 6]` 为 0 | `nothing` |
-# | F3 与 F6 的间隙中央 | `nothing` | `nothing` |
-#en | Click position | `mousecell(dots)` | `pickcell(dots)` |
-#en |:---|:---|:---|
-#en | Center of the F10 star | `A[1, 10]` is `-0.92` | Star layer `flags`, `P[1, 10]` is 1 |
-#en | Red part of F10 away from the star | Same cell, still `-0.92` | Bubble layer `dots`, value `-0.92` |
-#en | Center of the empty F6 cell | `A[1, 6]` is 0 | `nothing` |
-#en | Middle of the gap between F3 and F6 | `nothing` | `nothing` |
+# | 点击位置 | `mousecell(dots)` | `pickcell(dots)` | 间隙 |
+# |:---|:---|:---| :--- |
+# | F10 白星中心 | `A[1, 10]` 为 `-0.92` | 星号层 `flags`，`P[1, 10]` 为 1 | `nothing` |
+# | F10 红色气泡内，避开白星 | 同一格，仍为 `-0.92` | 气泡层 `dots`，值为 `-0.92` | `nothing` |
+# | F6 空格中心 | `A[1, 6]` 为 0 | `nothing` | `nothing` |
+# | F3 与 F6 的间隙中央 | `nothing` | `nothing` | 列 1 |
+#en | Click position | `mousecell(dots)` | `pickcell(dots)` | Gap |
+#en |:---|:---|:---| :--- |
+#en | Center of the F10 star | `A[1, 10]` is `-0.92` | Star layer `flags`, `P[1, 10]` is 1 | `nothing` |
+#en | Red part of F10 away from the star | Same cell, still `-0.92` | Bubble layer `dots`, value `-0.92` | `nothing` |
+#en | Center of the empty F6 cell | `A[1, 6]` is 0 | `nothing` | `nothing` |
+#en | Middle of the gap between F3 and F6 | `nothing` | `nothing` | Column 1 |
 #
 # `pickcell(dots)` 可以命中同组的其他图层。`hit.layer` 是所属的 `MatrixPlot`，`hit.plot` 和 `hit.index` 是后端命中的绘图对象及其局部索引。要回查原矩阵，请用 `hit.cell.i`、`hit.cell.j` 和 `hit.cell.data`。一个图元可以由多个绘图命令组成，局部索引只在对应绘图对象内有意义。
 #en `pickcell(dots)` can hit other layers in the same group. `hit.layer` identifies the owning `MatrixPlot`. The backend returns the picked plot and its local index as `hit.plot` and `hit.index`. Use `hit.cell.i`, `hit.cell.j` and `hit.cell.data` to recover the original entry. A glyph may use several drawing commands, so its local index only has meaning within the picked plot.
 #
 # 鼠标在绘图区外或整组矩阵隐藏时，两者都返回 `nothing`。只隐藏星号层后，再点击 F10 中心就能拾取气泡。后端若命中普通装饰、其他矩阵或不支持的对象，`pickcell` 返回 `nothing`，不会继续向下搜索。
 #en Both queries return `nothing` outside the viewport or when the whole matrix is hidden. Hide only the star layer and click the F10 center again to pick the bubble. If the backend picks a decoration, a different matrix or an unsupported object, `pickcell` returns `nothing` without searching beneath it.
+#
+# [`gapat`](gaps.md) 直接查主轴当前数据坐标，不受掩膜和显隐影响。点击 F3 和 F6 之间时只有列带命中。
+#en [`gapat`](gaps.md) uses current data coordinates on the main axis independently of masks and visibility. Only the column strip matches between F3 and F6.
 #
 # ## 结束监听
 #en ## Stop listening
@@ -104,5 +111,5 @@ gap = (L.x.hi[5] + L.x.lo[6]) / 2
 #md # off(listener)
 #md # ```
 #
-# API 速查　[`mousecell`](@ref) · [`pickcell`](@ref)
-#en API reference　[`mousecell`](@ref) · [`pickcell`](@ref)
+# API 速查　[`mousecell`](@ref) · [`pickcell`](@ref) · [`gapat`](@ref)
+#en API reference　[`mousecell`](@ref) · [`pickcell`](@ref) · [`gapat`](@ref)

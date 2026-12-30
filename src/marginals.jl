@@ -27,6 +27,43 @@ function axisvars(p::MatrixPlot, dim)
     return (; ctx, dim, key=ctx.layers[p], NamedTuple{fields}(nodes)...)
 end
 
+"""
+    gapvars(p, dim)
+
+Get shared read-only Makie nodes for the gaps on `:row` or `:col`. Pass
+`lo`, `hi`, `centers`, `widths`, `rects`, `before`, `after` and `levels` directly
+to native plots or use `[]` to read their current vectors. Entries correspond
+to [`rowgaps`](@ref) or [`colgaps`](@ref), including zero widths. One block
+gives empty vectors. After the last layer is deleted the nodes keep their
+last values. Native decorations remain under the caller's control.
+
+For spans that may become empty, disable automatic limits on both axes,
+e.g. `hspan!(ax, r.lo, r.hi; xautolimits=false, yautolimits=false)`.
+"""
+function gapvars(p::MatrixPlot, dim)
+    ctx = matrix_context(p)
+    side = axis_dimension(dim)
+    g = get!(Makie.ComputeGraph,ctx.variables,:metadata)
+    fields = (:lo,:hi,:centers,:widths,:rects,:before,:after,:levels)
+    names = map(k -> Symbol(side,:gap_,k), fields)
+    if !haskey(g,first(names))
+        map!(g, [ctx.graph.geometry], collect(names)) do L
+            gaps = dim === :row ? rowgaps(L) : colgaps(L)
+            n = length(gaps)
+            lo, hi, centers, widths = ntuple(_ -> Vector{Float64}(undef,n), 4)
+            rects = Vector{Makie.Rect2d}(undef,n)
+            before, after = Vector{AxisBlock}(undef,n), Vector{AxisBlock}(undef,n)
+            levels = Vector{Union{Nothing,Symbol}}(undef,n)
+            for (i,b) in enumerate(gaps)
+                lo[i], hi[i], centers[i], widths[i] = b.lo, b.hi, b.center, b.width
+                rects[i], before[i], after[i], levels[i] = b.rect, b.before, b.after, b.level
+            end
+            return lo, hi, centers, widths, rects, before, after, levels
+        end
+    end
+    return NamedTuple{fields}(map(k -> g[k], names))
+end
+
 """Map shared metadata to display order, optionally applying f to each original entry."""
 axismeta(a, field::Symbol) = axismeta(identity,a,field)
 function axismeta(f, a, field::Symbol)

@@ -34,6 +34,21 @@ cluster = [2, 2, 2, 2, 1, 2, 3, 3, 1, 1, 3]
 #en - `merges` takes the first two columns of the linkage table. Pair `k` creates node `11 + k`. For example, `(6, 1)` joins `wt` and `mpg` at node 13. The next pair `(12, 13)` joins two branches.
 #en - `cluster` gives membership at a dissimilarity cut of 0.40 on the original tree, in original table order. Keep `family` to identify each variable’s role.
 #
+# 叶序决定位置，切树决定分组。递归展开根的两个子树，节点 18 含第一个细簇，节点 20 含其余两个。因此可以从这棵树的簇号写出父簇。换树后要重新核对这个关系。
+#en Leaf order sets positions. Cutting the tree defines membership. Expand the two children of the root. Node 18 holds the first cluster and node 20 holds the other two. This relationship gives the parent labels for this particular tree. Check it again for a different tree.
+
+function members(node)
+    node <= length(labels) && return [node]
+    a, b = merges[node - length(labels)]
+    return [members(a); members(b)]
+end
+@assert last(merges) == (18, 20) && members(21) == order
+@assert members(18) == [10, 9, 5]
+@assert members(20) == [4, 2, 3, 6, 1, 8, 7, 11]
+parent_group = ifelse.(cluster .== 1, 1, 2)
+@assert parent_group == [2,2,2,2,1,2,2,2,1,1,2]
+@assert all(parent_group[members(18)] .== 1) && all(parent_group[members(20)] .== 2)
+
 # ## 让两轴共用叶序
 #en ## Use the same leaf order on both axes
 #
@@ -43,7 +58,8 @@ cluster = [2, 2, 2, 2, 1, 2, 3, 3, 1, 1, 3]
 # 这张相关矩阵的行列是同一组指标。把叶序 `order` 同时交给 `rowperm` 和 `colperm`，让 `wt` 和 `mpg` 在两轴上都排到第 7、8 位。原表和元数据保持原来的顺序。
 #en Both axes contain the same variables. Pass the leaf order `order` to both `rowperm` and `colperm` to place `wt` and `mpg` in positions 7 and 8 on each axis. Keep the matrix and metadata in their original order.
 
-meta = (name=labels, family=family, space=space, kind=kind, cluster=cluster)
+meta = (name=labels, family=family, space=space, kind=kind, cluster=cluster, parent_group=parent_group)
+@assert all(v -> length(v) == 11, meta)
 D = MatrixData(R; rowdata=meta, coldata=meta, rownames=:name, colnames=:name,
     rowweights=:space, colweights=:space)
 L = MatrixLayout(D; rowperm=order, colperm=order)
@@ -99,7 +115,8 @@ nothing # hide
 
 right = marginalaxis(fig[2, 3], heat, :row; xlabel="|r| ≥ 0.70", xticks=0:2:8)
 count_other(v) = count(r -> abs(r) >= 0.70, v) - 1
-barplot!(right, y.centers, axisstat(count_other, y, :value);
+counts = axisstat(count_other, y, :value)
+barplot!(right, y.centers, counts;
     direction=:x, width=y.widths, gap=0.12, color="#436883")
 xlims!(right, 0, 8)
 hideydecorations!(right)
@@ -180,11 +197,29 @@ c = cellat(heat, cellcenter(heat, 7, 8))
 @assert (c.i, c.j, c.value) == (6, 1, -0.87)
 fig
 save("trees.png", fig); # hide
-@assert x.blocks[] == y.blocks[] == [1:3, 4:8, 9:11] # hide
-@assert col_nodes[][order] ≈ Point2d.(x.centers[], 0) # hide
-@assert row_nodes[][order] ≈ Point2d.(0, y.centers[]) # hide
-@assert minimum(top.scene.viewport[])[1] == minimum(ax.scene.viewport[])[1] # hide
-@assert maximum(left.scene.viewport[])[2] == maximum(ax.scene.viewport[])[2] # hide
+function check_frame(total, widths) # hide
+    @assert x.blocks[] == y.blocks[] == [1:3, 4:8, 9:11] # hide
+    @assert col_nodes[][order] ≈ Point2d.(x.centers[], 0) # hide
+    @assert row_nodes[][order] ≈ Point2d.(0, y.centers[]) # hide
+    @assert x.limits[][2] ≈ total && y.limits[][2] ≈ total # hide
+    for gaps in (rowgaps(heat), colgaps(heat)) # hide
+        @assert [g.width for g in gaps] ≈ widths # hide
+    end # hide
+    for (side, dim) in ((top,1), (col,1), (left,2), (row,2), (right,2)), f in (minimum, maximum) # hide
+        @assert f(side.scene.viewport[])[dim] == f(ax.scene.viewport[])[dim] # hide
+        @assert f(side.finallimits[])[dim] ≈ f(ax.finallimits[])[dim] # hide
+    end # hide
+    @assert counts[][7:8] == [4,4] # hide
+    item = cellat(heat, cellcenter(heat, 8, 7)) # hide
+    @assert (item.i, item.j, item.value) == (1, 6, -0.87) # hide
+    expected = Dict((i,j) => R[order[i],order[j]] for i in 1:11 for j in i+1:11 # hide
+        if cluster[order[i]] == cluster[order[j]] && abs(R[order[i],order[j]]) >= 0.70) # hide
+    @assert length(expected) == 13 && expected[(7,8)] == -0.87 # hide
+    encoded = numbers.encoded[] # hide
+    @assert Dict(Tuple(k) => v.text for (k,v) in zip(encoded.cells, encoded.params)) == # hide
+        Dict(k => @sprintf("%.2f", r) for (k,r) in expected) # hide
+end # hide
+check_frame(12.8, [0.4, 0.4]) # hide
 
 # ![三簇的彩色分支对准三个矩阵块，中间一簇混合了发动机和燃耗性能指标，wt 与 mpg 的交点标出负 0.87](trees.png)
 #en ![Colored branches align with three blocks. The middle cluster mixes engine and road variables, with −0.87 at wt and mpg.](../../../../generated/cases/layout/trees.png)
@@ -192,8 +227,43 @@ save("trees.png", fig); # hide
 # 中间一簇有 `hp`、`cyl`、`disp`、`wt` 和 `mpg`。`mpg` 与另四项都是负相关，仍会聚在一起，因为这里的相异度只看强弱。符号可以从热图的红蓝配色读出。
 #en The middle cluster contains `hp`, `cyl`, `disp`, `wt` and `mpg`. Correlations of `mpg` with all four others are negative. These variables cluster together because the chosen dissimilarity uses magnitude alone. Read the signs from the red and blue cells.
 #
+# ## 让父簇之间留出更宽的距离
+#en ## Widen the gap between parent groups
+#
+# 第一条边界跨过根的两个分支，留 0.8。第二条仍在节点 20 内，只换细簇，留 0.2。两轴总长从 12.8 变成 13，三簇成员与 13 对标注保持不变。
+#en The first boundary crosses the root branches and gets 0.8. The second stays within node 20 and changes only the finer cluster, so it gets 0.2. Both axes grow from 12.8 to 13 units. Membership and the 13 labeled pairs stay fixed.
+
+spacing = LevelGaps(:parent_group => 0.8, :cluster => 0.2)
+nested = MatrixLayout(D; rowperm=order, colperm=order,
+    rowgroups=:cluster, colgroups=:cluster, rowgap=spacing, colgap=spacing)
+updatedata!(heat => D; layout=nested)
+for edges in (rowgaps(heat), colgaps(heat))
+    @assert [g.level for g in edges] == [:parent_group, :cluster]
+end
+save("tree-levels.png", fig); # hide
+check_frame(13, [0.8, 0.2]) # hide
+
+# ![树叶和色带仍对准格心，第一道间隙是第二道的四倍](tree-levels.png)
+#en ![Leaves and strips stay aligned with cell centers. The first gap is four times the second.](../../../../generated/cases/layout/tree-levels.png)
+#
+# ## 多级间距与对角框
+#en ## Hierarchical gaps and diagonal outlines
+#
+# 用深框圈出三个簇。第 8 行第 7 列是原表 `mpg` 对 `wt`，上三角的 −0.87 在第 7 行第 8 列。框外仍可看跨簇颜色，右侧两项的全表计数都是 4。
+#en Outline all three clusters. Display row 8 and column 7 give the input `mpg` versus `wt`. Its upper-triangle label −0.87 appears at row 7 and column 8. Colors outside the outlines show cross-cluster values. Both full-table counts on the right are four.
+
+matrixgrid!(heat; blockvisible=true, blockmask=Diag, blockwidth=2.5, blockcolor="#172E46")
+save("tree-blocks.png", fig); # hide
+check_frame(13, [0.8, 0.2]) # hide
+
+# ![三道对角框与两棵树、双层色带和右侧计数对齐，宽缝分开两个父簇](tree-blocks.png)
+#en ![Three outlined clusters align with both trees, paired strips and counts. The wider gap separates parent groups.](../../../../generated/cases/layout/tree-blocks.png)
+#
+# 参看[分块查询与条件式边框](../../guide/axes/blocks.md)和[块间距与间隙区域](../../guide/axes/gaps.md)。
+#en See [block queries and conditional outlines](../../guide/axes/blocks.md) and [block spacing and gap regions](../../guide/axes/gaps.md).
+#
 # 换自己的聚类结果时，让叶号与原表行列一一对应，用同一棵树导出的叶序和合并表。只调整格宽或间隙时可以复用树。若更换数据后需要重新聚类，须在外部重新计算树、叶序和簇号。矩形表的行树、列树通常要各准备一份。
 #en For your own tree, match leaf IDs to the original table and take the order and merges from the same tree. Changing widths or gaps reuses the tree. If new data call for reclustering, recompute the tree, leaf order and memberships externally. A rectangular table generally needs separate row and column trees.
 #
-# API 速查　[`MatrixLayout`](@ref) · [`marginalaxis`](@ref) · [`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`updatedata!`](@ref)
-#en API reference　[`MatrixLayout`](@ref) · [`marginalaxis`](@ref) · [`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`updatedata!`](@ref)
+# API 速查　[`MatrixLayout`](@ref) · [`marginalaxis`](@ref) · [`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`updatedata!`](@ref) · [`LevelGaps`](@ref) · [`matrixgrid!`](@ref)
+#en API reference　[`MatrixLayout`](@ref) · [`marginalaxis`](@ref) · [`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`updatedata!`](@ref) · [`LevelGaps`](@ref) · [`matrixgrid!`](@ref)

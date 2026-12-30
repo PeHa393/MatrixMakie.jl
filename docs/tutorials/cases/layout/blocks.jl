@@ -1,5 +1,5 @@
-# # 非等宽矩阵、分块间隙与区域筛选
-#en # Unequal cell sizes, block gaps and region masks
+# # 非等宽矩阵、分块与条件式边框
+#en # Unequal cell sizes, blocks and conditional outlines
 #
 # 在[汽车指标表](../layout.md)里，`mpg` 和 `wt` 隔了四列。先给它们多留一点空间，再把同类指标排在一起。最后保留整张热图，只给组内强相关的指标对标数值。
 #en Four columns separate `mpg` and `wt` in the [vehicle table](../layout.md). Give them more space, bring related variables together, then label strong pairs within each group while keeping the full heatmap.
@@ -56,7 +56,30 @@ save("blocks.png", fig); # hide
 
 c = cellat(heat, cellcenter(heat, 9, 10))
 @assert (c.i, c.j, c.value) == (1, 6, -0.87)
-@assert isnothing(cellat(heat, 3.125, L.y.centers[9]))
+gap = colgaps(heat)[1].center
+@assert gap == 3.125 && isnothing(cellat(heat, gap, L.y.centers[9]))
+@assert gapat(heat, gap, L.y.centers[9]).col.index == 1
+
+# ## 取出 Road，只框三个对角块
+#en ## Extract Road and outline three diagonal blocks
+#
+# 全部九个块都在。右下块的输入行列是第 1、6、7 项。按同一顺序读出名称与子表，再把共享边框改为 `Diag`。跨组颜色和矩阵范围保持不变。
+#en All nine blocks are present. The bottom right uses input rows and columns 1, 6 and 7. Read names and values in that order, then switch the shared outlines to `Diag`. Cross-family colors and matrix limits stay fixed.
+
+b = matrixblocks(heat)[3, 3]
+@assert b.originalrows == b.originalcols == [1, 6, 7]
+road = view(R, b.originalrows, b.originalcols)
+println((rows=labels[b.originalrows], cols=labels[b.originalcols], values=road))
+@assert L.x.limits == L.y.limits == (0, 12.75)
+matrixgrid!(heat; blockmask=Diag, blockwidth=2.5)
+@assert matrixlayout(heat) === L
+save("family-outlines.png", fig); # hide
+
+# ![热图仍有九块，深框只围住 Drive、Engine 和 Road 三个对角块](family-outlines.png)
+#en ![All nine blocks remain. Dark borders enclose only the Drive, Engine and Road diagonal blocks.](../../../../generated/cases/layout/family-outlines.png)
+#
+# `blockmask` 的谓词接收块。接下来给文字层的 `Where` 接收单元格，可以读取每格的值。
+#en A `blockmask` predicate receives a block. The next `Where` predicates receive cells and can read individual values.
 
 # ## 只标出组内的强相关
 #en ## Label strong pairs within each family
@@ -70,7 +93,15 @@ numbers = matrixplot!(heat; glyph=NumberGlyph(), mask=Upper & same & strong,
     encode=(text=c -> @sprintf("%.2f", c.value), color=:white, fontsize=14))
 fig
 save("within.png", fig); # hide
-@assert length(numbers.index_map[]) == 11 # hide
+rank = invperm(order)
+expected = Dict(minmax(rank[i], rank[j]) => R[i, j] for i in 1:11 for j in i+1:11
+                if family[i] == family[j] && abs(R[i, j]) >= 0.70)
+@assert length(expected) == 11 && expected[(9, 10)] == -0.87
+@assert count(k -> k[1] >= 9, keys(expected)) == 1 && R[1, 3] == -0.85
+encoded = numbers.encoded[] # hide
+@assert length(encoded.cells) == length(expected) # hide
+@assert Dict(Tuple(k) => v.text for (k,v) in zip(encoded.cells, encoded.params)) == # hide
+    Dict(k => @sprintf("%.2f", r) for (k,r) in expected) # hide
 
 # ![三个对角块的上三角共标出 11 对强相关指标，右下块只有 mpg 与 wt 标着负 0.87](within.png)
 #en ![Eleven strong pairs are labeled in the upper halves of the diagonal blocks. Only mpg and wt carry a label of −0.87 in the last block.](../../../../generated/cases/layout/within.png)
@@ -80,6 +111,9 @@ save("within.png", fig); # hide
 #
 # [下一篇](annotations.md)沿用这张图，在边上标出类别，再统计每个指标与其余十项的关系。
 #en [Next](annotations.md), add category strips and summarize how each variable relates to the other ten.
+#
+# 回查[按编号和组名选框](../../guide/axes/blocks.md)或[间隙坐标](../../guide/axes/gaps.md)。
+#en Revisit [outlines by number or label](../../guide/axes/blocks.md) or [gap coordinates](../../guide/axes/gaps.md).
 #
 # API 速查　[`MatrixData`](@ref) · [`MatrixLayout`](@ref) · [`updatedata!`](@ref) · [`matrixgrid!`](@ref) · [`cellcenter`](@ref) · [`cellat`](@ref) · [`Upper`](@ref) · [`Where`](@ref)
 #en API reference　[`MatrixData`](@ref) · [`MatrixLayout`](@ref) · [`updatedata!`](@ref) · [`matrixgrid!`](@ref) · [`cellcenter`](@ref) · [`cellat`](@ref) · [`Upper`](@ref) · [`Where`](@ref)

@@ -1,0 +1,7 @@
+ResourceUnavailable: 
+Line |
+  28 |  … k docs-env {julia --project=docs -e 'using MatrixMakie, CairoMakie; @ …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Program 'julia.exe' failed to run: StandardOutputEncoding is only supported when standard output is redirected.At line:28 char:29
++ … k docs-env {julia --project=docs -e 'using MatrixMakie, CairoMakie; @ …
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.

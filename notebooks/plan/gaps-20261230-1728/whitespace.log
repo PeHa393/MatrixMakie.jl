@@ -1,0 +1,30 @@
+warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/src/api.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/src/en/api.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/tutorials/guide/axes/cells.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/tutorials/guide/axes/grid.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/tutorials/guide/axes/layout.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/tutorials/guide/axes/marginals.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/tutorials/guide/axes/updates.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebooks/reference/L1-数据.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebooks/reference/L2-布局.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebooks/reference/L3a-映射.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebooks/reference/L3b-掩膜.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebooks/reference/L5-绘制.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebooks/reference/M2-样式.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebooks/reference/M3-坐标轴与交互.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/MatrixMakie.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/grid.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/layout.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/marginals.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/masks.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/recipe.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/updates.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test/blocks.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test/grid.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test/phase5_gl.jl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test/runtests.jl', LF will be replaced by CRLF the next time Git touches it
+notebooks/开发纲领.md:18: trailing whitespace.
++**下一步**　开发纲领内的常规验收已完成。另立[分块扩展三阶段路线](reference/L2-布局.md#block-roadmap)。[第一阶段实施计划](plan/分块扩展第一阶段-块索引、几何查询与条件式边框.md#status)执行完成 / PASS。[第二阶段实操计划](plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#status)保留 D1–D6，补充 [L2 首变层级](reference/L2-布局.md#gap-layout)、[M3 独立间隙变量](reference/M3-坐标轴与交互.md#gapvars)及 [Makie 原生绘图验收](plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#native)。P5 进行中。第三阶段保留规划。C8 整体旋转、C9 分块聚合仍为探索项。WGL 只验证了统一描边的离线气泡图，Web 交互和长期导出资源变化未验收。
+notebooks/开发纲领.md:40: trailing whitespace.
++| [分块扩展第二阶段](plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#status) | [分块扩展第一阶段](plan/分块扩展第一阶段-块索引、几何查询与条件式边框.md#status) 的连续块查询、共享更新与条件式边框 | 进行中 | 未验收 | 2026-12-30 18:02 | [P5 · 执行与验收记录](plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#record) |

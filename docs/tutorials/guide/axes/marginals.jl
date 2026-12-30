@@ -69,6 +69,18 @@ colors = axismeta(neg -> neg ? :firebrick : :steelblue, x, :negative)
 # 折线上的点对准 `x.centers`。右侧用 `density!` 逐行估计核密度。`offset` 将每条曲线的基线放在该行下边界稍上方。`map` 让每条曲线都能跟随数据和位置更新。
 #en Align the markers with `x.centers`. On the right, estimate each row’s kernel density with `density!`. Use `offset` to place its baseline just above the row’s lower edge. The two `map` calls keep its values and position reactive.
 
+# 每轴两个块，只有一道间隙。把同一中心节点传给主轴和边轴，蓝绿色点线会一起移动。上方灰色虚线是均值零线。
+#en Each axis has two blocks and one gap. Pass the same center node to the main and marginal axes so the teal dotted lines move together. The gray dashed line above marks zero mean.
+
+rg, cg = gapvars(p, :row), gapvars(p, :col)
+deco = (color="#006965", linewidth=2, linestyle=:dot, xautolimits=false, yautolimits=false)
+for panel in (ax, side)
+    hlines!(panel, rg.centers; deco...)
+end
+for panel in (ax, top)
+    vlines!(panel, cg.centers; deco...)
+end
+@assert only(rg.centers[]) ≈ 6.2 && only(cg.centers[]) ≈ 7.7
 hlines!(top, [0]; color=:gray65, linestyle=:dash)
 scatterlines!(top, x.centers, averages; color=:slategray, linewidth=2.5,
               markercolor=colors, markersize=13)
@@ -96,6 +108,30 @@ save("marginals.png", fig); # hide
 # 右图横轴是偏差值，峰越高表示附近的观测越集中。各行统一使用 `0.18` 的带宽，在两端留出计算余量，再用 `xlims!` 只显示 `[-1, 1]`。每行仅有 10 个值，曲线用于比较大致分布。这里为每条曲线留了 1.5 个单位的行高，换数据或减小带宽后要留意相邻曲线是否重叠。
 #en The horizontal axis on the right shows deviations. A higher peak means more observations nearby. Use a common bandwidth of `0.18`, allow padding at both ends for estimation, then show only `[-1, 1]` with `xlims!`. With just 10 values per row, compare broad shapes. Each row has 1.5 units of height here. Check for overlapping curves after changing data or reducing the bandwidth.
 #
+# ## 同时移动主图和边图的分隔线
+#en ## Move separators across all three axes
+#
+# 保持置换和分组，把两道间距从 0.4 加到 0.8。行间隙中心移到 6.4，列间隙中心移到 7.9。取样不变，均值也不变。
+#en Keep the order and grouping and increase both gaps from 0.4 to 0.8. The row gap moves to 6.4 and the column gap to 7.9. The samples and means stay the same.
+
+wider = MatrixLayout(D; rowperm=L.y.perm, colperm=L.x.perm,
+    rowgroups=r .< 0, colgroups=:negative, rowgap=0.8, colgap=0.8)
+updatedata!(p => D; layout=wider)
+@assert only(rg.centers[]) ≈ 6.4 && only(cg.centers[]) ≈ 7.9
+@assert length(y.centers[]) == 8 && length(x.centers[]) == 10
+@assert averages[] ≈ s[x.perm[]]
+save("marginals-gaps.png", fig); # hide
+for (panel, dim) in ((top, 1), (side, 2)) # hide
+    for edge in (minimum, maximum) # hide
+        @assert edge(panel.scene.viewport[])[dim] == edge(ax.scene.viewport[])[dim] # hide
+    end # hide
+    pt = Point2d(only(cg.centers[]), only(rg.centers[])) # hide
+    @assert Makie.project(panel.scene, pt)[dim] ≈ Makie.project(ax.scene, pt)[dim] # hide
+end # hide
+
+# ![两条间隙加宽后，点线仍穿过间隙中心并延伸到上方和右侧边图](marginals-gaps.png)
+#en ![Dotted lines still run through the wider gaps into the upper and right margins.](../../../../generated/guide/axes/marginals-gaps.png)
+#
 # ## 更新数据与联动缩放
 #en ## Update data and zoom linked axes
 #
@@ -108,12 +144,14 @@ notifydata!(p, :value)
 @assert averages[][3] ≈ 0.04
 @assert samples[][3][10] == 0.92
 
-xlims!(ax, x.lo[][1], x.hi[][5])
-ylims!(ax, y.lo[][4], y.hi[][1])
+corner = matrixblocks(p)[1, 1]
+xlims!(ax, corner.colblock.lo, corner.colblock.hi)
+ylims!(ax, corner.rowblock.lo, corner.rowblock.hi)
+@assert only(cg.centers[]) > corner.colblock.hi && only(rg.centers[]) < corner.rowblock.lo
 fig
 save("marginals_zoom.png", fig); # hide
 @assert maximum(top.finallimits[])[1] == maximum(ax.finallimits[])[1] == x.hi[][5] # hide
-@assert minimum(side.finallimits[])[2] ≈ minimum(ax.finallimits[])[2] ≈ y.lo[][4] # hide
+@assert minimum(side.finallimits[])[2] ≈ minimum(ax.finallimits[])[2] && minimum(ax.finallimits[])[2] ≈ y.lo[][4] # hide
 
 # ![左上块放大后，第三列 F10 的均值刚超过零线，第三行 S1 的密度曲线与气泡对齐](marginals_zoom.png)
 #en ![After zooming into the top left block, the F10 mean is just above zero and the S1 density aligns with the third row.](../../../../generated/guide/axes/marginals_zoom.png)
@@ -124,5 +162,8 @@ save("marginals_zoom.png", fig); # hide
 # 建立边轴时，共享方向使用线性坐标，初始范围和反向设置由主轴决定。把 `aspect` 等比例设置放在主轴上。链接建立后，从任一侧调整共享方向的范围都会联动。删除整组矩阵会解除链接，外部 Makie 图仍保留最后的值。
 #en At creation, the shared direction uses a linear scale and follows the main axis limits and reversal. Set `aspect` on the main axis. Once linked, changes to the shared limits propagate in either direction. Removing the matrix releases the links and external Makie plots retain their last values.
 #
-# API 速查　[`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`marginalaxis`](@ref)
-#en API reference　[`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`marginalaxis`](@ref)
+# `axisvars` 按行或列给出位置。用 [`gapvars`](gaps.md) 对齐边图的分隔线。链接示例的七个行块对应六个间隙中心，包括零宽边界。
+#en `axisvars` supplies cell positions. Use [`gapvars`](gaps.md) to align separators in a marginal plot. In that example seven row blocks give six gap centers, including zero-width boundaries.
+#
+# API 速查　[`axisvars`](@ref) · [`gapvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`marginalaxis`](@ref)
+#en API reference　[`axisvars`](@ref) · [`gapvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`marginalaxis`](@ref)

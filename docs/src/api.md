@@ -1,5 +1,13 @@
 # API 速查
 
+| 任务 | 接口与参数 | 教程与案例 |
+|---|---|---|
+| 取块和定位 | [`rowblocks`](@ref) · [`colblocks`](@ref) · [`matrixblocks`](@ref) · [`blockanchor`](@ref) | [块索引](generated/guide/axes/blocks.md) · [用途分组](generated/cases/layout/blocks.md) · [子表重算](generated/cases/layout/annotations.md) |
+| 选框 | [`matrixplot`](@ref) · [`matrixgrid!`](@ref) (`blockvisible`, `blockmask`) · [`Where`](@ref) | [网格](generated/guide/axes/grid.md) · [块谓词](generated/guide/axes/blocks.md) · [单元格](generated/guide/glyphs/masks.md) |
+| 设置距离 | [`MatrixLayout`](@ref) (`rowgap`, `colgap`) · [`LevelGaps`](@ref) | [布局](generated/guide/axes/layout.md) · [分类间距](generated/guide/axes/gaps.md) · [树](generated/cases/layout/trees.md) |
+| 查空白带 | [`rowgaps`](@ref) · [`colgaps`](@ref) · [`gapat`](@ref) · [`cellat`](@ref) | [条带](generated/guide/axes/gaps.md) · [坐标](generated/guide/axes/cells.md) · [拾取](generated/guide/axes/picking.md) |
+| 对齐与更新 | [`gapvars`](@ref) · [`axisvars`](@ref) · [`updatemeta!`](@ref) · [`notifymeta!`](@ref) | [边图](generated/guide/axes/marginals.md) · [更新](generated/guide/axes/updates.md) · [风场](generated/cases/interaction/picking.md) |
+
 从[图例与颜色条](generated/guide/legends.md)选择图层和通道，或查阅[图例预设](generated/guide/legend_presets.md)，学习[只标气泡两端](generated/guide/legend_presets/bubbles.md)和[为八种图元调整图例](generated/guide/legend_presets/gallery.md)。
 
 按名称查找参数与返回值。相关矩阵案例演示怎样[分区叠层](generated/triangles.md)、[绘制阶梯网格与椭圆](generated/cases/correlation/staircase.md)和[按相关强度与 p 值分档](generated/cases/correlation/significance.md)。

@@ -153,3 +153,69 @@ end
     end
     deletematrix!(t)
 end
+
+function clustered_example()
+    labels, R = correlation_example()
+    order = [11,6,4,2,3,7,8,1,5,9,10]
+    cluster = [2,1,1,1,2,1,2,2,2,2,1]
+    D = MatrixData(R; rownames=labels, colnames=labels)
+    L = MatrixLayout(D; rowperm=order, colperm=order, rowgroups=cluster, colgroups=cluster)
+    Ds = MatrixData(R[order,order]; rownames=labels[order], colnames=labels[order])
+    Ls = MatrixLayout(Ds; rowgroups=cluster[order], colgroups=cluster[order])
+    return D,L,Ds,Ls
+end
+
+@testset "5.1d Block views, original indices and anchors" begin
+    (; A,Dg) = metacells()
+    L = blocklayout(Dg)
+    B = matrixblocks(L)
+    @test size(B) == (3,2)
+    @test map(b -> (b.row,b.col), B) == [(r,c) for r in 1:3,c in 1:2]
+    @test getproperty.(rowblocks(L),:group) == [:A,:B,:A]
+    b = B[1,2]
+    @test b === B[CartesianIndex(1,2)] === B[4]
+    @test b.rowblock === rowblocks(L)[1] && b.colblock === colblocks(L)[2]
+    @test (b.rows,b.cols,b.rowgroup,b.colgroup) == (1:1,3:4,:A,:Y)
+    @test b.originalrows == [3] && b.originalcols == [1,3]
+    @test view(A,b.originalrows,b.originalcols) == [3 9]
+    @test b.rect == Rect2d(3.5,3,2,1) && b.center == Point2d(4.5,3.5)
+    @test blockanchor(b,:topright) == Point2d(5.5,4)
+    @test blockanchor(b,(0.25,0.75)) == Point2d(4,3.75)
+    @test B[3,1].originalcols == [2,4] && B[3,1].rect == Rect2d(0,0,3,2)
+    @test rowblocks(blocklayout(Dg;rowgap=[0.25,0.75]))[1].lo == 4
+    @test_throws BoundsError B[0,1]
+    @test_throws BoundsError B[1,3]
+    @test_throws BoundsError B[7]
+    @test_throws BoundsError rowblocks(L)[4]
+    @test_throws Base.CanonicalIndexError B[1,2] = b
+    @test_throws Base.CanonicalIndexError colblocks(L)[1] = b.colblock
+    for bad in (:bad,(-0.1,0.2),(1,NaN),0)
+        @test_throws ArgumentError blockanchor(b,bad)
+    end
+
+    weighted = MatrixLayout(MatrixData(ones(2,1);rowweights=[1,3]))
+    @test only(rowblocks(weighted)).center == 2
+    @test only(matrixblocks(weighted)).rowgroup === nothing
+    frac = MatrixLayout(MatrixData(ones(2,3);rowweights=[0.1,0.2],colweights=[0.2,0.4,0.3]);
+                        colgroups=[1,2,2],colgap=0.1)
+    @test size(matrixblocks(frac)) == (1,2)
+    single = MatrixLayout(MatrixData(ones(1,2));colgroups=1:2)
+    for M in (L,weighted,frac,single), t in matrixblocks(M)
+        @test blockanchor(t,:bottomleft) == cellanchor(M,last(t.rows),first(t.cols),:bottomleft)
+        @test blockanchor(t,:topright) == cellanchor(M,first(t.rows),last(t.cols),:topright)
+        @test t.center ≈ blockanchor(t,:center)
+        if M === single
+            @test t.rect == cellrect(M,1,t.col)
+        end
+    end
+
+    D,L1,Ds,L2 = clustered_example()
+    original, sorted = matrixblocks(L1), matrixblocks(L2)
+    @test original[1,1].originalrows == [11,6,4,2,3]
+    @test sorted[1,1].originalrows == 1:5
+    for i in eachindex(original,sorted)
+        a, s = original[i], sorted[i]
+        @test a.rect == s.rect
+        @test view(D.value,a.originalrows,a.originalcols) == view(Ds.value,s.originalrows,s.originalcols)
+    end
+end

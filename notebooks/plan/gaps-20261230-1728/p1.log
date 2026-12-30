@@ -1,0 +1,15 @@
+  Activating project at `E:\Julia_project\MatrixMakie`
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-ed85-ac6965211eaf is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                           | Pass  Total  Time
+Gaps 1. Boundary rules in display order |   93     93  2.8s
+trace = Any[(:col, 1, [2, 4], [1, 3]), (:row, 1, [3], [1]), (:row, 2, [1], [2])]
+L.y.gap = [0.25, 0.75]
+L.x.gap = [0.5]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\a-rule.png

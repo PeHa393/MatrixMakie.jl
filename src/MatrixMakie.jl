@@ -5,6 +5,8 @@ import Makie
 using SparseArrays: SparseMatrixCSC, nnz, nonzeros, nzrange, rowvals
 
 export MatrixData, MatrixLayout, cellcenter, cellrect, cellanchor, cellat
+export rowblocks, colblocks, matrixblocks, blockanchor
+export LevelGaps, rowgaps, colgaps, gapat
 export Source, Scale, Levels, Bins, Layer, GlyphLegend
 export Upper, Lower, Diag, Where, Nonzero, NumberGlyph
 export Bubble, Marker, Tile, cw, ch, cs, px, matrixlayout
@@ -12,7 +14,7 @@ export Sector, Bar, Lollipop, Dial
 export updatedata!, notifydata!, matrixvisible!, deletematrix!
 export updatemeta!, notifymeta!
 export matrixlegend, matrixgrid!
-export axisvars, axismeta, axisstat, marginalaxis
+export axisvars, gapvars, axismeta, axisstat, marginalaxis
 export mousecell, pickcell
 
 # Qualified hooks for local glyphs and user-defined scales.

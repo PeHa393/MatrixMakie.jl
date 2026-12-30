@@ -51,12 +51,13 @@ save("grid.png", fig); # hide
 # 格线和块边框默认关闭，也可在建图时设置。任一开启时，包会暂时关闭经过刻度中心的 Axis 原生网格。两者都关闭后，原先开启的原生网格会恢复。`hidespines!` 则单独隐藏 Axis 外框。
 #en Matrix grid lines and block outlines are off by default. You can enable them at creation time too. While either is on, MatrixMakie temporarily disables the native Axis grids through tick centers. Turning both off restores previously enabled grids. `hidespines!` hides the Axis frame separately.
 #
-# 想放大左上块，可以从 `blocks` 取出显示行列范围，再用 `lo` 和 `hi` 定位边界。纵轴向上增大，所以下边界来自该块最后一行。`xlims!`、`ylims!` 都接受数据坐标。用 `autolimits!` 恢复自动范围。
-#en Zoom into the top left block using the display ranges in `blocks` and the edges in `lo` and `hi`. Since y increases upward, the lower edge comes from the last row in the block. Both `xlims!` and `ylims!` take data coordinates. Restore automatic limits with `autolimits!`.
+# 从当前布局取左上块，用两轴的数值边界放大。更新布局后重新调用 `matrixblocks(p)`，旧视图仍对应查询时的布局。用 `autolimits!` 恢复自动范围。
+#en Get the upper left block and zoom to its data bounds. Query `matrixblocks(p)` again after a layout change. The old view keeps the previous layout. Restore automatic limits with `autolimits!`.
 
-rows, cols = first(L.y.blocks), first(L.x.blocks)
-xlims!(ax, L.x.lo[first(cols)], L.x.hi[last(cols)])
-ylims!(ax, L.y.lo[last(rows)], L.y.hi[first(rows)])
+corner = matrixblocks(p)[1, 1]
+@assert corner.rows == 1:4 && corner.cols == 1:5 && L.x.perm[3] == 10
+xlims!(ax, corner.colblock.lo, corner.colblock.hi)
+ylims!(ax, corner.rowblock.lo, corner.rowblock.hi)
 fig
 save("zoom.png", fig); # hide
 
@@ -88,11 +89,53 @@ save("regions.png", comparison); # hide
 # ![两幅图的上三角气泡位置相同，左图网格完整，右图网格沿对角线呈阶梯状](regions.png)
 #en ![Identical upper-triangle bubbles on a full grid and a staircase grid.](../../../../generated/guide/axes/regions.png)
 #
-# `mask` 属于单个图层，可以用 `Where`、`Nonzero` 等按数据筛选。`gridmask` 只控制共享格线，接受 `nothing`、`Upper`、`Lower`、`Diag` 及其逻辑组合。这些区域按显示行列判断。块边框始终按布局中的完整块绘制。
-#en `mask` belongs to a single layer and accepts data filters such as `Where` and `Nonzero`. `gridmask` controls only shared cell borders. It accepts `nothing`, `Upper`, `Lower`, `Diag` and logical combinations of these regions in display order. Block outlines always follow the full layout blocks.
+# `mask` 属于单个图层，可以用 `Where`、`Nonzero` 等按数据筛选。`gridmask` 只控制共享格线，接受 `nothing`、`Upper`、`Lower`、`Diag` 及其逻辑组合。这些区域按显示行列判断。用 `blockmask` 单独选择块边框。
+#en `mask` belongs to a single layer and accepts data filters such as `Where` and `Nonzero`. `gridmask` controls only shared cell borders. It accepts `nothing`, `Upper`, `Lower`, `Diag` and logical combinations of these regions in display order. Use `blockmask` to select block outlines independently.
 #
 # 用 `matrixgrid!(p; gridmask=nothing)` 恢复完整格线。即使某个格子既没有图元也没有格线，仍可按[数据坐标反查](cells.md)。
 #en Use `matrixgrid!(p; gridmask=nothing)` to restore all cell borders. Even a cell with neither a glyph nor a border supports [coordinate lookup](cells.md).
 #
-# API 速查　[`matrixgrid!`](@ref) · [`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref)
-#en API reference　[`matrixgrid!`](@ref) · [`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref)
+# ## 同一个 Diag 选中了什么
+#en ## What does Diag select
+#
+# 改用固定直径的点，让零值也可见。每幅图只改一项。格线和块框都打开，计数按显示位置算，共边只画一次。
+#en Use fixed-size dots so zeros remain visible. Change one option per panel and enable both kinds of borders. Count display positions even when adjacent outlines share an edge.
+
+targets = Figure(size=(1110, 360), fontsize=14)
+for (k, key) in enumerate((:mask, :gridmask, :blockmask))
+    panel = Axis(targets[1, k]; title="$key = Diag", aspect=DataAspect())
+    q = matrixplot!(panel, D; layout=L, matrixticks=true, glyph=Bubble(),
+        encode=(size=0.55, color=:steelblue), gridvisible=true, gridcolor=:gray65,
+        blockvisible=true, blockcolor=:midnightblue, blockwidth=3, key => Diag)
+    tightlimits!(panel)
+    hidespines!(panel)
+    cells = [(i,j) for i in 1:8 for j in 1:10]
+    blocks = [(b.row,b.col) for b in matrixblocks(q)]
+    diagonal(pair) = first(pair) == last(pair)
+    selected = (k == 1 ? filter(diagonal, cells) : cells,
+                k == 2 ? filter(diagonal, cells) : cells,
+                k == 3 ? filter(diagonal, blocks) : blocks)
+    @assert length.(selected) == ((8,80,4), (80,8,4), (80,80,2))[k]
+    @assert length(q.index_map[]) == length(first(selected)) # hide
+end
+save("mask-targets.png", targets); # hide
+
+# ![左图剩八个点，中图只画八个对角格的边，右图只描两个对角块](mask-targets.png)
+#en ![Eight dots on the left, borders on eight diagonal cells in the middle and two diagonal block outlines on the right.](../../../../generated/guide/axes/mask-targets.png)
+#
+# | 参数 | 选择范围和输入 | 点 / 有格线的格 / 框 |
+# |---|---|---|
+# | `mask` | 本层单元格，可按结构、值或稀疏项 | 8 / 80 / 4 |
+# | `gridmask` | 共享格线，只按结构及逻辑组合 | 80 / 8 / 4 |
+# | `blockmask` | 共享块框，可按块坐标列表、结构或块谓词 | 80 / 80 / 2 |
+#en | Option | Scope and inputs | Dots / bordered cells / outlines |
+#en |---|---|---|
+#en | `mask` | Layer cells by structure, value or sparse entry | 8 / 80 / 4 |
+#en | `gridmask` | Shared cell borders by structure and logical combinations | 80 / 8 / 4 |
+#en | `blockmask` | Shared outlines by block list, structure or block predicate | 80 / 80 / 2 |
+#
+# 试用 `matrixgrid!(p; blockmask=Diag)` 只框两个对角块。继续看[按块取数与选框](blocks.md)或[单元格定位](cells.md)。
+#en Try `matrixgrid!(p; blockmask=Diag)` to outline just two blocks. Continue with [block queries and outlines](blocks.md) or [cell positions](cells.md).
+#
+# API 速查　[`matrixgrid!`](@ref) · [`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref) · [`matrixblocks`](@ref) · [`Where`](@ref)
+#en API reference　[`matrixgrid!`](@ref) · [`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref) · [`matrixblocks`](@ref) · [`Where`](@ref)

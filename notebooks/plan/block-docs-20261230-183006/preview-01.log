@@ -1,0 +1,17 @@
+2026-12-30T18:47:54.1785498+08:00
+Edg/159.0.4402.78
+Traceback (most recent call last):
+  File "E:\Julia_project\MatrixMakie\notebooks\plan\block-docs-20261230-183006\preview.py", line 102, in <module>
+    goto(lang)
+    ~~~~^^^^^^
+  File "E:\Julia_project\MatrixMakie\notebooks\plan\block-docs-20261230-183006\preview.py", line 41, in goto
+    ready(path)
+    ~~~~~^^^^^^
+  File "E:\Julia_project\MatrixMakie\notebooks\plan\block-docs-20261230-183006\preview.py", line 36, in ready
+    wait(lambda: js('location.pathname')==path and js('document.readyState==="complete" && !!document.querySelector(".VPContent")'))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Julia_project\MatrixMakie\notebooks\plan\block-docs-20261230-183006\preview.py", line 20, in wait
+    raise TimeoutError(str(f))
+TimeoutError: <function ready.<locals>.<lambda> at 0x000001E6471FAD40>
+exit=1
+2026-12-30T18:48:04.8988547+08:00

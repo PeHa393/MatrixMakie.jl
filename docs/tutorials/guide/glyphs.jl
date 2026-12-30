@@ -65,5 +65,5 @@ save("routes.png", fig); # hide
 # ![八条线路的月准时率，橙色扇形中的深蓝色星号标出不足八成的月份](routes.png)
 #en ![Monthly on-time rates for eight routes. Dark stars flag rates below 80%.](../../../generated/guide/routes.png)
 #
-# 可以先改 `Bins` 的分界值，观察哪些扇形变色，再改 `Where` 的条件，观察星号出现在哪里。扇形的填充比例始终由原始准时率决定。需要重排行列或设置分块时，见[网格与坐标轴](axes.md)。
-#en Change the `Bins` threshold to see which fills change color. Then change the `Where` condition to move the stars. The raw on-time rate still controls the fill fraction. For reordering and grouping, see [Grids and axes](axes.md).
+# 可以先改 `Bins` 的分界值，观察哪些扇形变色，再改 `Where` 的条件，观察星号出现在哪里。扇形的填充比例始终由原始准时率决定。需要重排行列或设置分块时，见[布局、网格与坐标轴](axes.md)。按块选框见[分块查询](axes/blocks.md)。
+#en Change the `Bins` threshold to see which fills change color. Then change the `Where` condition to move the stars. The raw on-time rate still controls the fill fraction. For reordering and grouping, see [Layout, grids and axes](axes.md). For outlines see [block queries](axes/blocks.md).

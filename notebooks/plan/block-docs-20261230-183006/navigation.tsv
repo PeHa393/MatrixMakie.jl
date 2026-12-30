@@ -1,0 +1,59 @@
+start	快速上手	Getting started
+start/first_heatmap	安装与第一张热图	Installation and your first heatmap
+bubbles	从计数到气泡图	From counts to bubbles
+guide	API 解说	API guide
+guide/axes	布局、网格与坐标轴	Layout, grids and axes
+guide/axes/layers	建图与叠层	Creating plots and adding layers
+guide/axes/data	矩阵与行列元数据	Matrices and row and column metadata
+guide/axes/layout	行列布局	Row and column layout
+guide/axes/grid	坐标轴、刻度与网格	Axes, ticks and grids
+guide/axes/blocks	分块查询与条件式边框	Block queries and conditional outlines
+guide/axes/gaps	块间距与间隙区域	Block spacing and gap regions
+guide/axes/cells	单元格定位与反查	Cell positions and coordinate lookup
+guide/axes/marginals	边缘坐标轴与外部图表	Marginal axes and external plots
+guide/axes/updates	更新、显隐与删除	Updates, visibility and removal
+guide/axes/picking	鼠标定位与图元拾取	Mouse position and glyph picking
+guide/glyphs	图元与映射	Glyphs and mappings
+builtin_glyphs	图元选型图鉴	Choosing a glyph
+guide/glyphs/masks	选择单元格	Selecting cells
+guide/glyphs/encoding	从数据到图元参数	Mapping data to glyph parameters
+guide/glyphs/scales	连续、分类与分箱尺度	Continuous, categorical and binned scales
+guide/glyphs/units	局部坐标与尺寸	Local coordinates and sizes
+guide/glyphs/styles	颜色、样式与缺失值	Colors, styles and missing values
+guide/glyphs/tiles	色块与文字	Tiles and text
+guide/glyphs/markers	气泡与标记	Bubbles and markers
+guide/glyphs/bars	柱形与棒棒糖	Bars and lollipops
+guide/glyphs/sectors	扇形与仪表盘	Sectors and dials
+guide/glyphs/custom_glyphs	自定义图元	Custom glyphs
+guide/glyphs/custom_scales	自定义尺度	Custom scales
+guide/legends	图例与颜色条	Legends and colorbars
+guide/legends/placement	选择与放置图例	Choosing and placing legends
+guide/legends/colorbars	连续颜色条	Continuous colorbars
+guide/legends/channels	单通道图元图例	Single-channel glyph legends
+guide/legends/samples	多通道与自定义图元图例	Multichannel and custom glyph legends
+guide/legend_presets	图例预设	Legend presets
+guide/legend_presets/bubbles	气泡尺寸与端点标签	Bubble sizes and endpoint labels
+guide/legend_presets/gallery	内置图元预设图鉴	Built-in glyph legend presets
+cases	综合案例	Examples
+cases/correlation	相关矩阵	Correlation matrices
+triangles	上三角气泡、下三角数值与对角线标签	Bubbles above the diagonal, values below and labels on the diagonal
+cases/correlation/staircase	阶梯网格上的气泡叠字与相关椭圆	Labeled bubbles and correlation ellipses on stepped grids
+cases/correlation/significance	相关强度标记与独立 p 值分档	Correlation strength markers and separate p-value bins
+cases/layout	布局与对齐	Layout and alignment
+cases/layout/blocks	非等宽矩阵、分块与条件式边框	Unequal cell sizes, blocks and conditional outlines
+cases/layout/annotations	带分类注释和边缘统计的热图	Heatmaps with categorical annotations and marginal statistics
+cases/layout/trees	矩阵与外部聚类树对齐	Aligning matrices with external dendrograms
+cases/data	多类型数据	Different data types
+cases/data/flows	结构体矩阵与读写量占比	A matrix of records and transfer shares
+cases/data/intervals	双向箭头与共享宽度尺度	Two directions on one width scale
+cases/data/relations	传输速率与双向图例	Transfer rates and paired arrow legends
+cases/interaction	更新与交互	Updates and interaction
+cases/interaction/layers	多图层数据替换、矩阵尺寸变更与图层删除	Replacing data, resizing matrices and removing layers
+cases/interaction/picking	动态阈值、鼠标查格与图元拾取	Dynamic thresholds, cell lookup and glyph picking
+cases/large	大规模矩阵	Large matrices
+cases/large/sparse	稀疏关联矩阵的非零筛选、局部浏览与性能	Filtering nonzeros, exploring regions and measuring performance in sparse matrices
+cases/custom	自定义	Customization
+cases/custom/glyphs	自定义带参数的图元	Define a glyph with parameters
+cases/custom/mappings	自定义映射	Define custom mappings
+cases/custom/legends	自定义图例	Build a custom legend
+cases/custom/masks	自定义掩膜规则	Define custom masking rules

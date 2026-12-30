@@ -1,0 +1,34 @@
+api.html	rowblocks	MatrixMakie.rowblocks-Tuple{MatrixLayout}	True
+api.html	colblocks	MatrixMakie.colblocks-Tuple{MatrixLayout}	True
+api.html	matrixblocks	MatrixMakie.matrixblocks-Tuple{MatrixLayout}	True
+api.html	blockanchor	MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}	True
+api.html	LevelGaps	MatrixMakie.LevelGaps	True
+api.html	rowgaps	MatrixMakie.rowgaps-Tuple{MatrixLayout}	True
+api.html	colgaps	MatrixMakie.colgaps-Tuple{MatrixLayout}	True
+api.html	gapat	MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}	True
+api.html	gapvars	MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}	True
+api.html	MatrixLayout	MatrixMakie.MatrixLayout	True
+api.html	matrixplot	MatrixMakie.matrixplot	True
+api.html	matrixgrid!	MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}	True
+api.html	Where	MatrixMakie.Where	True
+api.html	axisvars	MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}	True
+api.html	updatemeta!	MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}	True
+api.html	notifymeta!	MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}	True
+api.html	cellat	MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}	True
+en/api.html	rowblocks	MatrixMakie.rowblocks-Tuple{MatrixLayout}	True
+en/api.html	colblocks	MatrixMakie.colblocks-Tuple{MatrixLayout}	True
+en/api.html	matrixblocks	MatrixMakie.matrixblocks-Tuple{MatrixLayout}	True
+en/api.html	blockanchor	MatrixMakie.blockanchor-Tuple{MatrixMakie.BlockContext, Any}	True
+en/api.html	LevelGaps	MatrixMakie.LevelGaps	True
+en/api.html	rowgaps	MatrixMakie.rowgaps-Tuple{MatrixLayout}	True
+en/api.html	colgaps	MatrixMakie.colgaps-Tuple{MatrixLayout}	True
+en/api.html	gapat	MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}	True
+en/api.html	gapvars	MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}	True
+en/api.html	MatrixLayout	MatrixMakie.MatrixLayout	True
+en/api.html	matrixplot	MatrixMakie.matrixplot	True
+en/api.html	matrixgrid!	MatrixMakie.matrixgrid!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}	True
+en/api.html	Where	MatrixMakie.Where	True
+en/api.html	axisvars	MatrixMakie.axisvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}	True
+en/api.html	updatemeta!	MatrixMakie.updatemeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}	True
+en/api.html	notifymeta!	MatrixMakie.notifymeta!-Tuple{Makie.Plot{MatrixMakie.matrixplot}}	True
+en/api.html	cellat	MatrixMakie.cellat-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Real, Real}	True

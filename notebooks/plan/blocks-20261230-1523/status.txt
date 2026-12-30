@@ -1,0 +1,78 @@
+ M AGENTS.md
+ M docs/tutorials/guide/axes/grid.jl
+ M docs/tutorials/guide/axes/layout.jl
+ M notebooks/reference/L2-布局.md
+ M notebooks/reference/L3b-掩膜.md
+ M notebooks/reference/L5-绘制.md
+ M notebooks/reference/M2-样式.md
+ M notebooks/reference/M3-坐标轴与交互.md
+ M notebooks/开发纲领.md
+ M src/MatrixMakie.jl
+ M src/grid.jl
+ M src/layout.jl
+ M src/masks.jl
+ M src/recipe.jl
+ M src/updates.jl
+ M test/blocks.jl
+ M test/grid.jl
+ M test/phase5_gl.jl
+?? notebooks/plan/blocks-20261230-1523/after-fixed.log
+?? notebooks/plan/blocks-20261230-1523/baseline.log
+?? notebooks/plan/blocks-20261230-1523/before.log
+?? notebooks/plan/blocks-20261230-1523/before.sha256
+?? notebooks/plan/blocks-20261230-1523/bounds-fixed.log
+?? notebooks/plan/blocks-20261230-1523/bounds.log
+?? notebooks/plan/blocks-20261230-1523/build-final.log
+?? notebooks/plan/blocks-20261230-1523/clusters-before.log
+?? notebooks/plan/blocks-20261230-1523/clusters-fixed.log
+?? notebooks/plan/blocks-20261230-1523/clusters.jl
+?? notebooks/plan/blocks-20261230-1523/clusters.log
+?? notebooks/plan/blocks-20261230-1523/comparison.txt
+?? notebooks/plan/blocks-20261230-1523/docs-final.log
+?? notebooks/plan/blocks-20261230-1523/docs-fixed.log
+?? notebooks/plan/blocks-20261230-1523/edges.jl
+?? notebooks/plan/blocks-20261230-1523/edges.log
+?? notebooks/plan/blocks-20261230-1523/env.log
+?? notebooks/plan/blocks-20261230-1523/figures.sha256
+?? notebooks/plan/blocks-20261230-1523/git-check.log
+?? notebooks/plan/blocks-20261230-1523/gl-env.log
+?? notebooks/plan/blocks-20261230-1523/gl-fixed.log
+?? notebooks/plan/blocks-20261230-1523/inputs-final.sha256
+?? notebooks/plan/blocks-20261230-1523/inputs.sha256
+?? notebooks/plan/blocks-20261230-1523/layouts-fixed.log
+?? notebooks/plan/blocks-20261230-1523/layouts.jl
+?? notebooks/plan/blocks-20261230-1523/layouts.log
+?? notebooks/plan/blocks-20261230-1523/links.log
+?? notebooks/plan/blocks-20261230-1523/p1.log
+?? notebooks/plan/blocks-20261230-1523/p2.log
+?? notebooks/plan/blocks-20261230-1523/p3-fixed.log
+?? notebooks/plan/blocks-20261230-1523/p3-retry.log
+?? notebooks/plan/blocks-20261230-1523/p3.log
+?? notebooks/plan/blocks-20261230-1523/pkg-fixed.log
+?? notebooks/plan/blocks-20261230-1523/probe.jl
+?? notebooks/plan/blocks-20261230-1523/recovery-fixed.log
+?? notebooks/plan/blocks-20261230-1523/recovery-installed.log
+?? notebooks/plan/blocks-20261230-1523/recovery.log
+?? notebooks/plan/blocks-20261230-1523/runs.txt
+?? notebooks/plan/blocks-20261230-1523/site-links.txt
+?? notebooks/plan/blocks-20261230-1523/status.txt
+?? notebooks/plan/blocks-20261230-1523/totals.txt
+?? notebooks/plan/blocks-20261230-1523/tutorial-images.txt
+?? notebooks/plan/blocks-20261230-1523/tutorials.log
+?? notebooks/plan/blocks-20261230-1523/versions.log
+?? notebooks/plan/figure/blocks-20261230-1523/all-after.png
+?? notebooks/plan/figure/blocks-20261230-1523/all-before.png
+?? notebooks/plan/figure/blocks-20261230-1523/diagonal.png
+?? notebooks/plan/figure/blocks-20261230-1523/one.png
+?? notebooks/plan/figure/blocks-20261230-1523/regrouped.png
+?? notebooks/plan/figure/blocks-20261230-1523/repeat-diag.png
+?? notebooks/plan/figure/blocks-20261230-1523/repeat-same.png
+?? notebooks/plan/figure/blocks-20261230-1523/same.png
+?? notebooks/plan/figure/blocks-20261230-1523/tutorials/diagonal-blocks.png
+?? notebooks/plan/figure/blocks-20261230-1523/tutorials/grid.png
+?? notebooks/plan/figure/blocks-20261230-1523/tutorials/layout.png
+?? notebooks/plan/figure/blocks-20261230-1523/tutorials/one-block.png
+?? notebooks/plan/figure/blocks-20261230-1523/tutorials/regions.png
+?? notebooks/plan/figure/blocks-20261230-1523/tutorials/zoom.png
+?? notebooks/plan/figure/blocks-20261230-1523/weighted.png
+?? notebooks/plan/分块扩展第一阶段-块索引、几何查询与条件式边框.md

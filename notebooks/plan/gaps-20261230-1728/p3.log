@@ -1,0 +1,21 @@
+  Activating project at `E:\Julia_project\MatrixMakie`
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-b56f-5579fd686d83 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                           | Pass  Total  Time
+Gaps 1. Boundary rules in display order |   93     93  2.9s
+Test Summary:                                     |  Pass  Total  Time
+Gaps 2. Strips and complementary data coordinates | 18275  18275  8.2s
+Test Summary:                                         | Pass  Total  Time
+Gaps 3. First changed field at each existing boundary |  259    259  2.8s
+[(g.level, g.width) for g = rowgaps(L3)] = Tuple{Any, Float64}[(:team, 0.125), (:campus, 0.5), (:region, 1.0), (:campus, 0.5), (:region, 1.0), (nothing, 0.0)]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\b-levels.png
+ids = [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7)]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\b-diag.png
+ids = [(1, 1), (6, 1), (2, 2), (3, 3), (4, 4), (5, 5), (1, 6), (6, 6), (7, 7)]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\b-same.png

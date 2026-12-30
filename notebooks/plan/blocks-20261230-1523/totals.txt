@@ -1,0 +1,17 @@
+before 130 groups 26007
+bounds-fixed and pkg-fixed identical 135 groups 26205
+original order and counts preserved, D12 +4 exports with docstrings
+5.1d Block views, original indices and anchors 71
+5.2d Block coordinates and logical selection 28
+5.2e Exact block edges, shared sides and gaps 12
+5.2f Shared block selection, redraws and cleanup 66
+5.2g Candidate block indices and layout snapshots 17
+delta +198
+gl-fixed 7 groups 2304
+5.4a native GL 13
+5.4b Native tiles and current masks 107
+5.4b Cross-cell picks, occlusion and batch changes 20
+5.4b E7 on the full C4 layout 1578
+5.4c E2 stationary pointer and all 21 probes 544
+5.4b Live ordering, metadata and across-gap picks 8
+5.4d E5 bubble, blank and mirror ink 34

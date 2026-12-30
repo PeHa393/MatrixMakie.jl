@@ -58,12 +58,19 @@ function candidate_axis(axis, meta, topdown)
     w, fields = topdown ? (:rowweights, :rowdata) : (:colweights, :coldata)
     weights = meta.values[w]
     source = axis.group_source
-    changed = source isa Symbol && meta.versions[fields][source] == meta.revision
+    versions = meta.versions[fields]
+    changed = source isa Symbol && versions[source] == meta.revision
+    rule = axis.gap_rule
+    if rule isa LevelGaps
+        changed |= any(pair -> versions[first(pair)] == meta.revision, rule.levels)
+    elseif rule isa Function
+        changed |= any(==(meta.revision), versions)
+    end
     if !changed && (meta.versions[w] != meta.revision || matches_weights(axis, weights))
         return axis
     end
     order = axis.explicit_perm ? axis.perm : Makie.automatic
-    return AxisLayout(weights, order, topdown, meta.values[fields], source, axis.gap)
+    return AxisLayout(weights, order, topdown, meta.values[fields], source, gap_source(axis))
 end
 
 function candidate_geometry(old, meta, layout)
@@ -108,7 +115,11 @@ function publish!(plots, replacements; layout=nothing, metadata=nothing, fields=
     meta = candidate_metadata(current, patch, dims, olddims)
     meta === current || push!(changes, :metadata => meta)
     next = meta === current && isnothing(layout) ? old : candidate_geometry(old, meta, layout)
-    next === old || push!(changes, :geometry => next)
+    if next !== old
+        mask = ctx.grid.options.blockmask
+        mask isa AbstractVector && check_block_indices(next, mask)
+        push!(changes, :geometry => next)
+    end
     all(change -> haskey(ctx.graph.inputs, first(change)), changes) || error("missing matrix input")
     dims == olddims || check_legend_cells(ctx, dims)
     if !isempty(ctx.graph.shared[])

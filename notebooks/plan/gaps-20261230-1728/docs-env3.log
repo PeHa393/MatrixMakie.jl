@@ -1,0 +1,3 @@
+Base.active_project() = "E:\\Julia_project\\MatrixMakie\\docs\\Project.toml"
+pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
+pkgversion(CairoMakie) = v"0.15.17"

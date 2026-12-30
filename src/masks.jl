@@ -10,7 +10,14 @@ const Lower = Region(>)
 """Main diagonal in display order."""
 const Diag = Region(==)
 
-"""Select cells where f(c) returns true. Combine masks with &, | and !."""
+"""
+    Where(f)
+
+Select a cell when `f(c)` returns `true`. For `blockmask`, the predicate receives
+a block from [`matrixblocks`](@ref) with layout information only. In either
+case `false` and `missing` skip the item. Other results are invalid.
+Combine masks with `&`, `|` and `!`. Use structural regions for `gridmask`.
+"""
 struct Where{F} <: CellMask
     predicate::F
 end
@@ -44,6 +51,33 @@ Base.:!(a::CellMask) = Combination(!, a, nothing)
 structural(mask) = false
 structural(::Union{Nothing,Region}) = true
 structural(m::Combination) = structural(m.a) && structural(m.b)
+
+block_filter(::Union{Nothing,Region}) = true
+block_filter(w::Where) = !(w.predicate isa CellMask) || block_filter(w.predicate)
+block_filter(m::Combination) = block_filter(m.a) && block_filter(m.b)
+block_filter(mask) = false
+
+function check_block_indices(L, coords)
+    dims = size(matrixblocks(L))
+    for rc in coords
+        rc isa Tuple{Integer,Integer} && !any(x -> x isa Bool, rc) &&
+            1 <= rc[1] <= dims[1] && 1 <= rc[2] <= dims[2] ||
+            throw(ArgumentError("invalid block coordinate $rc for block matrix $dims"))
+    end
+end
+
+function checked_blockmask(L, mask)
+    if mask isa AbstractVector
+        check_block_indices(L, mask)
+        return unique!(NTuple{2,Int}[rc for rc in mask])
+    end
+    block_filter(mask) || throw(ArgumentError("expected block coordinates or a combination of regions and Where for blockmask"))
+    return mask
+end
+
+selected_blocks(B, coords::AbstractVector) = (B[r,c] for (r,c) in coords)
+selected_blocks(B, ::typeof(Diag)) = (B[i,i] for i in 1:min(size(B)...))
+selected_blocks(B, mask) = (b for b in B if selected(mask, b))
 
 mask_version(::Union{Nothing,Region}, binding, meta) = ()
 function mask_version(m::Nonzero, binding, meta)

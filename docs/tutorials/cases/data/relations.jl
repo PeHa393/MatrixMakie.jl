@@ -141,6 +141,7 @@ Makie.update!(p; mask=across & large_slow)
 @assert cellat(p, cellcenter(p, 7, 3)).value == A[7, 3]
 @assert Set(p.encoded[].cells) == Set([CartesianIndex(7, 3), CartesianIndex(4, 9)]) # hide
 fig
+@assert count(b -> b.row != b.col, matrixblocks(p)) == 6 # hide
 save("cross_group.png", fig); # hide
 #md Makie.update!(p; mask=nothing) # hide
 #md @assert length(p.encoded[].cells) == length(A) # hide
@@ -148,6 +149,9 @@ save("cross_group.png", fig); # hide
 
 # ![筛选后只有 J04 与 I09、J07 与 I03 两格保留，J04 只有写回，J07 仍能看到两个方向](cross_group.png)
 #en ![Only J04 with I09 and J07 with I03 remain. J04 shows just a write and J07 still shows both directions.](../../../../generated/cases/data/cross_group.png)
+#
+# 每 3 行、4 列成一块。`mask=across & large_slow` 筛出两格。若要圈出全部六个非对角块，在图层仍有效时调用 `matrixgrid!(p; blockvisible=true, blockmask=!Diag)`。这只改变[块框](../../guide/axes/blocks.md)，数据筛选仍由 `mask` 控制。
+#en Each block spans three rows and four columns. `mask=across & large_slow` keeps two cells. To outline all six off-diagonal blocks, call `matrixgrid!(p; blockvisible=true, blockmask=!Diag)` on the live layer. This changes [outlines](../../guide/axes/blocks.md) while `mask` still filters the data.
 #
 # 掩膜选择整格，所以 J07 那支快速写回的细箭头仍在。另一格 J04 与 I09 只有写回，左下的虚线表示读取量为零。用 `Makie.update!(p; mask=nothing)` 恢复全图，或回到[多类型数据](../data.md)对照最初的总量热图。
 #en The mask selects whole cells, so the thin, fast write at J07 stays visible. J04 and I09 have only a write. Their dashed read means zero volume. Use `Makie.update!(p; mask=nothing)` to restore the matrix or return to [Different data types](../data.md) to compare it with the initial heatmap.

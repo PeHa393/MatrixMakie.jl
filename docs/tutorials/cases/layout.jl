@@ -9,18 +9,18 @@
 #
 # ```@raw html
 # <div class="start-plots glyph-plots">
-#   <a href="./layout/blocks.html"><img src="./layout/within.png" alt="非等宽热图分成九块，只有同组且强相关的指标对标了数值">非等宽矩阵、分块间隙与区域筛选</a>
+#   <a href="./layout/blocks.html"><img src="./layout/within.png" alt="非等宽热图分成九块，只有同组且强相关的指标对标了数值">非等宽矩阵、分块与条件式边框</a>
 #   <a href="./layout/annotations.html"><img src="./layout/strips.png" alt="两层色带在列上方和行左侧标出类别和变量类型">为行列添加分类色带</a>
-#   <a href="./layout/annotations.html#比较平均强度与强相关项数"><img src="./layout/annotations.png" alt="上方柱高表示平均绝对相关系数，右侧横柱表示强相关项数">用边缘柱状图比较均值和计数</a>
-#   <a href="./layout/trees.html"><img src="./layout/trees.png" alt="上方和左侧的聚类树叶子对准非等宽热图的列中心和行中心">矩阵与外部聚类树对齐</a>
+#   <a href="./layout/annotations.html#只用-Road-的三项重算"><img src="./layout/road-counts.png" alt="放大后 mpg 计数仍为 4，取子表重算后为 1">放大 Road 与局部重算</a>
+#   <a href="./layout/trees.html"><img src="./layout/tree-blocks.png" alt="宽窄间距区分父簇和细簇，两棵树与三个对角框对齐">矩阵与外部聚类树对齐</a>
 # </div>
 # ```
 #en ```@raw html
 #en <div class="start-plots glyph-plots">
-#en   <a href="./layout/blocks.html"><img src="../../../generated/cases/layout/within.png" alt="Nine blocks of unequal cells with labels on strong pairs within each family">Unequal cell sizes, block gaps and region masks</a>
+#en   <a href="./layout/blocks.html"><img src="../../../generated/cases/layout/within.png" alt="Nine blocks of unequal cells with labels on strong pairs within each family">Unequal cell sizes, blocks and conditional outlines</a>
 #en   <a href="./layout/annotations.html"><img src="../../../generated/cases/layout/strips.png" alt="Two strips above and to the left encode family and variable type">Add categorical strips to both axes</a>
-#en   <a href="./layout/annotations.html#Compare-means-above-and-count-strong-pairs-on-the-right"><img src="../../../generated/cases/layout/annotations.png" alt="Bars above show mean absolute correlations and bars on the right count strong pairs">Compare means and counts in the margins</a>
-#en   <a href="./layout/trees.html"><img src="../../../generated/cases/layout/trees.png" alt="Trees above and to the left align with cells of unequal sizes">Aligning matrices with external dendrograms</a>
+#en   <a href="./layout/annotations.html#Recompute-counts-within-Road"><img src="../../../generated/cases/layout/road-counts.png" alt="The mpg count stays at four after zoom and falls to one in the subset">Zoom and recompute within Road</a>
+#en   <a href="./layout/trees.html"><img src="../../../generated/cases/layout/tree-blocks.png" alt="Trees align with three outlined clusters separated by unequal gaps">Aligning matrices with external dendrograms</a>
 #en </div>
 #en ```
 #

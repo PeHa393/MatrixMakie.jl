@@ -173,3 +173,189 @@ end
         deletematrix!(p)
     end
 end
+
+@testset "5.2d Block coordinates and logical selection" begin
+    function selected_ids(L, mask)
+        m = MatrixMakie.checked_blockmask(L,mask)
+        return [(b.row,b.col) for b in MatrixMakie.selected_blocks(matrixblocks(L),m)]
+    end
+    L = blocklayout(metacells().Dg)
+    @test selected_ids(L,Diag) == [(1,1),(2,2)]
+    @test selected_ids(L,Upper) == [(1,2)]
+    @test selected_ids(L,Lower) == [(2,1),(3,1),(3,2)]
+    @test selected_ids(L,[(3,Int8(2)),(1,1),(3,2)]) == [(3,2),(1,1)]
+    @test isempty(selected_ids(L,[]))
+    @test isempty(selected_ids(L,Where(_ -> false) & Where(_ -> error("unreachable"))))
+    @test length(selected_ids(L,!Where(_ -> missing))) == 6
+    @test_throws ArgumentError selected_ids(L,Where(_ -> 0))
+    for bad in (1, (1,1), [1], [(1,)], [(1,1,1)], [(1.0,2)], [(true,2)], [(1,false)],
+                [(0,1)], [(2,-1)], [(4,1)], [(1,3)], [(big(2)^80,2)], Nonzero(:value),
+                Where(Nonzero(:value)), Where(_ -> true) | !Nonzero(:value))
+        @test_throws ArgumentError selected_ids(L,bad)
+    end
+    D = MatrixData(ones(3,3))
+    @test selected_ids(MatrixLayout(D),Where(b -> isnothing(b.rowgroup))) == [(1,1)]
+    g = [:A,:B,:A]
+    M = MatrixLayout(D;rowgroups=g,colgroups=g)
+    same = Where(b -> b.rowgroup == b.colgroup)
+    @test selected_ids(M,Diag) == [(1,1),(2,2),(3,3)]
+    @test selected_ids(M,same) == [(1,1),(3,1),(2,2),(1,3),(3,3)]
+    @test selected_ids(M,Upper & same) == [(1,3)]
+end
+
+@testset "5.2e Exact block edges, shared sides and gaps" begin
+    L = MatrixLayout(MatrixData(ones(2,2));rowgroups=1:2,colgroups=1:2)
+    lines(L,m) = MatrixMakie.block_segments(L,MatrixMakie.checked_blockmask(L,m))
+    tl = [(1,0,1),(1,1,1),(2,1,0),(2,2,0)]
+    tr = [(1,1,1),(1,2,1),(2,1,1),(2,2,1)]
+    br = [(1,1,0),(1,2,0),(2,0,1),(2,1,1)]
+    bl = [(1,0,0),(1,1,0),(2,0,0),(2,1,0)]
+    for (m,expected) in (([],[]), ([(1,1)],tl), ([(1,2),(1,1),(1,1)],union(tl,tr)),
+                         (Diag,union(tl,br)), (Where(_->true),union(tl,tr,bl,br)),
+                         (nothing,union(tl,tr,bl,br)))
+        @test sort(expanded_edges(lines(L,m))) == sort(expected)
+    end
+    function segments(points)
+        return sort([(Tuple(points[k]),Tuple(points[k+1])) for k in 1:2:length(points)])
+    end
+    box(x,X,y,Y) = [((x,y),(x,Y)),((X,y),(X,Y)),((x,y),(X,y)),((x,Y),(X,Y))]
+    for gap in (0.5,eps(1.0))
+        M = MatrixLayout(MatrixData(ones(1,2));colgroups=1:2,colgap=gap)
+        @test segments(lines(M,[(1,1),(1,2)])) == sort([box(0,1,0,1);box(1+gap,2+gap,0,1)])
+    end
+    skip = MatrixLayout(MatrixData(ones(1,3));colgroups=1:3)
+    @test segments(lines(skip,[(1,3),(1,1)])) == sort([box(0,1,0,1);box(2,3,0,1)])
+    weighted = blocklayout(metacells().Dg;rowgap=[0.25,0.75])
+    @test segments(lines(weighted,Diag)) == sort([box(0,3,4,5);box(3.5,5.5,2.75,3.75)])
+    _,M,_,_ = clustered_example()
+    edges = expanded_edges(lines(M,Diag))
+    @test length(edges) == 44
+    @test segments(lines(M,Diag)) == sort([((0,6),(0,11)),((5,0),(5,11)),((11,0),(11,6)),
+                                           ((0,11),(5,11)),((0,6),(11,6)),((5,0),(11,0))])
+end
+
+@testset "5.2f Shared block selection, redraws and cleanup" begin
+    D,L,Ds,Ls = clustered_example()
+    f = Figure()
+    ax = Axis(f[1,1])
+    control = lines!(ax,[0,1],[0,0])
+    baseline = subscriptions(ax)
+    for immediate in (true,false)
+        @test_throws ArgumentError matrixplot!(ax,D;layout=L,blockmask=[(3,1)])
+        @test_throws ArgumentError matrixplot!(ax,D;blockmask=Diag | Nonzero(:value))
+        @test_throws "Bool or missing" matrixplot!(ax,D;blockvisible=true,blockmask=Where(_ -> 1))
+        @test ax.scene.plots == [control] && subscriptions(ax) == baseline
+        p = matrixplot!(ax,D;layout=L,gridvisible=immediate,blockvisible=immediate,blockmask=Diag)
+        ctx = p.context[]
+        calls = Ref(0)
+        q = matrixplot!(p;glyph=Bubble(),mask=!Diag,encode=(size=c -> (calls[]+=1; 0.5),))
+        h = matrixplot!(p,Ds.value;visible=false)
+        @test_throws ArgumentError matrixplot!(q;blockmask=nothing)
+        if !immediate
+            @test isempty(ctx.grid.plots) && !haskey(ctx.graph,:blockpoints)
+            old = ctx.grid.options
+            @test_throws "Bool or missing" matrixgrid!(q;blockvisible=true,blockmask=Where(_ -> 1))
+            @test isempty(ctx.grid.plots) && !haskey(ctx.graph,:blockmask)
+            @test ctx.grid.options === old && ax.xgridvisible[] && ax.ygridvisible[]
+            matrixgrid!(h;gridvisible=true,blockvisible=true)
+        end
+        grid,block = ctx.grid.plots
+        @test ax.scene.plots == [control,p,grid,block,q,h]
+        @test !block.inspectable[] && !block.xautolimits[] && !block.yautolimits[]
+        @test length(expanded_edges(block[1][])) == 44
+        @test length(q.index_map[]) == 110
+        before = (grid[1][],q.index_map[],q.rules[],q.batches[],calls[],ax.finallimits[])
+        @test_throws "Bool or missing" matrixgrid!(h;blockmask=Where(_ -> 1))
+        list = [(1,2)]
+        matrixgrid!(q;blockmask=list)
+        list[1] = (2,1)
+        @test ctx.grid.options.blockmask == [(1,2)]
+        @test extrema(first,block[1][]) == (5,11) && extrema(last,block[1][]) == (6,11)
+        visits, row = Ref(0), Ref(2)
+        m = Where(b -> (visits[]+=1; b.row == row[]))
+        matrixgrid!(h;blockmask=m)
+        @test extrema(last,block[1][]) == (0,6) && visits[] == 4
+        matrixgrid!(p;gridvisible=false,blockvisible=false,blockcolor=:red,blockwidth=3)
+        matrixgrid!(p;blockvisible=true,gridvisible=true)
+        @test visits[] == 4 && ctx.grid.plots == [grid,block]
+        row[] = 1
+        matrixgrid!(p;blockmask=m)
+        @test extrema(last,block[1][]) == (6,11) && visits[] == 8
+        @test block.color[] == Makie.to_color(:red) && block.linewidth[] == 3
+        @test before === (grid[1][],q.index_map[],q.rules[],q.batches[],calls[],ax.finallimits[])
+        @test cellat(q,cellcenter(p,1,6)).value == D.value[11,7]
+        matrixgrid!(q;gridmask=Diag)
+        Makie.update!(q;mask=Upper)
+        @test visits[] == 8 && length(q.index_map[]) == 55 && grid[1][] != first(before)
+        matrixgrid!(h;blockmask=[])
+        @test isempty(block[1][]) && block.visible[]
+        matrixgrid!(p;blockmask=nothing)
+        @test block[1][] == MatrixMakie.grid_segments(L,true)
+        Makie.update!(p;visible=false)
+        @test block.visible[]
+        matrixvisible!(h,false)
+        @test !block.visible[] && !grid.visible[]
+        matrixvisible!(p,true)
+        delete!(ax,p)
+        for fun in (rowblocks,colblocks,matrixblocks)
+            @test_throws ArgumentError fun(p)
+        end
+        @test size(matrixblocks(h)) == (2,2) && rowblocks(q)[1].indices == 1:5
+        matrixgrid!(h;blockmask=Diag)
+        @test length(expanded_edges(block[1][])) == 44
+        other = matrixplot!(ax,ones(2,2);blockvisible=true)
+        deletematrix!(q)
+        @test isempty(ctx.grid.plots) && !ax.xgridvisible[] && other in ax.scene.plots
+        delete!(ax,other)
+        @test ax.xgridvisible[] && ax.ygridvisible[] && ax.scene.plots == [control]
+        @test subscriptions(ax) == baseline
+    end
+end
+
+@testset "5.2g Candidate block indices and layout snapshots" begin
+    (;Dg,rows) = metacells()
+    L = blocklayout(Dg;rowgap=0)
+    f,ax,p = matrixplot(Dg;layout=L,matrixticks=false,blockmask=[(3,1)],blockvisible=true)
+    B = matrixblocks(p)
+    ctx = p.context[]
+    block = last(ctx.grid.plots)
+    notices = zeros(Int,4)
+    for (i,node) in enumerate((p.binding,p.metadata,p.geometry,ctx.graph.blockpoints))
+        on(_ -> notices[i]+=1,node)
+    end
+    state() = (ctx.grid.options,p.binding[],p.metadata[],matrixlayout(p),block[1][])
+    before = state()
+    @test_throws ArgumentError matrixgrid!(p;blockmask=[(1,1)],blockwidth=-1)
+    @test_throws ArgumentError matrixgrid!(p;blockmask=[(4,1)],blockcolor=:red)
+    @test_throws ArgumentError matrixgrid!(p;gridmask=Where(_ -> true),blockvisible=false)
+    @test_throws ArgumentError updatemeta!(p;rowdata=(group=fill(:A,3),))
+    @test_throws ArgumentError updatedata!(p=>Dg;layout=MatrixLayout(Dg))
+    @test state() === before && all(iszero,notices)
+    matrixgrid!(p;blockmask=Diag)
+    g = fill(:A,3)
+    updatemeta!(p;rowdata=(group=g,))
+    @test size(matrixblocks(p)) == (1,2) && size(B) == (3,2)
+    @test B[2,1].rowgroup == :B && rowblocks(p)[1].indices == 1:3
+    @test extrema(last,block[1][]) == (0,4)
+    g[1] = :B
+    notifymeta!(p;rowdata=(:group,))
+    @test size(matrixblocks(p)) == (3,2)
+    @test block[1][] == MatrixMakie.block_segments(L,Diag)
+    L2 = blocklayout(Dg;rowgroups=rows.group,rowperm=[1,2,3],rowgap=0)
+    updatedata!(p=>Dg;layout=L2)
+    updatemeta!(p;rowdata=(group=fill(:A,3),),rowweights=:area)
+    @test size(matrixblocks(p)) == (2,2) && rowblocks(p)[2].width == 4
+    @test B[1,1].originalrows == [3] && matrixblocks(p)[1,1].originalrows == [1]
+    @test block[1][] == MatrixMakie.block_segments(matrixlayout(p),Diag)
+    deletematrix!(p)
+
+    D = MatrixData(ones(2,2))
+    t = matrixplot!(ax,D;layout=MatrixLayout(D;rowgroups=1:2),blockmask=[(2,1)])
+    old = t.binding[]
+    @test_throws ArgumentError updatedata!(t=>ones(1,1);layout=MatrixLayout(MatrixData(ones(1,1))))
+    @test t.binding[] === old && isempty(t.context[].grid.plots)
+    matrixgrid!(t;blockmask=nothing)
+    updatedata!(t=>ones(1,1);layout=MatrixLayout(MatrixData(ones(1,1))))
+    @test size(matrixblocks(t)) == (1,1)
+    deletematrix!(t)
+end

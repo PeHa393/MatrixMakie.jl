@@ -1,0 +1,6 @@
+immediate=false
+after rejection plots=0
+after retry plots=2
+immediate=true
+after rejection plots=2
+after retry plots=2

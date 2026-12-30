@@ -1,0 +1,68 @@
+2026-12-30T17:28:44.4629796+08:00 env julia --startup-file=no --project=. -e 'using MatrixMakie, Makie, CairoMakie; @show VERSION Base.active_project() pathof(MatrixMakie) pkgversion(Makie) pkgversion(CairoMakie) pkgversion(Makie.ComputePipeline)'
+2026-12-30T17:28:44.5400676+08:00 env exit=0 seconds=0.1
+2026-12-30T17:28:44.5490001+08:00 gl-env julia --startup-file=no --project=. -e 'using GLMakie; @show pkgversion(GLMakie)'
+2026-12-30T17:28:44.5692831+08:00 gl-env exit=0 seconds=0
+2026-12-30T17:28:44.5720727+08:00 docs-env julia --project=docs -e 'using MatrixMakie, CairoMakie; @show Base.active_project() pathof(MatrixMakie) pkgversion(CairoMakie)'
+2026-12-30T17:28:44.5903936+08:00 docs-env exit=0 seconds=0
+2026-12-30T17:28:57.8741719+08:00 env2 julia --startup-file=no --project=. -e 'using MatrixMakie, Makie, CairoMakie; @show VERSION Base.active_project() pathof(MatrixMakie) pkgversion(Makie) pkgversion(CairoMakie) pkgversion(Makie.ComputePipeline)'
+2026-12-30T17:29:01.7783518+08:00 env2 exit=-1 seconds=3.9
+2026-12-30T17:29:09.8914238+08:00 env3 julia --startup-file=no --project=. -e 'using MatrixMakie, Makie, CairoMakie; @show VERSION Base.active_project() pathof(MatrixMakie) pkgversion(Makie) pkgversion(CairoMakie) pkgversion(Makie.ComputePipeline)'
+2026-12-30T17:29:13.6251683+08:00 env3 exit=0 seconds=3.7
+2026-12-30T17:29:13.6389410+08:00 gl-env3 julia --startup-file=no --project=. -e 'using GLMakie; @show pkgversion(GLMakie)'
+2026-12-30T17:29:17.4644517+08:00 gl-env3 exit=0 seconds=3.8
+2026-12-30T17:29:17.4677637+08:00 docs-env3 julia --project=docs -e 'using MatrixMakie, CairoMakie; @show Base.active_project() pathof(MatrixMakie) pkgversion(CairoMakie)'
+2026-12-30T17:29:21.2589215+08:00 docs-env3 exit=0 seconds=3.8
+2026-12-30T17:29:21.2615950+08:00 before julia --startup-file=no --project=. examples/phase5_blocks.jl
+2026-12-30T17:29:41.0566587+08:00 before exit=0 seconds=19.8
+2026-12-30T17:29:41.0593383+08:00 baseline julia --startup-file=no --check-bounds=yes --project=. test/runtests.jl
+2026-12-30T17:31:18.1707875+08:00 p0 julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p0
+2026-12-30T17:32:15.3631430+08:00 p0 exit=0 seconds=57.2
+2026-12-30T17:35:26.4928294+08:00 baseline exit=0 seconds=345.4
+2026-12-30T17:36:01.0708438+08:00 p1 julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p1
+2026-12-30T17:36:56.3720333+08:00 p1 exit=0 seconds=55.3
+2026-12-30T17:37:16.9957515+08:00 p2 julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p2
+2026-12-30T17:38:15.7646306+08:00 p2 exit=0 seconds=58.8
+2026-12-30T17:38:37.1303902+08:00 p3 julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p3
+2026-12-30T17:39:39.3647096+08:00 p3 exit=0 seconds=62.2
+2026-12-30T17:40:18.8234788+08:00 updates julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl updates
+2026-12-30T17:41:11.9117355+08:00 p4a julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p4
+2026-12-30T17:41:17.6797839+08:00 updates exit=0 seconds=58.9
+2026-12-30T17:42:21.5105747+08:00 p4a exit=1 seconds=69.6
+2026-12-30T17:42:41.8034711+08:00 p4b julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p4
+2026-12-30T17:43:59.1758511+08:00 p4b exit=0 seconds=77.4
+2026-12-30T17:44:17.2180061+08:00 p5 julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p5
+2026-12-30T17:45:22.9387978+08:00 p5 exit=0 seconds=65.7
+2026-12-30T17:46:08.1010237+08:00 p2-final julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl p2
+2026-12-30T17:47:29.4673862+08:00 p2-final exit=0 seconds=81.4
+2026-12-30T17:47:29.4832942+08:00 updates-final julia --startup-file=no --check-bounds=yes --project=. notebooks/plan/gaps-20261230-1728/probe.jl updates
+2026-12-30T17:47:41.6008591+08:00 bounds julia --startup-file=no --check-bounds=yes --project=. test/runtests.jl
+2026-12-30T17:48:28.9097228+08:00 updates-final exit=0 seconds=59.4
+2026-12-30T17:49:48.7383473+08:00 tutorials julia --project=docs -e 'root=pwd(); cd("notebooks/plan/figure/gaps-20261230-1728"); for name in ("layout","cells","grid","marginals","updates"); println("Running ",name); Base.include(Module(),joinpath(root,"docs","tutorials","guide","axes",name*".jl")); end'
+2026-12-30T17:50:23.2802084+08:00 tutorials exit=1 seconds=34.5
+2026-12-30T17:50:37.7077920+08:00 tutorials-fixed julia --project=docs -e 'root=pwd(); cd("notebooks/plan/figure/gaps-20261230-1728"); for name in ("layout","cells","grid","marginals","updates"); println("Running ",name); Base.include(Module(),joinpath(root,"docs","tutorials","guide","axes",name*".jl")); end'
+2026-12-30T17:51:06.1549656+08:00 tutorials-fixed exit=1 seconds=28.4
+2026-12-30T17:51:18.2012337+08:00 tutorials-final julia --project=docs -e 'root=pwd(); cd("notebooks/plan/figure/gaps-20261230-1728"); for name in ("layout","cells","grid","marginals","updates"); println("Running ",name); m=Module(); Core.eval(m, :(include(path) = Base.include(@__MODULE__,path))); Base.include(m,joinpath(root,"docs","tutorials","guide","axes",name*".jl")); end'
+2026-12-30T17:52:01.3186679+08:00 tutorials-final exit=0 seconds=43.1
+2026-12-30T17:53:58.5120397+08:00 bounds exit=0 seconds=376.9
+2026-12-30T17:53:58.5788541+08:00 pkg julia --startup-file=no --project=. -e 'using Pkg; Pkg.test()'
+2026-12-30T17:59:18.1313080+08:00 pkg exit=0 seconds=319.6
+2026-12-30T17:59:18.1519434+08:00 after julia --startup-file=no --project=. examples/phase5_blocks.jl
+2026-12-30T17:59:37.7224791+08:00 after exit=0 seconds=19.6
+2026-12-30T17:59:37.7541844+08:00 gl julia --startup-file=no --project=. test/phase5_gl.jl
+2026-12-30T18:00:17.4149118+08:00 gl exit=0 seconds=39.7
+2026-12-30T18:00:23.6918930+08:00 docs julia --project=docs docs/make.jl
+2026-12-30T18:00:53.2445627+08:00 gl-final julia --startup-file=no --project=. test/phase5_gl.jl
+2026-12-30T18:01:33.7446384+08:00 gl-final exit=0 seconds=40.5
+2026-12-30T18:03:46.5164612+08:00 docs exit=0 seconds=202.8
+2026-12-30T18:03:46.5308401+08:00 build npm.cmd --prefix docs run docs:build
+2026-12-30T18:03:55.8446027+08:00 build exit=0 seconds=9.3
+2026-12-30T18:03:55.8556962+08:00 whitespace git diff --check
+2026-12-30T18:03:55.9318298+08:00 whitespace exit=2 seconds=0.1
+2026-12-30T18:04:23.5147674+08:00 whitespace-fixed git diff --check
+2026-12-30T18:04:23.6443457+08:00 whitespace-fixed exit=0 seconds=0.1
+2026-12-30T18:04:23.6583953+08:00 status-fixed git status --short --untracked-files=all
+2026-12-30T18:04:23.7198438+08:00 status-fixed exit=0 seconds=0.1
+2026-12-30T18:04:43.0619403+08:00 whitespace-final git diff --check
+2026-12-30T18:04:43.1668664+08:00 whitespace-final exit=0 seconds=0.1
+2026-12-30T18:04:43.1791341+08:00 status-final git status --short --untracked-files=all
+2026-12-30T18:04:43.2389379+08:00 status-final exit=0 seconds=0.1

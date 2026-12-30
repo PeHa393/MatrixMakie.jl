@@ -652,6 +652,9 @@ xs = MatrixMakie.get_ticks(s)
 
 `:rowgroup`、`:colgroup` 按 [L2 的分组标识](L2-布局.md#6-分块与间隙) 统计。同一标识的观测即使分散在多个连续块中，也按 `Source.scope` 在组内共同准备尺度。例如显示行分组为 `[:A, :B, :A]` 时，第 1、3 行共用 A 组尺度。块间距离不参与分组。
 
+<a id="gap-scales"></a>
+**分块扩展第二阶段**　[L2 首变字段](L2-布局.md#gap-layout)说明相邻块的间距来源。它不进入 `Scale(by=:rowgroup)` 或列侧的分组键。用户可用 [`gapvars` 的 `levels`](M3-坐标轴与交互.md#gapvars) 给原生分隔线配色。只改分类且组成员与数值未变时，分组尺度的域和值保持一致。显式读取该字段的映射仍按原协议更新。见[分组对照](../plan/分块扩展第二阶段-条件式间隙、间隙区域查询与多级分类间距.md#hierarchy)。
+
 ```julia
 encode = (
     size = :value => Scale(sqrt; by=:row),

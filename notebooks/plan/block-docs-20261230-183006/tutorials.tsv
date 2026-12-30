@@ -1,0 +1,20 @@
+script	zh	en	images	links	assertions
+docs\tutorials\cases\data\relations.jl	# # 传输速率与双向图例	#en # Transfer rates and paired arrow legends	duplex.png,cross_group.png	../../guide/axes/blocks.md,../../guide/glyphs/custom_glyphs.md,../data.md,intervals.md	9
+docs\tutorials\cases\interaction\picking.jl	# # 动态阈值、鼠标查格与图元拾取	#en # Dynamic thresholds, cell lookup and glyph picking	threshold.png,slider.png,station.png,zoom.png	../../guide/axes/gaps.md,../../start/first_heatmap.md,layers.md	18
+docs\tutorials\cases\large\sparse.jl	# # 稀疏关联矩阵的非零筛选、局部浏览与性能	#en # Filtering nonzeros, exploring regions and measuring performance in sparse matrices	nonzero.png,years.png,window.png,counts.png,seasons.png,winter.png	../../guide/glyphs/custom_glyphs.md,../../start/first_heatmap.md,../large.md	22
+docs\tutorials\cases\layout\annotations.jl	# # 带分类注释和边缘统计的热图	#en # Heatmaps with categorical annotations and marginal statistics	strips.png,annotations.png,road.png,road-counts.png	blocks.md,trees.md	15
+docs\tutorials\cases\layout\blocks.jl	# # 非等宽矩阵、分块与条件式边框	#en # Unequal cell sizes, blocks and conditional outlines	weighted.png,blocks.png,family-outlines.png,within.png	../../guide/axes/blocks.md,../../guide/axes/gaps.md,../layout.md,annotations.md	12
+docs\tutorials\cases\layout\trees.jl	# # 矩阵与外部聚类树对齐	#en # Aligning matrices with external dendrograms	ordered.png,leaves.png,trees.png,tree-levels.png,tree-blocks.png	../../guide/axes/blocks.md,../../guide/axes/gaps.md,annotations.md,blocks.md	27
+docs\tutorials\guide\axes\blocks.jl	# # 分块查询与条件式边框	#en # Block queries and conditional outlines	block-indices.png,block-anchors.png,diagonal-blocks.png,one-block.png,block-groups.png	../../cases/layout/blocks.md,gaps.md,updates.md	27
+docs\tutorials\guide\axes\cells.jl	# # 单元格定位与反查	#en # Cell positions and coordinate lookup	cells.png	gaps.md,layers.md,layout.md,picking.md	22
+docs\tutorials\guide\axes\data.jl	# # 矩阵与行列元数据	#en # Matrices and row and column metadata	metadata.png,sparse.png	gaps.md,updates.md	5
+docs\tutorials\guide\axes\gaps.jl	# # 块间距与间隙区域	#en # Block spacing and gap regions	gap-levels.png,gap-rules.png,gap-lookup.png,gap-extent.png,gap-team.png,gap-campus.png,gap-region.png	../../cases/layout/trees.md,layout.md,marginals.md,updates.md	38
+docs\tutorials\guide\axes\grid.jl	# # 坐标轴、刻度与网格	#en # Axes, ticks and grids	grid.png,zoom.png,regions.png,mask-targets.png	blocks.md,cells.md	6
+docs\tutorials\guide\axes\layers.jl	# # 建图与叠层	#en # Creating plots and adding layers	layers.png,reuse.png	grid.md,updates.md	4
+docs\tutorials\guide\axes\layout.jl	# # 行列布局	#en # Row and column layout	layout-order.png,layout-equal.png,layout.png,layout-spacing.png	gaps.md,marginals.md	15
+docs\tutorials\guide\axes\marginals.jl	# # 边缘坐标轴与外部图表	#en # Marginal axes and external plots	marginals.png,marginals-gaps.png,marginals_zoom.png	gaps.md	17
+docs\tutorials\guide\axes\picking.jl	# # 鼠标定位与图元拾取	#en # Mouse position and glyph picking	picking.png	cells.md,gaps.md	7
+docs\tutorials\guide\axes\updates.jl	# # 更新、显隐与删除	#en # Updates, visibility and removal	before.png,changed.png,resized.png	gaps.md,grid.md	24
+docs\tutorials\guide\glyphs\masks.jl	# # 选择单元格	#en # Selecting cells	masks.png,sparse_pairs.png	../axes/blocks.md,../axes/grid.md,encoding.md	5
+docs\tutorials\guide\glyphs\scales.jl	# # 连续、分类与分箱尺度	#en # Continuous, categorical and binned scales	sales.png,within.png,levels.png,shared.png	../axes/gaps.md,styles.md	2
+docs\tutorials\guide\glyphs\styles.jl	# # 颜色、样式与缺失值	#en # Colors, styles and missing values	theme.png,styles.png,missing.png	../axes/blocks.md,../axes/grid.md	3

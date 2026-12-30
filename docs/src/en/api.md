@@ -1,5 +1,13 @@
 # API reference
 
+| Task | API and arguments | Guides and examples |
+|---|---|---|
+| Locate blocks | [`rowblocks`](@ref) · [`colblocks`](@ref) · [`matrixblocks`](@ref) · [`blockanchor`](@ref) | [Queries](generated/guide/axes/blocks.md) · [Families](generated/cases/layout/blocks.md) · [Subsets](generated/cases/layout/annotations.md) |
+| Choose outlines | [`matrixplot`](@ref) · [`matrixgrid!`](@ref) (`blockvisible`, `blockmask`) · [`Where`](@ref) | [Grids](generated/guide/axes/grid.md) · [Block predicates](generated/guide/axes/blocks.md) · [Cells](generated/guide/glyphs/masks.md) |
+| Set spacing | [`MatrixLayout`](@ref) (`rowgap`, `colgap`) · [`LevelGaps`](@ref) | [Layout](generated/guide/axes/layout.md) · [Categories](generated/guide/axes/gaps.md) · [Trees](generated/cases/layout/trees.md) |
+| Find gaps | [`rowgaps`](@ref) · [`colgaps`](@ref) · [`gapat`](@ref) · [`cellat`](@ref) | [Strips](generated/guide/axes/gaps.md) · [Coordinates](generated/guide/axes/cells.md) · [Picking](generated/guide/axes/picking.md) |
+| Align and update | [`gapvars`](@ref) · [`axisvars`](@ref) · [`updatemeta!`](@ref) · [`notifymeta!`](@ref) | [Margins](generated/guide/axes/marginals.md) · [Updates](generated/guide/axes/updates.md) · [Wind](generated/cases/interaction/picking.md) |
+
 Choose a layer and channel in [Legends and colorbars](generated/guide/legends.md). See [Legend presets](generated/guide/legend_presets.md) to [label the endpoints of a bubble key](generated/guide/legend_presets/bubbles.md) or [customize legends for eight glyphs](generated/guide/legend_presets/gallery.md).
 
 Look up arguments and return values here. The correlation examples show how to [layer the triangles](generated/triangles.md), [draw stepped grids and ellipses](generated/cases/correlation/staircase.md) and [bin correlation strengths and p-values](generated/cases/correlation/significance.md).

@@ -1,0 +1,8 @@
+2026-12-30T18:43:19.5541454+08:00
+julia --project=docs docs/make.jl
+Documenter exit=0
+2026-12-30T18:46:52.1548571+08:00
+npm.cmd --prefix docs run docs:build
+2026-12-30T18:46:52.1573526+08:00
+VitePress exit=0
+2026-12-30T18:47:01.6320601+08:00

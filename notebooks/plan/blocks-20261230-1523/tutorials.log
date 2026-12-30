@@ -1,0 +1,7 @@
+VERSION = v"1.13.5"
+pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
+ci = [5, 7, 10, 1, 3, 6, 4, 2, 9, 8]
+ci[6:10] = [6, 4, 2, 9, 8]
+b.originalcols = [6, 4, 2, 9, 8]
+b.center = [8.0, 8.5]
+readdir() = ["diagonal-blocks.png", "grid.png", "layout.png", "one-block.png", "regions.png", "zoom.png"]

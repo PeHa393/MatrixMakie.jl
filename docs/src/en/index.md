@@ -79,10 +79,10 @@ julia --project=.
     <small>Use real cells from the matrix as legend entries.</small>
     <img src="../generated/cases/custom/comparisons.png" alt="Three enlarged dials show dry-season, wet-season and pooled correlations beside the matrix" loading="lazy">
   </a>
-  <a href="./generated/cases/layout/trees.html">
+  <a href="./generated/cases/layout/trees.html#Hierarchical-gaps-and-diagonal-outlines">
     <span>Flexible layouts &amp; alignment</span>
-    <small>Align trees, color strips and bars with unequal cells.</small>
-    <img src="../generated/cases/layout/trees.png" alt="Dendrograms above and beside a clustered heatmap with one bar per row" loading="lazy">
+    <small>Align leaves and strips with outlined clusters and unequal gaps.</small>
+    <img src="../generated/cases/layout/tree-blocks.png" alt="Two trees and strips align with three outlined blocks. A wider gap separates parent groups." loading="lazy">
   </a>
   <a href="./generated/cases/correlation/significance.html">
     <span>Masks &amp; layers</span>

@@ -65,6 +65,9 @@ xy = cellcenter(dots, 3, 3)
 @assert cellat(dots, xy).value == cellat(stars, xy).value == -0.92
 @assert cellat(review, xy).value == 1
 
+# 首层设置布局、刻度和共享网格。追加层只给自己的 `mask`，无需重复这些设置。要只框对角块，可从任一有效层调用 `matrixgrid!(review; blockvisible=true, blockmask=Diag)`。三层都沿用同一套[网格](grid.md)。
+#en Set layout, ticks and the shared grid on the first layer. Each added layer supplies its own `mask`. Call `matrixgrid!(review; blockvisible=true, blockmask=Diag)` from any live layer to outline diagonal blocks on the [shared grid](grid.md).
+#
 # ## 在已有 Axis 上复用配置
 #en ## Reuse a configuration on an existing Axis
 #

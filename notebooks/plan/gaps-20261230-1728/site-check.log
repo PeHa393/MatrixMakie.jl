@@ -1,0 +1,38 @@
+verified  MatrixMakie.LevelGaps
+verified  MatrixMakie.rowgaps-Tuple{MatrixLayout}
+verified  MatrixMakie.colgaps-Tuple{MatrixLayout}
+verified  MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}
+verified  MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}
+verified layout layout.png SHA-256 434E245FE4195D2C5ABA138CE27E89FF5A742C9B0200C6EC097FA3EBF19A8C6F alt=八行十列分成四块，第三行更高，第三列更宽，交点是 S1 的 F10
+verified layout gap-team.png SHA-256 BA6BF3F3C2732A3E1EFF89EF238C2F113B00C8DD3149F0A3D6BD6A47DCAFE6D3 alt=矩阵右侧逐条标明间隔来源，第一条紫色分隔线标为 team
+verified layout gap-campus.png SHA-256 473AA3031C89849D85F9B569AE00D436BB921C6EB23D8A99FF1AE5355AD435BC alt=第一条线变为绿色，文字改成 campus，其余五处和矩阵位置不变
+verified grid grid.png SHA-256 533D33933F2B55C6F04767485E6AF43C12B10071B2C1E20C4A7CB34573E2183A alt=刻度对准气泡中心，浅灰线分隔单元格，深蓝边框围住四个分块
+verified grid zoom.png SHA-256 A9C02E95297C2E9638CBE0F8B0F83BBB00CBBE9073DBAEA1E4F3B3101CA4592B alt=放大后只显示均值为负的四行和五列，F10 仍比其他列宽
+verified grid regions.png SHA-256 CA7F48F8B4A5CA194C551021921DD10A7AEB2AF073B6B64B6339A83C8A88FEA2 alt=两幅图的上三角气泡位置相同，左图网格完整，右图网格沿对角线呈阶梯状
+verified grid diagonal-blocks.png SHA-256 B17ABB452F65D7F6EBF3C6B664FD3486709F00D3CB86B2215609F655CE4968A7 alt=两个深色方框在中间相接，框外的跨组气泡和全部细格线仍然可见
+verified grid one-block.png SHA-256 57C5814B3DF2C90AF736DE69464A2E6397FEAF0129421EAA3EE005C059B46215 alt=同一矩阵只框出右上方的五行六列
+verified marginals marginals.png SHA-256 EC8C2B2F9238793D21B215C72B61BF9FFB5A55F930FA7D29D87CDA8359F6A35D alt=上方十个点与列中心对齐，右侧八条红蓝密度曲线分别展示每行的取值分布
+verified marginals marginals_zoom.png SHA-256 80CE1F1522866996C52B3EE5CE965CCB495A28711968886550F3D227CA6651E7 alt=左上块放大后，第三列 F10 的均值刚超过零线，第三行 S1 的密度曲线与气泡对齐
+verified updates before.png SHA-256 55B6B69CCE245810E3BD0513479DBA50D78B133F11EF807860748FDFE226F941 alt=白星标记不小于 0.90 的正偏差，S1 的 F10 为红色气泡，带金色复核标记
+verified updates changed.png SHA-256 ECC995904DB6573852B32975455B38E1E99633DA1E97D2A498DBC63822AA4365 alt=第三行加高并改名为 S1a，F10 和 F6 两个蓝色气泡都带有白星
+verified updates resized.png SHA-256 CA830AD40F0A589FE452C69995F5787D4BFB9841EE4D06BC26CAB1270514624F alt=恢复八行十列后，S1a 的 F10 仍有白星，F6 只显示蓝色气泡
+verified cells cells.png SHA-256 113133FF7CE00E458AF9E9FC81FA1DA0D81063D630CE333180CBF4630C85477E alt=橙色外框圈出 S1 的 F10，红色气泡上的白点是格心，橙点是右上角锚点
+verified en/ MatrixMakie.LevelGaps
+verified en/ MatrixMakie.rowgaps-Tuple{MatrixLayout}
+verified en/ MatrixMakie.colgaps-Tuple{MatrixLayout}
+verified en/ MatrixMakie.gapat-Tuple{MatrixLayout, Real, Real}
+verified en/ MatrixMakie.gapvars-Tuple{Makie.Plot{MatrixMakie.matrixplot}, Any}
+verified en/layout layout.png SHA-256 434E245FE4195D2C5ABA138CE27E89FF5A742C9B0200C6EC097FA3EBF19A8C6F alt=Four blocks of bubbles. The taller third row and wider third column intersect at S1 and F10.
+verified en/layout gap-team.png SHA-256 BA6BF3F3C2732A3E1EFF89EF238C2F113B00C8DD3149F0A3D6BD6A47DCAFE6D3 alt=Labels identify each gap. The top purple line marks a change of team.
+verified en/layout gap-campus.png SHA-256 473AA3031C89849D85F9B569AE00D436BB921C6EB23D8A99FF1AE5355AD435BC alt=The top line turns green and reads campus. All other separators and cells stay in place.
+verified en/grid grid.png SHA-256 533D33933F2B55C6F04767485E6AF43C12B10071B2C1E20C4A7CB34573E2183A alt=Ticks align with bubbles. Light gray lines separate cells and dark outlines enclose four blocks.
+verified en/grid zoom.png SHA-256 A9C02E95297C2E9638CBE0F8B0F83BBB00CBBE9073DBAEA1E4F3B3101CA4592B alt=Zooming shows the four rows and five columns with negative means. F10 remains wider.
+verified en/grid regions.png SHA-256 CA7F48F8B4A5CA194C551021921DD10A7AEB2AF073B6B64B6339A83C8A88FEA2 alt=Identical upper-triangle bubbles on a full grid and a staircase grid.
+verified en/grid diagonal-blocks.png SHA-256 B17ABB452F65D7F6EBF3C6B664FD3486709F00D3CB86B2215609F655CE4968A7 alt=Two dark squares meet at one corner. Cross-group bubbles and thin grid lines remain visible outside the squares.
+verified en/grid one-block.png SHA-256 57C5814B3DF2C90AF736DE69464A2E6397FEAF0129421EAA3EE005C059B46215 alt=Only the upper right block of five rows by six columns is outlined.
+verified en/marginals marginals.png SHA-256 EC8C2B2F9238793D21B215C72B61BF9FFB5A55F930FA7D29D87CDA8359F6A35D alt=Ten markers align with column centers. Eight red and blue density curves show the row distributions.
+verified en/marginals marginals_zoom.png SHA-256 80CE1F1522866996C52B3EE5CE965CCB495A28711968886550F3D227CA6651E7 alt=After zooming into the top left block, the F10 mean is just above zero and the S1 density aligns with the third row.
+verified en/updates before.png SHA-256 55B6B69CCE245810E3BD0513479DBA50D78B133F11EF807860748FDFE226F941 alt=White stars flag values of at least 0.90. The red F10 bubble in S1 has a gold review marker.
+verified en/updates changed.png SHA-256 ECC995904DB6573852B32975455B38E1E99633DA1E97D2A498DBC63822AA4365 alt=Row three is taller and relabeled S1a. The blue F10 and F6 bubbles both have stars.
+verified en/updates resized.png SHA-256 CA830AD40F0A589FE452C69995F5787D4BFB9841EE4D06BC26CAB1270514624F alt=Back at eight rows and ten columns, F10 in S1a retains a star while F6 shows only a blue bubble.
+verified en/cells cells.png SHA-256 113133FF7CE00E458AF9E9FC81FA1DA0D81063D630CE333180CBF4630C85477E alt=An orange outline marks F10 in S1. The white dot on the red bubble marks the center and the orange dot the top right corner.

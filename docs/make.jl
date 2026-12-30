@@ -11,11 +11,13 @@ tutorials = [
         "从计数到气泡图" => "bubbles",
     ],
     ("API 解说" => "guide") => [
-        ("网格与坐标轴" => "guide/axes") => [
+        ("布局、网格与坐标轴" => "guide/axes") => [
             "建图与叠层" => "guide/axes/layers",
             "矩阵与行列元数据" => "guide/axes/data",
             "行列布局" => "guide/axes/layout",
             "坐标轴、刻度与网格" => "guide/axes/grid",
+            "分块查询与条件式边框" => "guide/axes/blocks",
+            "块间距与间隙区域" => "guide/axes/gaps",
             "单元格定位与反查" => "guide/axes/cells",
             "边缘坐标轴与外部图表" => "guide/axes/marginals",
             "更新、显隐与删除" => "guide/axes/updates",
@@ -53,7 +55,7 @@ tutorials = [
             "相关强度标记与独立 p 值分档" => "cases/correlation/significance",
         ],
         ("布局与对齐" => "cases/layout") => [
-            "非等宽矩阵、分块间隙与区域筛选" => "cases/layout/blocks",
+            "非等宽矩阵、分块与条件式边框" => "cases/layout/blocks",
             "带分类注释和边缘统计的热图" => "cases/layout/annotations",
             "矩阵与外部聚类树对齐" => "cases/layout/trees",
         ],

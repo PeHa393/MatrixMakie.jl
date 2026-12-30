@@ -96,11 +96,12 @@ nothing # hide
 
 L = MatrixLayout(D; colgroups=:year, colgap=70)
 updatedata!(p => D; layout=L)
-years = unique(cols.year)
-centers = map(years) do year
-    js = findall(==(year), cols.year)
-    (cellcenter(p, 1, first(js))[1] + cellcenter(p, 1, last(js))[1]) / 2
-end
+blocks = colblocks(p)
+years = [b.group for b in blocks]
+centers = [b.center for b in blocks]
+@assert years == [2005, 2006, 2007]
+@assert [length(b.indices) for b in blocks] == [1595, 1652, 1377]
+@assert centers == [797.5, 2491, 4075.5]
 ax.xticks = (centers, string.(years))
 ax.title = "Annual reports   /   Most surveyed localities first"
 fig

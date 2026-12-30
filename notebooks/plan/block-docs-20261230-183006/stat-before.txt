@@ -1,0 +1,8 @@
+ docs/src/api.md                        |   2 +
+ docs/src/en/api.md                     |   2 +
+ docs/tutorials/guide/axes/cells.jl     |   5 ++
+ docs/tutorials/guide/axes/grid.jl      |  73 +++++++++++++--
+ docs/tutorials/guide/axes/layout.jl    | 158 ++++++++++++++++++++++++++++++++-
+ docs/tutorials/guide/axes/marginals.jl |   3 +
+ docs/tutorials/guide/axes/updates.jl   |   3 +
+ 7 files changed, 235 insertions(+), 11 deletions(-)

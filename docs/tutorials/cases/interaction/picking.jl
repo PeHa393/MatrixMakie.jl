@@ -92,8 +92,8 @@ fig
 # ## 悬停时读取整格
 #en ## Read a cell on hover
 #
-# `mousecell(heat)` 按位置查风场。即便指针正压在雨滴上，`c.value` 仍是平均风速。把箭头的弧度角换成从正北顺时针量的吹向角，再用同一格的中心向 `drops` 查询雨量。分组间隙和绘图区外没有单元格，移出时恢复提示。先用 `cellat` 模拟一次悬停。
-#en `mousecell(heat)` looks up wind by position. Even on a drop, `c.value` is the mean speed. Convert the arrow angle to a downwind bearing clockwise from north. Query `drops` at the same cell’s center for rain. The gap and the area outside the axes have no cell, so restore the hint there. Use `cellat` to preview a hover.
+# `mousecell(heat)` 按位置查风场。即便指针正压在雨滴上，`c.value` 仍是平均风速。把箭头的弧度角换成从正北顺时针量的吹向角，再用同一格的中心向 `drops` 查询雨量。只在主图绘图区内查[间隙](../../guide/axes/gaps.md)，行带显示相邻区域 `coast → inland`，移出主图恢复提示。先用 `cellat` 模拟一次悬停。
+#en `mousecell(heat)` looks up wind by position. Even on a drop, `c.value` is the mean speed. Convert the arrow angle to a downwind bearing clockwise from north. Query `drops` at the same cell’s center for rain. Check [gaps](../../guide/axes/gaps.md) only inside the main axes. Show `coast → inland` in the row gap and restore the hint on exit. Use `cellat` to preview a hover.
 
 downwind(c) = mod(round(Int, 90 - rad2deg(c.data.angle)), 360)
 function report(c)
@@ -104,8 +104,21 @@ end
 
 readout = Label(fig[3, 1], report(cellat(heat, xy)); halign=:left,
     tellwidth=false, color="#165F71")
-hover_listener = on(events(fig).mouseposition) do _
-    readout.text = report(mousecell(heat))
+function hover_text(c, position)
+    isnothing(c) || return report(c)
+    hit = gapat(heat, position)
+    (isnothing(hit) || isnothing(hit.row)) && return report(nothing)
+    return "$(hit.row.before.group) → $(hit.row.after.group)"
+end
+strip = only(rowgaps(heat))
+@assert strip.width ≈ 0.2 && strip.center ≈ 3.1
+probe = Point2d(xy[1], strip.center)
+@assert hover_text(cellat(heat, probe), probe) == "coast → inland"
+@assert hover_text(nothing, Point2d(-1, strip.center)) == report(nothing)
+hover_listener = on(events(fig).mouseposition) do pixel
+    box = ax.scene.viewport[]
+    inside = all(minimum(box) .<= pixel .<= maximum(box))
+    readout.text = inside ? hover_text(mousecell(heat), Makie.mouseposition(ax)) : report(nothing)
 end
 @assert occursin("Rain 3.1 mm", readout.text[]) # hide
 
@@ -255,9 +268,11 @@ readout.text = report(nothing)
 # 1. 移到 East Pier 的 14:00，读数栏应显示 10.5、18.2 和 3.1。单击水滴，曲线标题显示 `Rain drop`。
 # 2. 将滑块从 16 拖到 19，确认橙环消失、横虚线上移。回到原环的位置单击，标题改为 `Mean speed`。
 # 3. 单击另一站点，观察两条曲线和时刻竖线。滚轮缩放矩阵，两图的时间范围保持一致。按住 Ctrl 并单击左键可重置视野。
+# 4. 在第四、五站之间悬停，确认显示 `coast → inland`。单击空白带、曲线或滑块，所选站点和时刻应保持不变。移出主图后恢复悬停提示。
 #en 1. Hover over East Pier at 14:00. The readout should show 10.5, 18.2 and 3.1. Click the drop to see `Rain drop` in the lower title.
 #en 2. Drag from 16 to 19. The ring disappears and the dashed line moves up. Click the former ring location to see `Mean speed`.
 #en 3. Click a different station to change the curves and time marker. Zoom the matrix with the wheel. Both panels share the time range. Ctrl-left-click resets the view.
+#en 4. Hover between stations four and five to see `coast → inland`. Clicking the strip, curves or slider should preserve the station and time. Leaving the matrix restores the hint.
 #
 # 结束时关闭窗口，再注销回调。脚本模式下 `wait(screen)` 会等待窗口关闭，REPL 中也可以在操作结束后直接运行最后一行。
 #en Close the window and disconnect the callbacks when done. In a script, `wait(screen)` waits for the window to close. In the REPL you can run just the last line after exploring.

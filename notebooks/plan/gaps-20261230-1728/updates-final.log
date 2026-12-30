@@ -1,0 +1,39 @@
+  Activating project at `E:\Julia_project\MatrixMakie`
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-88cc-7c560d774de2 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\update.png
+tag = "update"
+r.widths[] = [1.0, 0.25]
+r.centers[] = [3.75, 2.125]
+line.arg1[] = [3.75, 2.125]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\rejected.png
+tag = "rejected"
+r.widths[] = [1.0, 0.25]
+r.centers[] = [3.75, 2.125]
+line.arg1[] = [3.75, 2.125]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\recovered.png
+tag = "recovered"
+r.widths[] = [1.0, 0.5]
+r.centers[] = [4.0, 2.25]
+line.arg1[] = [4.0, 2.25]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\fresh.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\level-team-labels.png
+label = :team
+line.arg1[] = [9.25, 7.75, 6.0, 4.25, 2.5, 1.0]
+line.color[] = [:blue, :orange, :orange, :orange, :orange, :orange]
+txt.text[] = ["team", "campus", "region", "campus", "region", "same"]
+txt.arg1[] = Point{2, Float64}[[0.08, 9.25], [0.08, 7.75], [0.08, 6.0], [0.08, 4.25], [0.08, 2.5], [0.08, 1.0]]
+r.levels[] = Union{Nothing, Symbol}[:team, :campus, :region, :campus, :region, nothing]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\gaps-20261230-1728\level-campus-labels.png
+label = :campus
+line.arg1[] = [9.25, 7.75, 6.0, 4.25, 2.5, 1.0]
+line.color[] = [:orange, :orange, :orange, :orange, :orange, :orange]
+txt.text[] = ["campus", "campus", "region", "campus", "region", "same"]
+txt.arg1[] = Point{2, Float64}[[0.08, 9.25], [0.08, 7.75], [0.08, 6.0], [0.08, 4.25], [0.08, 2.5], [0.08, 1.0]]
+r.levels[] = Union{Nothing, Symbol}[:campus, :campus, :region, :campus, :region, nothing]

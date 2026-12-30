@@ -111,12 +111,14 @@ save("annotations.png", fig); # hide
 # ## 放大最后一个块
 #en ## Zoom into the last block
 #
-# 从 `blocks` 取出最后一段显示位置。行从上往下排，纵坐标向上增大，所以纵轴下限取末行的低边界。只调整主轴，观察四个边轴怎样跟随。
-#en Take the last run of display positions from `blocks`. Rows run downward while y increases upward, so the last row supplies the lower y limit. Adjust only the main axis and watch all four margins follow.
+# 从 `matrixblocks` 取得右下块的边界。只改主轴范围，观察四个边轴怎样跟随。这里保留格线和文字，省去块框，让色带直接对准格子。
+#en Read the lower right bounds from `matrixblocks`. Change only the main limits and watch all four margins follow. Keep the cell borders and labels here, leaving the block edges clear next to the strips.
 
-cols, rows = last(x.blocks[]), last(y.blocks[])
-xlims!(ax, x.lo[][first(cols)], x.hi[][last(cols)])
-ylims!(ax, y.lo[][last(rows)], y.hi[][first(rows)])
+b = matrixblocks(heat)[3, 3]
+@assert (b.colblock.lo, b.colblock.hi) == (8.75, 12.75)
+@assert (b.rowblock.lo, b.rowblock.hi) == (0, 4)
+xlims!(ax, b.colblock.lo, b.colblock.hi)
+ylims!(ax, b.rowblock.lo, b.rowblock.hi)
 fig
 save("road.png", fig); # hide
 @assert minimum(top.finallimits[])[1] ≈ x.lo[][9] # hide
@@ -126,8 +128,56 @@ save("road.png", fig); # hide
 # ![只显示 mpg、wt 和 qsec 的三行三列，色带和柱子一起放大，mpg 的横柱仍停在 4](road.png)
 #en ![Only mpg, wt and qsec remain in view. The strips and bars expand with the cells and the mpg count stays at 4.](../../../../generated/cases/layout/road.png)
 #
-# 图里只剩三项，`mpg` 的计数仍是 4。缩放只改变视野。若要只统计这三项，需先取出对应的子矩阵。用 `autolimits!(ax)` 恢复全图。[下一篇](trees.md)将按聚类树的叶序重排，再用色带对照原来的类别。
-#en Only three variables are visible, yet the count for `mpg` is still 4. Zoom changes the view. To summarize just these three variables, subset the matrix first. Restore the full view with `autolimits!(ax)`. [Next](trees.md), order the matrix by tree leaves and compare the clusters with the original families.
+# ## 只用 Road 的三项重算
+#en ## Recompute counts within Road
+#
+# 同样的三行，左边保留全表统计，右边只看另两项。逐行按索引排除自身，避免依赖对角线的数值。`mpg` 在全表中有四项达标，缩放后仍有四项，取子表后只剩 `wt`。
+#en The left view keeps counts against ten other variables. The right compares each row with just two others. Exclude self by index so the calculation works independently of the diagonal values. Four partners qualify for `mpg` before and after zoom. Only `wt` qualifies within Road.
+
+road = view(R, b.originalrows, b.originalcols)
+@assert road == [1 -0.87 0.42; -0.87 1 -0.17; 0.42 -0.17 1]
+partners(M, i) = [j for j in axes(M, 2) if j != i && abs(M[i, j]) >= 0.70]
+@assert labels[partners(R, 1)] == ["cyl", "disp", "hp", "wt"]
+local_counts = [length(partners(road, i)) for i in axes(road, 1)]
+@assert local_counts == [1, 1, 0]
+ids = b.originalrows
+names3 = labels[ids]
+trio = MatrixData(road; rownames=names3, colnames=names3,
+                  rowweights=space[ids], colweights=space[ids])
+compare = Figure(size=(940, 340), fontsize=15)
+for (k, title) in enumerate(("A   Zoom   /   10 partners", "B   Road   /   2 partners"))
+    panel = Axis(compare[1, 2k-1]; title)
+    data, layout = k == 1 ? (D, L) : (trio, MatrixLayout(trio))
+    q = matrixplot!(panel, data; layout, matrixticks=true, gridvisible=true,
+        gridcolor=:white, colormap=:RdBu, encode=(color=:value => Scale(domain=(-1, 1)),))
+    block = last(matrixblocks(q))
+    xlims!(panel, block.colblock.lo, block.colblock.hi)
+    ylims!(panel, block.rowblock.lo, block.rowblock.hi)
+    bars = marginalaxis(compare[1, 2k], q, :row; xticks=0:2:6, xlabel="|r| ≥ 0.70")
+    vars = axisvars(q, :row)
+    n = k == 1 ? counts[][b.rows] : local_counts
+    centers = vars.centers[][block.rows]
+    barplot!(bars, centers, n; direction=:x, width=space[ids], color="#436883")
+    text!(bars, n, centers; text=string.(n), offset=(6, 0), align=(:left, :center),
+          xautolimits=false, yautolimits=false)
+    xlims!(bars, 0, 6)
+    hideydecorations!(bars)
+    colsize!(compare.layout, 2k, 130)
+    for (i, r) in enumerate(block.rows), (j, s) in enumerate(block.cols)
+        item = cellat(q, cellcenter(q, r, s))
+        @assert (item.rowname, item.colname, item.value) == (names3[i], names3[j], road[i, j])
+    end
+end
+save("road-counts.png", compare); # hide
+for (side, dim) in ((top,1), (col,1), (row,2), (right,2)) # hide
+    @assert all(f -> f(side.scene.viewport[])[dim] == f(ax.scene.viewport[])[dim], (minimum, maximum)) # hide
+end # hide
+
+# ![两张 Road 热图相同。全表统计的 mpg 柱长为 4，子表的三根柱长为 1、1、0](road-counts.png)
+#en ![Identical Road cells. The full mpg count is four. The subset counts are one, one and zero.](../../../../generated/cases/layout/road-counts.png)
+#
+# 用 `autolimits!(ax)` 恢复全图。[下一篇](trees.md)将按聚类树的叶序重排，再用色带对照原来的类别。
+#en Restore the full view with `autolimits!(ax)`. [Next](trees.md), order the matrix by tree leaves and compare the clusters with the original families.
 #
 # API 速查　[`marginalaxis`](@ref) · [`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`matrixlegend`](@ref)
 #en API reference　[`marginalaxis`](@ref) · [`axisvars`](@ref) · [`axismeta`](@ref) · [`axisstat`](@ref) · [`matrixlegend`](@ref)

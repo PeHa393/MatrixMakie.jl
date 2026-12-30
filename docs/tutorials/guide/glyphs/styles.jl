@@ -90,5 +90,8 @@ save("missing.png", fig); # hide
 # 更新本层 `style` 不会重写建图时其他层继承的默认值。共享格线与块边框用 [`matrixgrid!`](../axes/grid.md) 修改。
 #en Changing a layer’s `style` leaves the original shared defaults intact. Use [`matrixgrid!`](../axes/grid.md) to edit shared grid lines and block outlines.
 #
+# 图元描边跟随本层图元。共享块框用 [`matrixgrid!`](@ref) 统一设置 `blockcolor` 和 `blockwidth`。例如 `matrixgrid!(p; blockvisible=true, blockmask=Diag, blockcolor=:navy, blockwidth=2)` 只给[对角块](../axes/blocks.md)加深蓝框。
+#en Glyph strokes belong to a layer. Set one `blockcolor` and `blockwidth` for shared outlines with [`matrixgrid!`](@ref). For example, `matrixgrid!(p; blockvisible=true, blockmask=Diag, blockcolor=:navy, blockwidth=2)` outlines only the [diagonal blocks](../axes/blocks.md) in navy.
+#
 # API 速查　[`matrixplot`](@ref) · [`Layer`](@ref) · [`Scale`](@ref) · [`matrixgrid!`](@ref)
 #en API reference　[`matrixplot`](@ref) · [`Layer`](@ref) · [`Scale`](@ref) · [`matrixgrid!`](@ref)

@@ -87,5 +87,8 @@ save("sparse_pairs.png", fig2); # hide
 # `Nonzero(:name)` 检查指定矩阵里的原值，只保留有限非零数。显式存储的零、`missing`、`NaN` 和无穷值都跳过。若要改变格线覆盖区域，另设 [`gridmask`](../axes/grid.md)。
 #en `Nonzero(:name)` tests raw entries in the named matrix and keeps finite nonzero numbers. It skips stored zeros, `missing`, `NaN` and infinities. Configure [`gridmask`](../axes/grid.md) separately to change the grid coverage.
 #
+# 此处有 12 个对角格和 3 个对角块。`mask=Where(c -> c.rowgroup == c.colgroup)` 逐格选值，`blockmask=Where(b -> b.rowgroup == b.colgroup)` 只选块框。`Nonzero` 只能筛单元格。对照[三种选择](../axes/grid.md)与[重复组名](../axes/blocks.md)。
+#en There are 12 diagonal cells and three diagonal blocks. `mask=Where(c -> c.rowgroup == c.colgroup)` selects cells. `blockmask=Where(b -> b.rowgroup == b.colgroup)` selects outlines. `Nonzero` applies only to cells. Compare [three selections](../axes/grid.md) and [repeated groups](../axes/blocks.md).
+#
 # API 速查　[`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref) · [`Where`](@ref) · [`Nonzero`](@ref)
 #en API reference　[`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref) · [`Where`](@ref) · [`Nonzero`](@ref)

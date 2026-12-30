@@ -65,6 +65,18 @@ c = cellat(p, cellcenter(p, 3, 3))
 @assert (c.value, c.data.flag) == (-0.92, true)
 @assert (c.rowdata.weight, c.coldata.negative) == (1.5, true)
 
+# 在[多级间距示例](gaps.md)中，字段也按原始行号存储。排序后 S6 紧挨 S1。`group` 从 A 变到 B，形成块边界。依次比较地区、校区和班级，前两项相同，班级决定距离。建图后两轴字段名集合固定，需要的字段应事先给齐。
+#en In the [hierarchical spacing example](gaps.md), store fields by input row. Sorting places S6 next to S1. The change of `group` from A to B creates a boundary. Region and campus agree, so team determines its width. Supply the fields up front because the field names on each axis are fixed at creation.
+#
+# | 原始行 | 样本 | 组 | 地区 | 校区 | 班级 |
+# |---|---|---|---|---|---|
+# | 6 | S6 | A | east | 1 | u |
+# | 1 | S1 | B | east | 1 | v |
+#en | Input row | Sample | Group | Region | Campus | Team |
+#en |---|---|---|---|---|---|
+#en | 6 | S6 | A | east | 1 | u |
+#en | 1 | S1 | B | east | 1 | v |
+#
 # ## 稀疏输入
 #en ## Sparse input
 #

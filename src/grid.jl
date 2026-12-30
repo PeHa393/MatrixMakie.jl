@@ -1,5 +1,6 @@
 const GRID_DEFAULTS = (gridvisible=false, gridcolor=:gray80, gridwidth=0.5,
-                       blockvisible=false, blockcolor=:black, blockwidth=1.5, gridmask=nothing)
+                       blockvisible=false, blockcolor=:black, blockwidth=1.5,
+                       gridmask=nothing, blockmask=nothing)
 const GRID_KEYS = keys(GRID_DEFAULTS)
 
 function checked_grid(options)
@@ -24,7 +25,7 @@ function grid_options(theme, style, kwargs)
         value = get(fields_of(get(style,kind,(;))),field,value)
         out = merge(out, (; name => get(kwargs,name,value)))
     end
-    return checked_grid(merge(out, (gridmask=get(kwargs,:gridmask,nothing),)))
+    return merge(out, (gridmask=get(kwargs,:gridmask,nothing), blockmask=get(kwargs,:blockmask,nothing)))
 end
 
 # Merge touching intervals along each direction. Positive gaps split the lines.
@@ -74,6 +75,37 @@ function grid_segments(L, blocks, mask=nothing)
     return points
 end
 
+block_segments(L, ::Nothing) = grid_segments(L, true)
+
+function block_segments(L, mask)
+    # Sort by direction, fixed coordinate and interval start so shared edges merge once.
+    edges = Tuple{Bool,Float64,Float64,Float64}[]
+    for b in selected_blocks(matrixblocks(L), mask)
+        x, y = b.colblock, b.rowblock
+        push!(edges, (true,x.lo,y.lo,y.hi), (true,x.hi,y.lo,y.hi),
+                     (false,y.lo,x.lo,x.hi), (false,y.hi,x.lo,x.hi))
+    end
+    points = Makie.Point2d[]
+    sort!(edges)
+    i = 1
+    while i <= length(edges)
+        vertical, fixed, lo, hi = edges[i]
+        i += 1
+        while i <= length(edges)
+            v, f, a, b = edges[i]
+            v == vertical && f == fixed && a <= hi || break
+            hi = max(hi, b)
+            i += 1
+        end
+        if vertical
+            push!(points, Makie.Point2d(fixed,lo), Makie.Point2d(fixed,hi))
+        else
+            push!(points, Makie.Point2d(lo,fixed), Makie.Point2d(hi,fixed))
+        end
+    end
+    return points
+end
+
 function native_grid!(ctx, active)
     ax, saved = ctx.axis, ctx.grid.restored
     if active
@@ -100,16 +132,20 @@ function native_grid!(ctx, active)
     end
 end
 
-function install_grid!(ctx)
+function install_grid!(ctx, o=ctx.grid.options)
     g, ax, grid = ctx.graph, ctx.axis, ctx.grid
-    o = grid.options
-    o.gridvisible || o.blockvisible || return
+    active = o.gridvisible || o.blockvisible
+    # Resolve user predicates before installing either decoration or changing native grids.
+    points = active ? block_segments(g.geometry[], o.blockmask) : nothing
+    grid.options = o
+    active || return
     native_grid!(ctx,true)
     Makie.add_input!((_,x) -> Ref{Any}(x),g,:gridmask,o.gridmask)
     map!(g, [:geometry,:gridmask], :gridpoints) do L, mask
         grid_segments(L,false,mask)
     end
-    map!(L -> grid_segments(L,true), g, :geometry, :blockpoints)
+    Makie.add_input!(g, :blockmask, Ref{Any}(o.blockmask))
+    map!(block_segments, g, [:geometry,:blockmask], :blockpoints; init=points)
     for kind in (:grid,:block)
         flag = Symbol(kind,:visible)
         show = Symbol(:show_,kind)
@@ -131,20 +167,43 @@ function install_grid!(ctx)
     sync_draw_order!(ax.scene)
 end
 
-"""Change shared grid or block options from any live layer. Use gridmask=Lower, Upper | Diag or nothing."""
+"""
+    matrixgrid!(p; gridvisible, gridmask, blockvisible, blockmask, ...)
+
+Change the shared grid from any live layer. Omitted options keep their values.
+`gridmask` selects cell borders using structural regions such as `Upper | Diag`.
+
+`blockmask` selects outlines independently of cell borders and glyphs. Use
+`nothing` for all blocks, a vector of display block coordinates such as
+`[(1,2)]` for specific blocks, or `[]` for none. Coordinates are copied and
+deduplicated. Invalid coordinates prevent a layout update until you change
+the selection. Regions compare block numbers and combine with [`Where`](@ref)
+using `&`, `|` and `!`. Resubmit predicates after changing external state.
+All selected blocks share `blockcolor` and `blockwidth`. Enable outlines with
+`blockvisible=true`.
+
+    matrixgrid!(p; blockvisible=true, blockmask=Diag)
+    matrixgrid!(p; blockmask=Where(b -> b.rowgroup == b.colgroup))
+"""
 function matrixgrid!(p::MatrixPlot; kwargs...)
     issubset(keys(kwargs),GRID_KEYS) || throw(ArgumentError("unknown matrix grid option"))
     ctx = matrix_context(p)
     grid = ctx.grid
     old = grid.options
     o = checked_grid(merge(old,(;kwargs...)))
-    grid.options = o
+    if haskey(kwargs, :blockmask)
+        o = merge(o, (blockmask=checked_blockmask(ctx.graph.geometry[], o.blockmask),))
+    end
     if isempty(grid.plots)
-        install_grid!(ctx)
+        install_grid!(ctx, o)
     else
+        grid.options = o
         active = o.gridvisible || o.blockvisible
         active == (old.gridvisible || old.blockvisible) || native_grid!(ctx,active)
-        Makie.update!(ctx.graph; o.gridvisible,o.blockvisible,o.gridmask)
+        # A fresh Ref also invalidates a resubmitted predicate that reads external state.
+        patch = haskey(kwargs, :blockmask) ? (blockmask=Ref{Any}(o.blockmask),) : (;)
+        Makie.update!(ctx.graph; o.gridvisible, o.blockvisible, o.gridmask, patch...)
+        haskey(kwargs, :blockmask) && ctx.graph.blockpoints[]
         for (kind,lines) in zip((:grid,:block),grid.plots)
             Makie.update!(lines; color=o[Symbol(kind,:color)],linewidth=o[Symbol(kind,:width)])
         end

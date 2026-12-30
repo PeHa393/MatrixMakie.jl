@@ -1,0 +1,11 @@
+2026-12-30T18:30:31.7590019+08:00
+VERSION = v"1.13.5"
+Base.active_project() = "E:\\Julia_project\\MatrixMakie\\docs\\Project.toml"
+pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
+pkgversion(CairoMakie.Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(Literate) = v"2.21.1"
+pkgversion(Documenter) = v"1.20.0"
+pkgversion(DocumenterVitepress) = v"0.3.10"
+exit=0
+2026-12-30T18:30:36.0020247+08:00

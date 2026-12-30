@@ -1,0 +1,21 @@
+  Activating project at `E:\Julia_project\MatrixMakie`
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-4b4f-bce5e19a6b56 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                           | Pass  Total  Time
+Gaps 1. Boundary rules in display order |   93     93  3.0s
+Test Summary:                                     |  Pass  Total  Time
+Gaps 2. Strips and complementary data coordinates | 18275  18275  8.4s
+Test Summary:                                         | Pass  Total  Time
+Gaps 3. First changed field at each existing boundary |  259    259  2.9s
+Test Summary:                                 | Pass  Total   Time
+Gaps 4. Shared rules, validation and lifetime |   93     93  13.8s
+Test Summary:                                          | Pass  Total  Time
+Gaps 5. Metadata dependencies, equal widths and scales |  144    144  4.2s
+Test Summary:                              | Pass  Total  Time
+Gaps 6. Reorder, resize and external state |   27     27  3.3s
