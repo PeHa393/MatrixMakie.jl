@@ -1,6 +1,6 @@
 name = "MatrixMakie"
 uuid = "a4e66856-0b46-48f6-9c9c-aae01ce4e96a"
-version = "1.0.0-DEV"
+version = "0.1.0"
 authors = ["Peter Hank <peter20020220@gmail.com> and contributors"]
 
 [deps]
