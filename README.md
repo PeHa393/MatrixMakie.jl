@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/img/main@2x.png" width="880" alt="MatrixMakie.jl">
+  <img src="docs/img/main@2x.png" width="600" alt="MatrixMakie.jl">
 </p>
 
 <p align="center">
