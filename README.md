@@ -17,14 +17,29 @@ MatrixMakie is a Julia package for visualizing square, rectangular, and sparse m
 
 ## Installation
 
-Use Julia 1.13 or a later 1.x release. Clone or download this repository, then run these commands from the directory containing `Project.toml`.
+Use Julia 1.13 or a later 1.x release.
+
+### Install by name with Pkg.add (not yet available)
+
+Once MatrixMakie is registered in Julia’s General registry, run these commands in Julia.
+
+```julia
+using Pkg
+Pkg.add(["MatrixMakie", "CairoMakie"])
+```
+
+### Clone from GitHub (available now)
+
+Run these commands in a terminal to clone the development version and start Julia.
 
 ```sh
+git clone https://github.com/PeHa393/MatrixMakie.jl.git
+cd MatrixMakie.jl
 julia --project=. -e "using Pkg; Pkg.instantiate()"
 julia --project=.
 ```
 
-The first command installs the project dependencies, including CairoMakie for static figures. On subsequent visits, run just the second command from the same directory to start Julia.
+`Pkg.instantiate()` installs the project dependencies, including CairoMakie for static figures. For later sessions, run `julia --project=.` in the `MatrixMakie.jl` directory.
 
 ## Quick start
 

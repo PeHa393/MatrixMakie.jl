@@ -17,14 +17,29 @@ MatrixMakie 是基于 Makie 的 Julia 矩阵可视化包，支持方阵、矩形
 
 ## 安装
 
-请使用 Julia 1.13 或更高的 1.x 版本。克隆或下载本仓库后，在包含 `Project.toml` 的仓库根目录运行以下命令。
+请使用 Julia 1.13 或更高的 1.x 版本。
+
+### 通过 Pkg.add 按包名安装（尚未开通）
+
+MatrixMakie 注册到 Julia 的 General 注册表后，即可在 Julia 中运行以下命令。
+
+```julia
+using Pkg
+Pkg.add(["MatrixMakie", "CairoMakie"])
+```
+
+### 从 GitHub 克隆（当前可用）
+
+在终端中运行以下命令，克隆开发版并启动 Julia。
 
 ```sh
+git clone https://github.com/PeHa393/MatrixMakie.jl.git
+cd MatrixMakie.jl
 julia --project=. -e "using Pkg; Pkg.instantiate()"
 julia --project=.
 ```
 
-第一条命令安装项目依赖，包括绘制静态图片的 CairoMakie。以后在同一目录运行第二条命令即可启动 Julia。
+`Pkg.instantiate()` 会安装项目依赖，包括绘制静态图片的 CairoMakie。以后在 `MatrixMakie.jl` 目录中运行 `julia --project=.` 即可。
 
 ## 快速上手
 

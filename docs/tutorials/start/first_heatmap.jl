@@ -7,26 +7,30 @@
 # ## 从源码构建
 #en ## Build from source
 #
-# 在包含 `Project.toml` 和 `src/MatrixMakie.jl` 的仓库根目录打开终端，依次执行以下两行命令。
-#en Open a terminal at the repository root, where you’ll find `Project.toml` and `src/MatrixMakie.jl`. Run these two commands in order.
+# 在终端中从 GitHub 克隆开发版，进入仓库目录并启动 Julia。如果已经克隆了仓库，直接在仓库根目录运行最后两条命令。
+#en In a terminal, clone the development version from GitHub, enter the repository, and start Julia. If you already have a clone, run only the last two commands from the repository root.
 #
 # ```sh
+# git clone https://github.com/PeHa393/MatrixMakie.jl.git
+# cd MatrixMakie.jl
 # julia --project=. -e "using Pkg; Pkg.instantiate()"
 # julia --project=.
 # ```
 #en ```sh
+#en git clone https://github.com/PeHa393/MatrixMakie.jl.git
+#en cd MatrixMakie.jl
 #en julia --project=. -e "using Pkg; Pkg.instantiate()"
 #en julia --project=.
 #en ```
 #
-# 第一行安装项目依赖并预编译，依赖中已经包含用于静态绘图的 CairoMakie。以后在同一目录执行第二行即可。看到 `julia>` 提示符后，直接跳到「绘制第一张热图」。
-#en The first command installs and precompiles the dependencies, including CairoMakie for static plots. On later visits, run just the second command in the same directory. At the `julia>` prompt, skip ahead to “Draw your first heatmap”.
+# `Pkg.instantiate()` 会安装并预编译项目依赖，包括用于静态绘图的 CairoMakie。以后在同一目录运行 `julia --project=.` 即可。看到 `julia>` 提示符后，直接跳到「绘制第一张热图」。
+#en `Pkg.instantiate()` installs and precompiles the dependencies, including CairoMakie for static plots. On later visits, run `julia --project=.` in the same directory. At the `julia>` prompt, skip ahead to “Draw your first heatmap”.
 #
 # ## 通过 Pkg 安装（正式版发布后）
 #en ## Install with Pkg (after release)
 #
-# 正式版注册到 Julia 的 General 注册表后，可直接在自己的 Julia 项目中运行以下命令，跳过源码构建。
-#en Once MatrixMakie is registered in Julia’s General registry, you can skip the source build and run the following in your Julia project.
+# 按包名安装尚未开通。MatrixMakie 注册到 Julia 的 General 注册表后，可直接在自己的 Julia 项目中运行以下命令，跳过源码构建。
+#en Installation by name is not yet available. Once MatrixMakie is registered in Julia’s General registry, you can skip the source build and run the following in your Julia project.
 #
 # ```julia
 # using Pkg

@@ -34,7 +34,7 @@ hero:
       <h2>Installation</h2>
       <div class="install-option">
         <details>
-          <summary>Install with Pkg <small>Julia 1.13+ · After registration</small></summary>
+          <summary>Pkg.add <small>By name · Not yet available</small></summary>
 
 ~~~julia
 using Pkg
@@ -46,9 +46,11 @@ Pkg.add(["MatrixMakie", "CairoMakie"])
       </div>
       <div class="install-option">
         <details>
-          <summary>Build from source <small>Dev version · Repository root</small></summary>
+          <summary>Clone from GitHub <small>Julia 1.13+ · Available now</small></summary>
 
 ~~~sh
+git clone https://github.com/PeHa393/MatrixMakie.jl.git
+cd MatrixMakie.jl
 julia --project=. -e "using Pkg; Pkg.instantiate()"
 julia --project=.
 ~~~

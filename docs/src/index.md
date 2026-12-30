@@ -34,7 +34,7 @@ hero:
       <h2>安装方式</h2>
       <div class="install-option">
         <details>
-          <summary>Pkg 安装 <small>Julia 1.13+ · 注册到 General 后</small></summary>
+          <summary>Pkg.add <small>按包名安装 · 尚未开通</small></summary>
 
 ~~~julia
 using Pkg
@@ -46,9 +46,11 @@ Pkg.add(["MatrixMakie", "CairoMakie"])
       </div>
       <div class="install-option">
         <details>
-          <summary>源码构建 <small>当前开发版 · 在仓库根目录运行</small></summary>
+          <summary>从 GitHub 克隆 <small>Julia 1.13+ · 当前可用</small></summary>
 
 ~~~sh
+git clone https://github.com/PeHa393/MatrixMakie.jl.git
+cd MatrixMakie.jl
 julia --project=. -e "using Pkg; Pkg.instantiate()"
 julia --project=.
 ~~~
