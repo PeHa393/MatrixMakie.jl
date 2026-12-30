@@ -1,0 +1,13 @@
+2026-12-28T20:22:08.7491716+08:00 PID=33500 E:\Julia_project\MatrixMakie
+  Activating project at `E:\Julia_project\MatrixMakie`
+dir = "E:\\Julia_project\\MatrixMakie\\notebooks\\plan\\figure\\glyphs-probe-31545547515900"
+original = [0.25, NaN]
+legend = ColorTypes.RGBA{Float32}[RGBA(0.23022275, 0.32129723, 0.545488, 1.0), RGBA(0.4509804, 0.4509804, 0.4509804, 1.0)]
+original = [0.25, NaN]
+legend = ColorTypes.RGBA{Float32}[RGBA(0.4934215, 0.01152425, 0.65803224, 1.0), RGBA(0.4509804, 0.4509804, 0.4509804, 1.0)]
+Pen lacks linestyle MethodError
+stick.linestyle[] = nothing
+base.linestyle[] = Linestyle(Float32[0.0, 3.0, 6.0])
+dash GL ink 60 / 100 SVG dash=true
+nothing GL ink 100 / 100 SVG dash=false
+2026-12-28T20:22:33.3978760+08:00 exit 0

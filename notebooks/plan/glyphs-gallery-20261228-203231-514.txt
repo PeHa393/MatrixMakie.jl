@@ -1,0 +1,54 @@
+2026-12-28T20:32:31.5175301+08:00 PID=31168 E:\Julia_project\MatrixMakie
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: MethodError: Cannot `convert` an object of type 
+  Int64 to an object of type 
+  Union{Makie.Automatic, Float64, Symbol}
+The function `convert` exists, but no method is defined for this combination of argument types.
+
+Closest candidates are:
+  convert(::Type{T}, !Matched::T) where T
+   @ Base Base_compiler.jl:136
+
+Stacktrace:
+  [1] Observable{Union{Makie.Automatic, Float64, Symbol}}(val::Any; ignore_equal_values::Bool)
+    @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:80
+  [2] Observable{Union{Makie.Automatic, Float64, Symbol}}(val::Any)
+    @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:78
+  [3] init_observable!(block::Any, key::Symbol, OT::Any, value::Any)
+    @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:595
+  [4] _block(T::Type{Axis}, fig_or_scene::Figure, args::Vector{Any}, kwdict::Dict{Symbol, Any}, bbox::Nothing; kwdict_complete::Bool)
+    @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:373
+  [5] _block
+    @ E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:321 [inlined]
+  [6] #_block#1678
+    @ E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:266 [inlined]
+  [7] _block(::Type{Axis}, ::GridPosition; kwargs::@Kwargs{xautolimitmargin::Tuple{Int64, Int64}, yautolimitmargin::Tuple{Int64, Int64}, xticksvisible::Bool, yticksvisible::Bool, xgridvisible::Bool, ygridvisible::Bool, xticklabelrotation::Int64, xticklabelsize::Int64, yticklabelsize::Int64, xaxisposition::Symbol, xticklabelcolor::Symbol, yticks::Tuple{StepRangeLen{Float64, Base.TwicePrecision{Float64}, Base.TwicePrecision{Float64}, Int64}, Vector{Makie.RichText}}, yticklabelcolor::Symbol, yticklabelspace::Int64, yticklabelpad::Int64, xticklabelspace::Int64, xticklabelpad::Int64})
+    @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:260
+  [8] _block
+    @ E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:251 [inlined]
+  [9] #_#1676
+    @ E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:242 [inlined]
+ [10] Block
+    @ E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:241 [inlined]
+ [11] matrixplot(data::MatrixData{@NamedTuple{value::Matrix{Float64}}, @NamedTuple{colnames::Vector{String}}, @NamedTuple{rowdata::@NamedTuple{}, coldata::@NamedTuple{}, rownames::Base.OneTo{Int64}, colnames::Vector{String}, rowweights::Vector{Float64}, colweights::Vector{Float64}}}; axis::@NamedTuple{xticksvisible::Bool, yticksvisible::Bool, xgridvisible::Bool, ygridvisible::Bool, xticklabelrotation::Int64, xticklabelsize::Int64, yticklabelsize::Int64, xaxisposition::Symbol, xticklabelcolor::Symbol, yticks::Tuple{StepRangeLen{Float64, Base.TwicePrecision{Float64}, Base.TwicePrecision{Float64}, Int64}, Vector{Makie.RichText}}, yticklabelcolor::Symbol, yticklabelspace::Int64, yticklabelpad::Int64, xticklabelspace::Int64, xticklabelpad::Int64}, figure::@NamedTuple{size::Tuple{Int64, Int64}, figure_padding::NTuple{4, Int64}}, legend::Nothing, matrixticks::Bool, kwargs::@Kwargs{glyph::Sector, encode::@NamedTuple{fraction::Pair{Source{typeof(abs)}, Scale{typeof(identity), Tuple{Int64, Int64}, Tuple{Int64, Int64}, Symbol}}, color::Pair{Source{typeof(sign)}, Levels{Tuple{Int64, Int64, Int64}, Tuple{Symbol, Symbol, Symbol}}}}, mask::Where{var"#18#19"}, gridvisible::Bool, gridwidth::Float64, gridcolor::Symbol})
+    @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:257
+ [12] matrixplot
+    @ E:\Julia_project\MatrixMakie\src\recipe.jl:255 [inlined]
+ [13] #matrixplot#107
+    @ E:\Julia_project\MatrixMakie\src\recipe.jl:70 [inlined]
+ [14] directions(; control::Bool)
+    @ Main E:\Julia_project\MatrixMakie\examples\builtin_glyphs.jl:23
+ [15] directions
+    @ E:\Julia_project\MatrixMakie\examples\builtin_glyphs.jl:14 [inlined]
+ [16] gallery(out::String)
+    @ Main E:\Julia_project\MatrixMakie\examples\builtin_glyphs.jl:45
+ [17] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\builtin_glyphs.jl:71
+ [18] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [19] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [20] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\builtin_glyphs.jl:70
+2026-12-28T20:32:40.1506572+08:00 exit 1

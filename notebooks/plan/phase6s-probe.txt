@@ -1,0 +1,161 @@
+2026-12-28T15:09:49.1025089+08:00 julia --startup-file=no --project=. test/phase6s_probe.jl
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+single (115, 115) Nothing #0
+
+6S native backends: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:30
+  Expression: hit()
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Point{2, Float64}}}}})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:30
+   [3] screen6s(run::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Point{2, Float64}}}}}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] native6s()
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:23
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:1961
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+single curves=3 images=0
+┌ Warning: Picking not supported yet by CairoMakie
+└ @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\interaction\events.jl:63
+single (115, 115) Nothing #0
+
+6S native backends: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:40
+  Expression: hit()
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Point{2, Float64}}}}})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:40
+   [3] screen6s(run::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Point{2, Float64}}}}}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] native6s()
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:23
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:1961
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+array ErrorException No recipe for poly with args: Tuple{Vector{BezierPath}}
+points (115, 115) Nothing #0
+
+6S native backends: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:30
+  Expression: hit()
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Vector{Point{2, Float64}}}}}})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:30
+   [3] screen6s(run::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Vector{Point{2, Float64}}}}}}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] native6s()
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:23
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:1961
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+points curves=0 images=0
+points (115, 115) Nothing #0
+
+6S native backends: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:40
+  Expression: hit()
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Vector{Point{2, Float64}}}}}})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:40
+   [3] screen6s(run::var"#native6s##0#native6s##1"{String, Poly{Tuple{Vector{Vector{Point{2, Float64}}}}}}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] native6s()
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:23
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:1961
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+open (100, 150) Nothing #0
+
+6S native backends: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:30
+  Expression: hit()
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#native6s##0#native6s##1"{String, Lines{Tuple{Vector{Point{2, Float64}}}}})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:30
+   [3] screen6s(run::var"#native6s##0#native6s##1"{String, Lines{Tuple{Vector{Point{2, Float64}}}}}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] native6s()
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:23
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:1961
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+open curves=0 images=0
+open (100, 150) Nothing #0
+
+6S native backends: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:40
+  Expression: hit()
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#native6s##0#native6s##1"{String, Lines{Tuple{Vector{Point{2, Float64}}}}})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:40
+   [3] screen6s(run::var"#native6s##0#native6s##1"{String, Lines{Tuple{Vector{Point{2, Float64}}}}}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] native6s()
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:23
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:1961
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+direct marker k=1 delta=0
+direct marker k=2 delta=24
+direct marker k=3 delta=48
+direct marker k=4 delta=72
+direct marker k=1 delta=72
+direct marker k=2 delta=72
+Test Summary:      | Pass  Fail  Total   Time
+6S native backends |   12     6     18  14.0s
+RNG of the outermost testset: Random.Xoshiro(0x3a59841793ef47e1, 0x21e25d1adf660084, 0xcd8f2123f1a236e6, 0xa27200e07de7e8d3, 0x14ea473f5ba3b9b0)
+ERROR: LoadError: Some tests did not pass: 12 passed, 6 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6s_probe.jl:60
+2026-12-28T15:10:16.0780651+08:00 test/phase6s_probe.jl exit 1

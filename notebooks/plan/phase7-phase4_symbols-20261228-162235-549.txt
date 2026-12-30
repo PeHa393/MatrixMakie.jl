@@ -1,0 +1,7 @@
+2026-12-28T16:22:35.5491271+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase4_symbols.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b4.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b6-070.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e2-080.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-p-bins.png
+2026-12-28T16:23:11.5252671+08:00 exit 0

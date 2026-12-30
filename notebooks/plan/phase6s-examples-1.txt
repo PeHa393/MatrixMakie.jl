@@ -1,0 +1,116 @@
+2026-12-28T15:30:31.0373300+08:00 julia --startup-file=no --project=. examples/phase2_layers.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-01-star.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-02-threshold.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-03-after-delete.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-04-rejected.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-05-resized.png
+2026-12-28T15:30:53.4153219+08:00 examples/phase2_layers.jl exit 0
+2026-12-28T15:30:53.4200402+08:00 julia --startup-file=no --project=. examples/phase3_heatmap.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-01-full.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-02-masked.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-03-empty.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-04-updated.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-05-missing.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-06-circles.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-07-a2.png
+2026-12-28T15:31:19.5240851+08:00 examples/phase3_heatmap.jl exit 0
+2026-12-28T15:31:19.5255599+08:00 julia --startup-file=no --project=. examples/phase4_symbols.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b4.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b6-070.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e2-080.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-p-bins.png
+2026-12-28T15:31:44.2967532+08:00 examples/phase4_symbols.jl exit 0
+2026-12-28T15:31:44.2983129+08:00 julia --startup-file=no --project=. examples/phase4_regions.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a4.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a5.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a6.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a7.png
+2026-12-28T15:32:10.5485205+08:00 examples/phase4_regions.jl exit 0
+2026-12-28T15:32:10.5498448+08:00 julia --startup-file=no --project=. examples/phase4_samples.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-samples.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-cells-rejected.png
+2026-12-28T15:32:33.1144832+08:00 examples/phase4_samples.jl exit 0
+2026-12-28T15:32:33.1155121+08:00 julia --startup-file=no --project=. examples/phase5_regions.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a4.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a5.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a6.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a7.png
+2026-12-28T15:33:03.0532480+08:00 examples/phase5_regions.jl exit 0
+2026-12-28T15:33:03.0543035+08:00 julia --startup-file=no --project=. examples/phase5_tree.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-weighted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-gapped.png
+2026-12-28T15:33:25.8017191+08:00 examples/phase5_tree.jl exit 0
+2026-12-28T15:33:25.8032628+08:00 julia --startup-file=no --project=. examples/phase6_flow.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-fixed-9388850093100.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-fixed-9388850093100.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-initial-9392272314700.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-replaced-9394555603500.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-notified-9394830244300.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-independent-9394983939200.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-joint-9395162730500.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-groups.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-percentile.png
+2026-12-28T15:33:58.0880755+08:00 examples/phase6_flow.jl exit 0
+2026-12-28T15:33:58.0891577+08:00 julia --startup-file=no --project=. examples/phase6_weighted.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-wide-14264164842800.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-tall.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-tall-14264956414800.png
+2026-12-28T15:34:19.4020950+08:00 examples/phase6_weighted.jl exit 0
+2026-12-28T15:34:19.4030758+08:00 julia --startup-file=no --project=. examples/phase6_relations.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3-changed.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3-strength.png
+2026-12-28T15:34:45.8755945+08:00 examples/phase6_relations.jl exit 0
+2026-12-28T15:34:45.8768130+08:00 julia --startup-file=no --project=. examples/phase6s_paths.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-1x.png bytes=139109
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-2x.png bytes=289702
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-4x.png bytes=606773
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1.svg bytes=129130
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-14308786342900.pdf bytes=17100
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-1x.png bytes=114382
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-2x.png bytes=245209
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-4x.png bytes=519294
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide.svg bytes=133858
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-14309264635900.pdf bytes=17276
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b2.png bytes=97195
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b2.svg bytes=140537
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-wide.png bytes=93025
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-wide.svg bytes=144672
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-tall.png bytes=97247
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-tall.svg bytes=143297
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7.png bytes=436627
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7.svg bytes=189213
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-14313788626300.pdf bytes=15895
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-legend60.png bytes=440481
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-legend60.svg bytes=190918
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-legend60-14314692908300.pdf bytes=16022
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-polygon-vs-arc.png bytes=29584
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-polygon-vs-arc.svg bytes=1217
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-polygon-vs-arc-14316111884300.pdf bytes=1273
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override.png bytes=25860
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override.svg bytes=2279
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override-14316510021600.pdf bytes=1535
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-fill.png bytes=15536
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-fill.svg bytes=996
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-fill-14316634407000.pdf bytes=1257
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-arc.png bytes=8852
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-arc.svg bytes=602
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-arc-14316989144700.pdf bytes=1139
+2026-12-28T15:35:11.4310168+08:00 examples/phase6s_paths.jl exit 0

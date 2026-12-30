@@ -1,0 +1,113 @@
+2026-12-28T15:30:14.7206052+08:00 julia --startup-file=no --project=. examples/phase1_bubbles.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-01-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-02-resized.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-03-notified.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-04-replaced.png
+2026-12-28T15:30:46.7213681+08:00 examples/phase1_bubbles.jl exit 0
+2026-12-28T15:30:46.7264001+08:00 julia --startup-file=no --project=. examples/phase1a_metadata.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1a-01-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1a-02-area.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1a-03-notified.png
+2026-12-28T15:31:07.9264362+08:00 examples/phase1a_metadata.jl exit 0
+2026-12-28T15:31:07.9280040+08:00 julia --startup-file=no --project=. examples/phase4_heatmap.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a2.png
+2026-12-28T15:31:25.4869536+08:00 examples/phase4_heatmap.jl exit 0
+2026-12-28T15:31:25.4882889+08:00 julia --startup-file=no --project=. examples/phase4_ellipse.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b5.png
+2026-12-28T15:31:46.0624175+08:00 examples/phase4_ellipse.jl exit 0
+2026-12-28T15:31:46.0655394+08:00 julia --startup-file=no --project=. examples/phase4_updates.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-deleted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-added.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-clean.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-palette.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-font.png
+2026-12-28T15:32:10.7865148+08:00 examples/phase4_updates.jl exit 0
+2026-12-28T15:32:10.7878470+08:00 julia --startup-file=no --project=. examples/phase5_blocks.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c3-5699107016900.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c4-5701052641200.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-band-5701208379600.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-group-5701290070600.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-custom-5701388032000.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-mixed-5701481234000.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e7-empty-5701562821200.png
+2026-12-28T15:32:32.8485557+08:00 examples/phase5_blocks.jl exit 0
+2026-12-28T15:32:32.8496755+08:00 julia --startup-file=no --project=. examples/phase5_marginals.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+c5
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c5.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c10.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10-zoom
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c10-zoom.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10-pan
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c10-pan.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [10.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [0.8, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 2.0], [13.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+e1-resize
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e1-resize.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 566], [412, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 523], [412, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [10.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 444])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [0.8, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([854, 47], [142, 444])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 2.0], [13.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 47], [412, 444])
+2026-12-28T15:33:01.9389056+08:00 examples/phase5_marginals.jl exit 0
+2026-12-28T15:33:01.9401498+08:00 julia --startup-file=no --project=. examples/phase6_intervals.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-fixed.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-shared.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-missing.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-empty.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-restored.png
+Rejected DimensionMismatch
+Rejected BoundsError
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-rejected.png
+2026-12-28T15:33:28.0702211+08:00 examples/phase6_intervals.jl exit 0
+2026-12-28T15:33:28.0722246+08:00 julia --startup-file=no --project=. examples/phase6_shapes.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b2-14233508860300.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b1-wide.png
+2026-12-28T15:33:48.5258938+08:00 examples/phase6_shapes.jl exit 0
+2026-12-28T15:33:48.5270840+08:00 julia --startup-file=no --project=. examples/phase6_dial.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7-legend60.png
+2026-12-28T15:34:11.0237883+08:00 examples/phase6_dial.jl exit 0
+2026-12-28T15:34:11.0253161+08:00 julia --startup-file=no --project=. examples/phase6_scales.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-groups.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-added.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-deleted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke-updated.png
+2026-12-28T15:34:39.2136089+08:00 examples/phase6_scales.jl exit 0

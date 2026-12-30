@@ -1,0 +1,4 @@
+2026-12-28T16:51:38.6251614+08:00 pid=30932 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. -e using WGLMakie, MatrixMakie; @show pkgversion(WGLMakie); B=WGLMakie.Bonito; out=joinpath(mktempdir(;cleanup=false),"matrix.html"); app=B.App() do session; A=[1 0 3;4 2 5]; f,a,p=matrixplot(A;glyph=Bubble(),encode=(size=0.65,color=:value=>identity),mask=Nonzero(:value),figure=(size=(600,380),),axis=(title="MatrixMakie",)); @assert cellat(p,cellcenter(p,1,2)).value==0; f; end; B.export_static(out,app;asset_server=B.NoServer(),connection=B.NoConnection()); @assert filesize(out)>100000 && occursin("canvas",read(out,String)); println("HTML ",out," bytes=",filesize(out))
+pkgversion(WGLMakie) = v"0.13.17"
+HTML C:\Users\peter\AppData\Local\Temp\jl_oygfRx\matrix.html bytes=2322296
+2026-12-28T16:52:05.3947343+08:00 exit 0

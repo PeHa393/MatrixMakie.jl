@@ -1,0 +1,55 @@
+2026-12-28T16:43:56.8279972+08:00 pid=29916 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. -e using MatrixMakie, Makie, CairoMakie, GLMakie, SparseArrays; @show VERSION Base.active_project() pathof(MatrixMakie) pkgversion(MatrixMakie) pkgversion(Makie) pkgversion(CairoMakie) pkgversion(GLMakie) pkgversion(Makie.ComputePipeline) pkgversion(SparseArrays); for k in names(MatrixMakie); println(k," docs=",Base.Docs.hasdoc(MatrixMakie,k)," exported=",Base.isexported(MatrixMakie,k)," defined=",isdefined(MatrixMakie,k)); end
+VERSION = v"1.13.5"
+Base.active_project() = "E:\\Julia_project\\MatrixMakie\\Project.toml"
+pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
+pkgversion(MatrixMakie) = v"1.0.0-DEV"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(Makie.ComputePipeline) = v"0.1.9"
+pkgversion(SparseArrays) = v"1.13.0"
+Bins docs=true exported=true defined=true
+Bubble docs=true exported=true defined=true
+Diag docs=true exported=true defined=true
+GlyphLegend docs=true exported=true defined=true
+Layer docs=true exported=true defined=true
+Levels docs=true exported=true defined=true
+Lower docs=true exported=true defined=true
+Marker docs=true exported=true defined=true
+MatrixData docs=true exported=true defined=true
+MatrixLayout docs=true exported=true defined=true
+MatrixMakie docs=false exported=true defined=true
+MatrixPlot docs=true exported=true defined=true
+Nonzero docs=true exported=true defined=true
+NumberGlyph docs=true exported=true defined=true
+Scale docs=true exported=true defined=true
+Source docs=true exported=true defined=true
+Tile docs=true exported=true defined=true
+Upper docs=true exported=true defined=true
+Where docs=true exported=true defined=true
+axismeta docs=true exported=true defined=true
+axisstat docs=true exported=true defined=true
+axisvars docs=true exported=true defined=true
+cellanchor docs=true exported=true defined=true
+cellat docs=true exported=true defined=true
+cellcenter docs=true exported=true defined=true
+cellrect docs=true exported=true defined=true
+ch docs=false exported=true defined=true
+cs docs=false exported=true defined=true
+cw docs=false exported=true defined=true
+deletematrix! docs=true exported=true defined=true
+marginalaxis docs=true exported=true defined=true
+matrixgrid! docs=true exported=true defined=true
+matrixlayout docs=false exported=true defined=true
+matrixlegend docs=true exported=true defined=true
+matrixplot docs=true exported=true defined=true
+matrixplot! docs=true exported=true defined=true
+matrixvisible! docs=true exported=true defined=true
+mousecell docs=true exported=true defined=true
+notifydata! docs=true exported=true defined=true
+notifymeta! docs=true exported=true defined=true
+pickcell docs=true exported=true defined=true
+px docs=false exported=true defined=true
+updatedata! docs=true exported=true defined=true
+updatemeta! docs=true exported=true defined=true
+2026-12-28T16:44:01.2892298+08:00 exit 0

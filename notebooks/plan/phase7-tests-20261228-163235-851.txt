@@ -1,0 +1,16 @@
+2026-12-28T16:32:35.8520504+08:00 python -B test/phase7_verify.py
+phase7-baseline-20261228-155653-380.txt exit 0
+baseline 99 20226
+phase7-bounds-20261228-162051-171.txt exit 0
+bounds 104 24721
+phase7-pkg-20261228-162051-171.txt exit 0
+pkg 104 24721
+Traceback (most recent call last):
+  File "E:\Julia_project\MatrixMakie\test\phase7_verify.py", line 111, in <module>
+    runs()
+    ~~~~^^
+  File "E:\Julia_project\MatrixMakie\test\phase7_verify.py", line 28, in runs
+    assert final == groups("pkg") and final[:len(base)] == base
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+2026-12-28T16:32:37.7903126+08:00 exit 1

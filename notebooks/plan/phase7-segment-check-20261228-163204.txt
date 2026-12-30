@@ -1,0 +1,33 @@
+phase7-segments-20261228-163204-284.txt exit 0
+phase7-e8-segments-17738352482900.csv
+5 full extrema median_ms 0.39130000000000004 median_bytes 960352
+5 full selection median_ms 0.2245 median_bytes 961648
+5 full selection_encode median_ms 1.7985 median_bytes 3789759
+5 full style median_ms 0.8490000000000001 median_bytes 2975054
+5 full geometry median_ms 2.1525 median_bytes 2058616
+20 full extrema median_ms 1.2998 median_bytes 3360352
+20 full selection median_ms 0.31310000000000004 median_bytes 961648
+20 full selection_encode median_ms 6.8819 median_bytes 12416107
+20 full style median_ms 3.9125999999999994 median_bytes 12182710
+20 full geometry median_ms 8.422799999999999 median_bytes 8889414
+80 full extrema median_ms 5.2687 median_bytes 12960352
+80 full selection median_ms 0.4684 median_bytes 961648
+80 full selection_encode median_ms 35.9463 median_bytes 46997127
+80 full style median_ms 16.325400000000002 median_bytes 49168094
+80 full geometry median_ms 35.1725 median_bytes 36572868
+80 mid selection median_ms 0.0569 median_bytes 97936
+80 mid selection_encode median_ms 0.2496 median_bytes 500739
+80 mid style median_ms 0.2203 median_bytes 449238
+80 mid geometry median_ms 0.2519 median_bytes 345418
+80 a selection median_ms 0.0014 median_bytes 2608
+80 a selection_encode median_ms 0.0236 median_bytes 42039
+80 a style median_ms 0.0163 median_bytes 48238
+80 a geometry median_ms 0.0279 median_bytes 35004
+80 b selection median_ms 0.0014 median_bytes 2608
+80 b selection_encode median_ms 0.0248 median_bytes 44583
+80 b style median_ms 0.017 median_bytes 48238
+80 b geometry median_ms 0.027299999999999998 median_bytes 34988
+80 empty selection median_ms 0.0012 median_bytes 2608
+80 empty selection_encode median_ms 0.0006 median_bytes 1504
+80 empty style median_ms 9.999999999999999e-05 median_bytes 272
+80 empty geometry median_ms 9.999999999999999e-05 median_bytes 368

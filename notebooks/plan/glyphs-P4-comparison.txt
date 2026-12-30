@@ -1,0 +1,17 @@
+phase6s-roundtrip-before-32816832631200.pdf unchanged drawings
+phase6s-roundtrip-updated-32817375835200.pdf unchanged drawings
+phase6s-cross-cell-32820064703300.pdf unchanged drawings
+phase6s-overlap-32820234706500.pdf unchanged drawings
+phase6s-cross-cell-32820310085700.pdf unchanged drawings
+phase6s-overlap-32820324139500.pdf unchanged drawings
+glyphs-b1-wide identical PNG and PDF drawings after bounded reuse
+glyphs-b1 identical PNG and PDF drawings after bounded reuse
+glyphs-b2 identical PNG and PDF drawings after bounded reuse
+glyphs-b3 identical PNG and PDF drawings after bounded reuse
+glyphs-b7-legend40 identical PNG and PDF drawings after bounded reuse
+glyphs-b7-legend60 identical PNG and PDF drawings after bounded reuse
+glyphs-c2-stick identical PNG and PDF drawings after bounded reuse
+glyphs-c2 identical PNG and PDF drawings after bounded reuse
+glyphs-directions-solid identical PNG and PDF drawings after bounded reuse
+glyphs-directions identical PNG and PDF drawings after bounded reuse
+exit 0

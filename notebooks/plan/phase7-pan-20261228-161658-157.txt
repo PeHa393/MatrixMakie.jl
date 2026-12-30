@@ -1,0 +1,65 @@
+2026-12-28T16:16:58.1575907+08:00 pid=30024 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_cost.jl 9
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 15640625152
+templates=9 cells=27 admitted=0 atlas_delta=0 choice=variable scale=1.0
+(n = 9, m = 1, step = 0, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 166.26389999999998, bytes = 34055276, err = 0.09956137760614325, col = 2, switches = 0)
+(n = 9, m = 1, step = 1, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.4039, bytes = 82752, err = 0.09956137760614325, col = 3, switches = 0)
+(n = 9, m = 1, step = 2, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.3548, bytes = 82752, err = 0.09956137760614325, col = 4, switches = 0)
+(n = 9, m = 1, step = 3, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 0.9565, bytes = 82752, err = 0.09956137760614325, col = 5, switches = 0)
+(n = 9, m = 1, step = 4, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 0.8904, bytes = 84400, err = 0.09956137760614325, col = 6, switches = 0)
+(n = 9, m = 1, step = 5, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.0635, bytes = 86048, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 1, step = 6, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 176.6959, bytes = 18515816, err = 0.09914025465968379, col = 7, switches = 0)
+(n = 9, m = 1, step = 7, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.3877, bytes = 552019, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 1, step = 8, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.2934, bytes = 552003, err = 0.09998339114709509, col = 7, switches = 0)
+(n = 9, m = 1, step = 9, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.4478, bytes = 584369, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 9, m = 1, step = 10, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.3775, bytes = 552311, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 9, m = 1, step = 11, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.3565999999999998, bytes = 552359, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 9, m = 1, step = 12, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.4247999999999998, bytes = 584981, err = 0.09933666787079432, col = 7, switches = 0)
+(n = 9, m = 1, step = 13, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.3719, bytes = 553003, err = 0.09978634066614944, col = 7, switches = 0)
+(n = 9, m = 1, step = 14, choice = :variable, delta = 0, admitted = 0, child = 0x631fafc0fb8d7a11, ms = 1.432, bytes = 585721, err = 0.09764351454152731, col = 7, switches = 0)
+templates=9 cells=162 admitted=0 atlas_delta=0 choice=variable scale=1.0
+(n = 9, m = 6, step = 0, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 4.9152, bytes = 3385866, err = 0.09956137760614325, col = 2, switches = 0)
+(n = 9, m = 6, step = 1, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 3.4478, bytes = 82752, err = 0.09956137760614325, col = 3, switches = 0)
+(n = 9, m = 6, step = 2, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 1.4125999999999999, bytes = 82752, err = 0.09956137760614325, col = 4, switches = 0)
+(n = 9, m = 6, step = 3, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 1.335, bytes = 82752, err = 0.09956137760614325, col = 5, switches = 0)
+(n = 9, m = 6, step = 4, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 1.2498, bytes = 84400, err = 0.09956137760614325, col = 6, switches = 0)
+(n = 9, m = 6, step = 5, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 1.3397999999999999, bytes = 86048, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 6, step = 6, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 9.0564, bytes = 3835162, err = 0.09914025465968379, col = 7, switches = 0)
+(n = 9, m = 6, step = 7, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 3.9753000000000003, bytes = 3249275, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 6, step = 8, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 4.0881, bytes = 3249243, err = 0.09998339114709509, col = 7, switches = 0)
+(n = 9, m = 6, step = 9, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 6.1198, bytes = 3433341, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 9, m = 6, step = 10, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 4.0228, bytes = 3251219, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 9, m = 6, step = 11, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 3.8137000000000003, bytes = 3251155, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 9, m = 6, step = 12, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 4.0638000000000005, bytes = 3436933, err = 0.09933666787079432, col = 7, switches = 0)
+(n = 9, m = 6, step = 13, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 5.587, bytes = 3253707, err = 0.09978634066614944, col = 7, switches = 0)
+(n = 9, m = 6, step = 14, choice = :variable, delta = 0, admitted = 0, child = 0x22f29630fc761796, ms = 4.137700000000001, bytes = 3439933, err = 0.09764351454152731, col = 7, switches = 0)
+Test Summary:            | Pass  Total   Time
+7.5 Template calibration |  152    152  11.0s
+pan left=1 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=283.1311 bytes=33321071 hit=3
+pan left=2 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=2.1349 bytes=328955 hit=4
+pan left=3 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.4623 bytes=290564 hit=5
+pan left=4 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.2818 bytes=318157 hit=6
+pan left=5 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3341 bytes=317405 hit=7
+pan left=6 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.2604 bytes=276326 hit=8
+pan left=7 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3112 bytes=323597 hit=9
+pan left=8 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.331 bytes=322765 hit=10
+pan left=9 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3259999999999998 bytes=278550 hit=11
+pan left=8 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.302 bytes=325293 hit=10
+pan left=7 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3373 bytes=321037 hit=9
+pan left=6 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3259 bytes=276358 hit=8
+pan left=5 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3144 bytes=319949 hit=7
+pan left=4 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3519999999999999 bytes=315581 hit=6
+pan left=3 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3769 bytes=290452 hit=5
+pan left=2 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3089 bytes=330811 hit=4
+pan left=1 distinct=9 choice=variable child=8978060941957970295 delta=0 ms=1.3489 bytes=326475 hit=3
+pan left=0 distinct=8 choice=variable child=8978060941957970295 delta=0 ms=1.3916 bytes=289087 hit=2
+Test Summary:           | Pass  Total  Time
+7.5 Moving template set |   55     55  2.3s
+2026-12-28T16:17:17.9002188+08:00 exit 0

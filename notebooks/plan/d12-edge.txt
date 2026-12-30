@@ -1,0 +1,2 @@
+2026-12-28T16:52:59.1451643+08:00 Edge 159.0.4402.78 --headless --no-first-run --disable-background-networking --disable-sync --user-data-dir=C:\Users\peter\AppData\Local\Temp\MatrixMakie-D12-20261228165259118 --window-size=660,440 --virtual-time-budget=10000 --screenshot=E:\Julia_project\MatrixMakie\notebooks\plan\figure\d12-wgl-bubbles.png file:///C:/Users/peter/AppData/Local/Temp/jl_oygfRx/matrix.html
+2026-12-28T16:53:18.0096731+08:00 exit 0

@@ -1,0 +1,20 @@
+2026-12-28T20:37:09.6124616+08:00 PID=12984 E:\Julia_project\MatrixMakie
+Test Summary:                                | Pass  Total  Time
+Built-in constructors, defaults and channels |   56     56  1.1s
+Test Summary:                           | Pass  Total  Time
+Mixed continuous colors and line styles |    6      6  6.0s
+Test Summary:                                  | Pass  Total  Time
+Projected signed axes, zero and explicit units |  110    110  1.1s
+Test Summary:                           | Pass  Total  Time
+Circular paths and independent outlines |  129    129  0.2s
+Test Summary:                               | Pass  Total   Time
+Layers, styles, mappings and legend samples |   63     63  11.3s
+Test Summary:                                                      | Pass  Total  Time
+Concrete auxiliaries, automatic colors, independent stroke palette |   64     64  7.6s
+Test Summary:                                             | Pass  Total  Time
+Weighted axes, updates, callbacks and recoverable batches |   61     61  7.9s
+Test Summary:                    | Pass  Total  Time
+Sector gaps, zoom and path modes |   14     14  2.4s
+Test Summary:                    | Pass  Total  Time
+Exact, bounded sector path reuse |  126    126  0.1s
+2026-12-28T20:37:53.7897086+08:00 exit 0

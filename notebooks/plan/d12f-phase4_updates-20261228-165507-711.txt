@@ -1,0 +1,11 @@
+2026-12-28T16:55:07.7115780+08:00 pid=32656 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase4_updates.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-deleted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-added.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-clean.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-palette.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-font.png
+2026-12-28T16:55:40.3547295+08:00 exit 0

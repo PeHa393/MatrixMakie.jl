@@ -1,0 +1,147 @@
+2026-12-28T16:08:00.4851196+08:00 pid=31752 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_gl.jl --small
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+
+7.3c D11: Test Failed at E:\Julia_project\MatrixMakie\test\phase7_gl.jl:47
+  Expression: p.index_map[] == [1]
+   Evaluated: [1, 1] == [1]
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:47
+   [3] screen6s(run::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] cross7()
+     @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:37
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase7_gl.jl:209
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+gap allow=false axis=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0]) dots=[1, 2, 3, 4, 5, 6] GL=1.0
+xy=[290.0, 262.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) native=lines #2 position=nothing original=(1, 1, 1)
+xy=[294.0, 262.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) native=mesh #4 position=nothing original=nothing
+xy=[308.0, 307.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) native=lines #39 position=nothing original=(1, 1, 1)
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-gap-full.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-gap-full-cairo.png
+
+7.3c D11: Test Failed at E:\Julia_project\MatrixMakie\test\phase7_gl.jl:47
+  Expression: p.index_map[] == [1]
+   Evaluated: [1, 1] == [1]
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:47
+   [3] screen6s(run::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] cross7()
+     @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:37
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase7_gl.jl:209
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+gap allow=true axis=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0]) dots=[1, 2, 3, 4, 5, 6] GL=1.0
+xy=[290.0, 262.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) native=lines #2 position=nothing original=(1, 1, 1)
+xy=[294.0, 262.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) native=mesh #4 position=nothing original=nothing
+xy=[308.0, 307.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) native=lines #39 position=nothing original=(1, 1, 1)
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-gap.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-gap-cairo.png
+
+7.3c D11: Test Failed at E:\Julia_project\MatrixMakie\test\phase7_gl.jl:47
+  Expression: p.index_map[] == [1]
+   Evaluated: [1, 1] == [1]
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] (::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:47
+   [3] screen6s(run::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [4] cross7()
+     @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:37
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase7_gl.jl:209
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [8] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [9] _start()
+     @ Base .\client.jl:577
+stroke allow=false axis=GeometryBasics.HyperRectangle{2, Float64}([1.005, 0.0], [3.2, 2.0]) dots=[1, 2, 3, 4, 5, 6] GL=1.0
+xy=[88.99998664855957, 262.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) native=linesegments #2 position=nothing original=nothing
+
+7.3c D11: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_picks.jl:15
+  Expression: plot isa kind && !(isnothing(hit))
+  Stacktrace:
+    [1] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+    [2] sample6s(p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, i::Int64, j::Int64, dx::Int64, dy::Int64, kind::Type; owner::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, position::Nothing)
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_picks.jl:15
+    [3] sample6s
+      @ E:\Julia_project\MatrixMakie\test\phase6s_picks.jl:1 [inlined]
+    [4] (::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure})(screen::GLMakie.Screen{GLFW.Window})
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:51
+    [5] screen6s(run::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure}, f::Figure)
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+    [6] cross7()
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:37
+    [7] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\phase7_gl.jl:209
+    [8] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+    [9] include(mod::Module, _path::String)
+      @ Base .\Base.jl:309
+   [10] exec_options(opts::Base.JLOptions)
+      @ Base .\client.jl:344
+   [11] _start()
+      @ Base .\client.jl:577
+
+7.3c D11: Error During Test at E:\Julia_project\MatrixMakie\test\phase7_gl.jl:209
+  Got exception outside of a @test
+  missing matrix pick
+  Stacktrace:
+    [1] error(s::String)
+      @ Base .\error.jl:44
+    [2] sample6s(p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, i::Int64, j::Int64, dx::Int64, dy::Int64, kind::Type; owner::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, position::Nothing)
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_picks.jl:16
+    [3] sample6s
+      @ E:\Julia_project\MatrixMakie\test\phase6s_picks.jl:1 [inlined]
+    [4] (::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure})(screen::GLMakie.Screen{GLFW.Window})
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:51
+    [5] screen6s(run::var"#cross7##5#cross7##6"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, var"#overlay#cross7##2", Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure}, f::Figure)
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+    [6] cross7()
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_gl.jl:37
+    [7] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\phase7_gl.jl:209
+    [8] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+    [9] include(mod::Module, _path::String)
+      @ Base .\Base.jl:309
+   [10] exec_options(opts::Base.JLOptions)
+      @ Base .\client.jl:344
+   [11] _start()
+      @ Base .\client.jl:577
+Test Summary: | Pass  Fail  Error  Total   Time
+7.3c D11      |   30     4      1     35  19.0s
+RNG of the outermost testset: Random.Xoshiro(0x3531d34b876d6cba, 0x0463cb32bcc3a185, 0xc0dbbddfde839978, 0x84040f09527eba6d, 0xa2c4538457c1699c)
+ERROR: LoadError: Some tests did not pass: 30 passed, 4 failed, 1 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase7_gl.jl:208
+2026-12-28T16:08:33.6237125+08:00 exit 1

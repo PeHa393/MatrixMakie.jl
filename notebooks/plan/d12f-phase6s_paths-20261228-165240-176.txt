@@ -1,0 +1,37 @@
+2026-12-28T16:52:40.1765520+08:00 pid=32656 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase6s_paths.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-1x.png bytes=139109
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-2x.png bytes=289702
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-4x.png bytes=606773
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1.svg bytes=129130
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-19000546829400.pdf bytes=17101
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-1x.png bytes=114382
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-2x.png bytes=245209
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-4x.png bytes=519294
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide.svg bytes=133858
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-wide-19000984405200.pdf bytes=17277
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b2.png bytes=97195
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b2.svg bytes=140537
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-wide.png bytes=93025
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-wide.svg bytes=144672
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-tall.png bytes=97247
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-c2-tall.svg bytes=143297
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7.png bytes=436627
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7.svg bytes=189213
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-19009813813700.pdf bytes=15896
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-legend60.png bytes=440481
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-legend60.svg bytes=190918
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b7-legend60-19011470764600.pdf bytes=16023
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-polygon-vs-arc.png bytes=29584
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-polygon-vs-arc.svg bytes=1217
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-polygon-vs-arc-19013463469300.pdf bytes=1273
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override.png bytes=25860
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override.svg bytes=2279
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override-19014175889100.pdf bytes=1535
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-fill.png bytes=15536
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-fill.svg bytes=996
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-fill-19014378728800.pdf bytes=1257
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-arc.png bytes=8852
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-arc.svg bytes=602
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-arc-19014994588200.pdf bytes=1140
+2026-12-28T16:53:29.4903521+08:00 exit 0

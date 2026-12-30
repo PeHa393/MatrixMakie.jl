@@ -1,0 +1,4 @@
+ax.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([33, 39], [604, 365])
+k.axis.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([655, 206], [109, 32])
+(Makie.GridLayoutBase.gridcontent(ax)).span = GridLayoutBase.Span(1:1, 1:1)
+(Makie.GridLayoutBase.gridcontent(k.axis)).span = GridLayoutBase.Span(1:1, 2:2)

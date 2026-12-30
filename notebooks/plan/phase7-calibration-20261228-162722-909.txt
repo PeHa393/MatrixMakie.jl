@@ -1,0 +1,296 @@
+2026-12-28T16:27:22.9094150+08:00 pid=10008 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_cost.jl
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 15259586560
+E:\Julia_project\MatrixMakie\notebooks\plan\phase7-e8-segments-17457839845800.csv
+(k = 5, scope = :all, shared = false, slots = 6000, implicit = 1, visits = 6001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 5, scope = :all, shared = true, slots = 6000, implicit = 1, visits = 6001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 5, scope = :stored, shared = false, slots = 6000, implicit = 0, visits = 6000, zeros = 1000, multiplicity = 6000, d = (0, 10))
+(k = 5, scope = :stored, shared = true, slots = 6000, implicit = 0, visits = 6000, zeros = 1000, multiplicity = 6000, d = (0, 10))
+(k = 5, scope = :nonzero, shared = false, slots = 6000, implicit = 0, visits = 5000, zeros = 0, multiplicity = 5000, d = (2, 10))
+(k = 5, scope = :nonzero, shared = true, slots = 6000, implicit = 0, visits = 5000, zeros = 0, multiplicity = 5000, d = (2, 10))
+(k = 20, scope = :all, shared = false, slots = 21000, implicit = 1, visits = 21001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 20, scope = :all, shared = true, slots = 21000, implicit = 1, visits = 21001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 20, scope = :stored, shared = false, slots = 21000, implicit = 0, visits = 21000, zeros = 1000, multiplicity = 21000, d = (0, 10))
+(k = 20, scope = :stored, shared = true, slots = 21000, implicit = 0, visits = 21000, zeros = 1000, multiplicity = 21000, d = (0, 10))
+(k = 20, scope = :nonzero, shared = false, slots = 21000, implicit = 0, visits = 20000, zeros = 0, multiplicity = 20000, d = (2, 10))
+(k = 20, scope = :nonzero, shared = true, slots = 21000, implicit = 0, visits = 20000, zeros = 0, multiplicity = 20000, d = (2, 10))
+(k = 80, scope = :all, shared = false, slots = 81000, implicit = 1, visits = 81001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 80, scope = :all, shared = true, slots = 81000, implicit = 1, visits = 81001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 80, scope = :stored, shared = false, slots = 81000, implicit = 0, visits = 81000, zeros = 1000, multiplicity = 81000, d = (0, 10))
+(k = 80, scope = :stored, shared = true, slots = 81000, implicit = 0, visits = 81000, zeros = 1000, multiplicity = 81000, d = (0, 10))
+(k = 80, scope = :nonzero, shared = false, slots = 81000, implicit = 0, visits = 80000, zeros = 0, multiplicity = 80000, d = (2, 10))
+(k = 80, scope = :nonzero, shared = true, slots = 81000, implicit = 0, visits = 80000, zeros = 0, multiplicity = 80000, d = (2, 10))
+(joint = false, dest = :mid, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [2000.0, 10000.0]), work = (rows = 1:10000, cols = 1:2006, slots = 8148, candidates = 8048, calls = 0, hits = 8048, resident = 80000), n = 8048), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9000.0], [2000.0, 1000.0]), work = (rows = 1:1006, cols = 1:2006, slots = 729, candidates = 720, calls = 0, hits = 720, resident = 80000), n = 720)])
+(joint = false, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9000.0], [20.0, 1000.0]), work = (rows = 1:1006, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = false, dest = :b, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([740.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 741:760, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0), (limits = GeometryBasics.HyperRectangle{2, Float64}([740.0, 9980.0], [20.0, 10.0]), work = (rows = 11:20, cols = 741:760, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = false, dest = :empty, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([20.0, 9980.0], [20.0, 10.0]), work = (rows = 11:20, cols = 21:40, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0), (limits = GeometryBasics.HyperRectangle{2, Float64}([20.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 21:40, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0)])
+(joint = false, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = false, dest = :full, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20000.0, 10.0]), work = (rows = 1:10, cols = 1:20000, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [20000.0, 10000.0]), work = (rows = 1:10000, cols = 1:20000, slots = 81000, candidates = 80000, calls = 0, hits = 80000, resident = 80000), n = 80000)])
+(joint = true, dest = :mid, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9000.0], [2000.0, 1000.0]), work = (rows = 1:1006, cols = 1:2006, slots = 729, candidates = 720, calls = 0, hits = 720, resident = 80000), n = 720)])
+(joint = true, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = true, dest = :b, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([740.0, 9980.0], [20.0, 10.0]), work = (rows = 11:20, cols = 741:760, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = true, dest = :empty, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([20.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 21:40, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0)])
+(joint = true, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = true, dest = :full, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [20000.0, 10000.0]), work = (rows = 1:10000, cols = 1:20000, slots = 81000, candidates = 80000, calls = 0, hits = 80000, resident = 80000), n = 80000)])
+Test Summary: | Pass  Total   Time
+7.4 E8 work   |   91     91  16.2s
+work exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 14094430208
+E:\Julia_project\MatrixMakie\notebooks\plan\phase7-e8-17482253981900.csv
+GL_RENDERER NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
+GL_VENDOR NVIDIA Corporation
+GL_VERSION 3.3.0 NVIDIA 610.62
+K=5 area=GeometryBasics.HyperRectangle{2, Int64}([132, 94], [1000, 500]) GL=1.0 free=13763936256 peak RSS=1149026304
+GL_RENDERER NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
+GL_VENDOR NVIDIA Corporation
+GL_VERSION 3.3.0 NVIDIA 610.62
+K=20 area=GeometryBasics.HyperRectangle{2, Int64}([132, 94], [1000, 500]) GL=1.0 free=13794594816 peak RSS=1158242304
+GL_RENDERER NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
+GL_VENDOR NVIDIA Corporation
+GL_VERSION 3.3.0 NVIDIA 610.62
+K=80 area=GeometryBasics.HyperRectangle{2, Int64}([132, 94], [1000, 500]) GL=1.0 free=13672800256 peak RSS=1261936640
+(5, :build) first_ms=6244.4803 median_ms=23.780099999999997 median_bytes=17597838
+(5, :replace) first_ms=786.2149000000001 median_ms=4.6846 median_bytes=5743838
+(5, :notify) first_ms=60.943999999999996 median_ms=4.694 median_bytes=5744750
+(20, :build) first_ms=33.9921 median_ms=36.981300000000005 median_bytes=47097077
+(20, :replace) first_ms=17.2602 median_ms=13.3375 median_bytes=18930170
+(20, :notify) first_ms=12.8525 median_ms=12.985999999999999 median_bytes=18931098
+(80, :build) first_ms=159.0814 median_ms=167.1361 median_bytes=165683516
+(80, :replace) first_ms=53.2155 median_ms=51.6922 median_bytes=71751158
+(80, :notify) first_ms=46.4675 median_ms=57.3163 median_bytes=71752006
+(80, :mid) first_ms=149.2948 median_ms=4.9612 median_bytes=6240292
+(80, :a) first_ms=7.085400000000001 median_ms=2.4794 median_bytes=429771
+(80, :pick_a) first_ms=101.4247 median_ms=0.1289 median_bytes=2320
+(80, :b) first_ms=2.7409 median_ms=2.1066000000000003 median_bytes=302385
+(80, :pick_b) first_ms=0.3872 median_ms=0.1375 median_bytes=2448
+(80, :empty) first_ms=2.0574 median_ms=2.0033999999999996 median_bytes=206896
+(80, :pick_empty) first_ms=29.9932 median_ms=0.0713 median_bytes=672
+(80, :return_a) first_ms=2.6679 median_ms=1.7408000000000001 median_bytes=214225
+(80, :pick_return_a) first_ms=0.1502 median_ms=0.1025 median_bytes=2320
+(80, :reset) first_ms=101.6156 median_ms=81.0552 median_bytes=101985414
+(80, :resize) first_ms=204.6271 median_ms=39.773 median_bytes=42869199
+(80, :palette) first_ms=37.264199999999995 median_ms=5.9296 median_bytes=5783937
+(80, :readback) first_ms=1.5709 median_ms=1.3065 median_bytes=3056
+(80, :export_png) first_ms=3909.552 median_ms=179.6084 median_bytes=20401877
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-e8-storage-17511206523700.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-e8-viewport-17511269006000.png
+Test Summary:  | Pass  Total   Time
+7.4 E8 samples |    3      3  31.1s
+measure exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 16087916544
+(rep = 0, ms = 343.6877, bytes = 73715561, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+(rep = 1, ms = 6.2627999999999995, bytes = 3164095, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+(rep = 2, ms = 6.3134999999999994, bytes = 3164095, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+(rep = 3, ms = 5.954, bytes = 3164095, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+(rep = 4, ms = 6.9205, bytes = 3164095, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+(rep = 5, ms = 5.6925, bytes = 3164095, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+(rep = 6, ms = 5.8828, bytes = 3164095, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+(rep = 7, ms = 5.6811, bytes = 3164095, area = GeometryBasics.HyperRectangle{2, Int64}([182, 94], [1000, 500]), marks = 80000)
+Test Summary:      | Pass  Total  Time
+7.4 E8 window only |   24     24  9.8s
+window exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 15623286784
+templates=1 cells=27 admitted=1 atlas_delta=1 choice=marker scale=1.0
+(n = 1, m = 1, step = 0, choice = :marker, delta = 0, admitted = 1, child = 0x181b35129549dc11, ms = 217.391, bytes = 14673307, err = 0.09548195210949117, col = 2, switches = 0)
+(n = 1, m = 1, step = 1, choice = :marker, delta = 0, admitted = 1, child = 0x181b35129549dc11, ms = 1.4168, bytes = 81968, err = 0.09548195210949117, col = 3, switches = 0)
+(n = 1, m = 1, step = 2, choice = :marker, delta = 0, admitted = 1, child = 0x181b35129549dc11, ms = 1.3331, bytes = 81968, err = 0.09548195210949117, col = 4, switches = 0)
+(n = 1, m = 1, step = 3, choice = :marker, delta = 0, admitted = 1, child = 0x181b35129549dc11, ms = 0.9783999999999999, bytes = 81968, err = 0.09548195210949117, col = 5, switches = 0)
+(n = 1, m = 1, step = 4, choice = :marker, delta = 0, admitted = 1, child = 0x181b35129549dc11, ms = 1.0035, bytes = 83616, err = 0.09548195210949117, col = 6, switches = 0)
+(n = 1, m = 1, step = 5, choice = :marker, delta = 0, admitted = 1, child = 0x181b35129549dc11, ms = 1.5015, bytes = 85264, err = 0.09548195210949117, col = 7, switches = 0)
+(n = 1, m = 1, step = 6, choice = :marker, delta = 1, admitted = 2, child = 0x181b35129549dc11, ms = 211.0127, bytes = 24462055, err = 0.0962173320396964, col = 7, switches = 0)
+(n = 1, m = 1, step = 7, choice = :marker, delta = 1, admitted = 3, child = 0x181b35129549dc11, ms = 73.40520000000001, bytes = 6490357, err = 0.09695552709573363, col = 7, switches = 0)
+(n = 1, m = 1, step = 8, choice = :marker, delta = 1, admitted = 4, child = 0x181b35129549dc11, ms = 31.571799999999996, bytes = 6490437, err = 0.09769653718766591, col = 7, switches = 0)
+(n = 1, m = 1, step = 9, choice = :marker, delta = 1, admitted = 5, child = 0x181b35129549dc11, ms = 32.114200000000004, bytes = 6489365, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 1, m = 1, step = 10, choice = :marker, delta = 1, admitted = 6, child = 0x181b35129549dc11, ms = 31.3571, bytes = 6489445, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 1, m = 1, step = 11, choice = :marker, delta = 1, admitted = 7, child = 0x181b35129549dc11, ms = 31.3306, bytes = 6489429, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 1, m = 1, step = 12, choice = :marker, delta = 1, admitted = 8, child = 0x181b35129549dc11, ms = 31.1785, bytes = 6410389, err = 0.08156908735292134, col = 7, switches = 0)
+(n = 1, m = 1, step = 13, choice = :marker, delta = 1, admitted = 9, child = 0x181b35129549dc11, ms = 30.400199999999998, bytes = 6410453, err = 0.08218087430002541, col = 7, switches = 0)
+(n = 1, m = 1, step = 14, choice = :marker, delta = 1, admitted = 10, child = 0x181b35129549dc11, ms = 30.6183, bytes = 6410405, err = 0.08279494288440858, col = 7, switches = 0)
+shared atlas admitted=10 delta=0
+templates=1 cells=162 admitted=10 atlas_delta=0 choice=marker scale=1.0
+(n = 1, m = 6, step = 0, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 6.1033, bytes = 4434708, err = 0.09548195210949117, col = 2, switches = 0)
+(n = 1, m = 6, step = 1, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 1.2505000000000002, bytes = 81968, err = 0.09548195210949117, col = 3, switches = 0)
+(n = 1, m = 6, step = 2, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 1.1018, bytes = 81968, err = 0.09548195210949117, col = 4, switches = 0)
+(n = 1, m = 6, step = 3, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 1.1363, bytes = 81968, err = 0.09548195210949117, col = 5, switches = 0)
+(n = 1, m = 6, step = 4, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 1.1360000000000001, bytes = 83616, err = 0.09548195210949117, col = 6, switches = 0)
+(n = 1, m = 6, step = 5, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 1.1469, bytes = 85264, err = 0.09548195210949117, col = 7, switches = 0)
+(n = 1, m = 6, step = 6, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 10.148000000000001, bytes = 4891251, err = 0.0962173320396964, col = 7, switches = 0)
+(n = 1, m = 6, step = 7, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 5.0765, bytes = 4486206, err = 0.09695552709573363, col = 7, switches = 0)
+(n = 1, m = 6, step = 8, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 5.373, bytes = 4486398, err = 0.09769653718766591, col = 7, switches = 0)
+(n = 1, m = 6, step = 9, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 5.0635, bytes = 4486334, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 1, m = 6, step = 10, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 7.6884, bytes = 4486318, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 1, m = 6, step = 11, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 5.4383, bytes = 4486462, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 1, m = 6, step = 12, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 47.8255, bytes = 4486814, err = 0.08156908735292134, col = 7, switches = 0)
+(n = 1, m = 6, step = 13, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 5.5245, bytes = 4486398, err = 0.08218087430002541, col = 7, switches = 0)
+(n = 1, m = 6, step = 14, choice = :marker, delta = 0, admitted = 10, child = 0x103d8bba42f0fa8c, ms = 4.9355, bytes = 4486350, err = 0.08279494288440858, col = 7, switches = 0)
+Test Summary:            | Pass  Total   Time
+7.5 Template calibration |  140    140  15.6s
+1 exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 14316843008
+templates=8 cells=27 admitted=8 atlas_delta=8 choice=marker scale=1.0
+(n = 8, m = 1, step = 0, choice = :marker, delta = 0, admitted = 8, child = 0xbe7b5fc02c0b7a09, ms = 265.6944, bytes = 28189381, err = 0.09956137760614325, col = 2, switches = 0)
+(n = 8, m = 1, step = 1, choice = :marker, delta = 0, admitted = 8, child = 0xbe7b5fc02c0b7a09, ms = 1.8158, bytes = 81872, err = 0.09956137760614325, col = 3, switches = 0)
+(n = 8, m = 1, step = 2, choice = :marker, delta = 0, admitted = 8, child = 0xbe7b5fc02c0b7a09, ms = 1.3847, bytes = 81872, err = 0.09956137760614325, col = 4, switches = 0)
+(n = 8, m = 1, step = 3, choice = :marker, delta = 0, admitted = 8, child = 0xbe7b5fc02c0b7a09, ms = 1.2130999999999998, bytes = 81872, err = 0.09956137760614325, col = 5, switches = 0)
+(n = 8, m = 1, step = 4, choice = :marker, delta = 0, admitted = 8, child = 0xbe7b5fc02c0b7a09, ms = 1.0466, bytes = 83520, err = 0.09956137760614325, col = 6, switches = 0)
+(n = 8, m = 1, step = 5, choice = :marker, delta = 0, admitted = 8, child = 0xbe7b5fc02c0b7a09, ms = 1.0301, bytes = 85168, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 8, m = 1, step = 6, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 751.7655, bytes = 71262479, err = 0.09914025465968379, col = 7, switches = 1)
+(n = 8, m = 1, step = 7, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 167.1702, bytes = 31133546, err = 0.09956137760614325, col = 7, switches = 1)
+(n = 8, m = 1, step = 8, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 1.5917, bytes = 537991, err = 0.09998339114709509, col = 7, switches = 1)
+(n = 8, m = 1, step = 9, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 7.4951, bytes = 652828, err = 0.09844036222519748, col = 7, switches = 1)
+(n = 8, m = 1, step = 10, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 1.6133, bytes = 538315, err = 0.0991870021176986, col = 7, switches = 1)
+(n = 8, m = 1, step = 11, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 1.871, bytes = 538299, err = 0.09993645677418783, col = 7, switches = 1)
+(n = 8, m = 1, step = 12, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 1.8969, bytes = 569493, err = 0.09933666787079432, col = 7, switches = 1)
+(n = 8, m = 1, step = 13, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 1.2945, bytes = 538875, err = 0.09978634066614944, col = 7, switches = 1)
+(n = 8, m = 1, step = 14, choice = :budget, delta = 0, admitted = 8, child = 0x07bacca81c5bc91f, ms = 1.4715, bytes = 569865, err = 0.09764351454152731, col = 7, switches = 1)
+templates=8 cells=162 admitted=8 atlas_delta=0 choice=marker scale=1.0
+(n = 8, m = 6, step = 0, choice = :marker, delta = 0, admitted = 8, child = 0x2cfddac5cfa74732, ms = 7.1829, bytes = 4586496, err = 0.09956137760614325, col = 2, switches = 0)
+(n = 8, m = 6, step = 1, choice = :marker, delta = 0, admitted = 8, child = 0x2cfddac5cfa74732, ms = 1.6302, bytes = 81872, err = 0.09956137760614325, col = 3, switches = 0)
+(n = 8, m = 6, step = 2, choice = :marker, delta = 0, admitted = 8, child = 0x2cfddac5cfa74732, ms = 1.5829, bytes = 81872, err = 0.09956137760614325, col = 4, switches = 0)
+(n = 8, m = 6, step = 3, choice = :marker, delta = 0, admitted = 8, child = 0x2cfddac5cfa74732, ms = 1.4563, bytes = 81872, err = 0.09956137760614325, col = 5, switches = 0)
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-atlas-replay.png
+(n = 8, m = 6, step = 4, choice = :marker, delta = 0, admitted = 8, child = 0x2cfddac5cfa74732, ms = 2.0502, bytes = 83520, err = 0.09956137760614325, col = 6, switches = 0)
+(n = 8, m = 6, step = 5, choice = :marker, delta = 0, admitted = 8, child = 0x2cfddac5cfa74732, ms = 1.5371, bytes = 85168, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 8, m = 6, step = 6, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 14.0068, bytes = 5881983, err = 0.09914025465968379, col = 7, switches = 1)
+(n = 8, m = 6, step = 7, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.2206, bytes = 3165331, err = 0.09956137760614325, col = 7, switches = 1)
+(n = 8, m = 6, step = 8, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.6752, bytes = 3164771, err = 0.09998339114709509, col = 7, switches = 1)
+(n = 8, m = 6, step = 9, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.5645, bytes = 3385004, err = 0.09844036222519748, col = 7, switches = 1)
+(n = 8, m = 6, step = 10, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.8153, bytes = 3167067, err = 0.0991870021176986, col = 7, switches = 1)
+(n = 8, m = 6, step = 11, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.3767, bytes = 3166843, err = 0.09993645677418783, col = 7, switches = 1)
+(n = 8, m = 6, step = 12, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.9603, bytes = 3342533, err = 0.09933666787079432, col = 7, switches = 1)
+(n = 8, m = 6, step = 13, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.0885, bytes = 3169819, err = 0.09978634066614944, col = 7, switches = 1)
+(n = 8, m = 6, step = 14, choice = :budget, delta = 0, admitted = 8, child = 0x8e9c568a0f56f0e9, ms = 4.649699999999999, bytes = 3345949, err = 0.09764351454152731, col = 7, switches = 1)
+Test Summary:            | Pass  Total   Time
+7.5 Template calibration |  152    152  14.7s
+8 exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 14661611520
+templates=9 cells=27 admitted=0 atlas_delta=0 choice=variable scale=1.0
+(n = 9, m = 1, step = 0, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 170.0712, bytes = 34059187, err = 0.09956137760614325, col = 2, switches = 0)
+(n = 9, m = 1, step = 1, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.8855, bytes = 82752, err = 0.09956137760614325, col = 3, switches = 0)
+(n = 9, m = 1, step = 2, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.7113, bytes = 82752, err = 0.09956137760614325, col = 4, switches = 0)
+(n = 9, m = 1, step = 3, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.833, bytes = 82752, err = 0.09956137760614325, col = 5, switches = 0)
+(n = 9, m = 1, step = 4, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.116, bytes = 84400, err = 0.09956137760614325, col = 6, switches = 0)
+(n = 9, m = 1, step = 5, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 0.9997999999999999, bytes = 86048, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 1, step = 6, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 255.09900000000002, bytes = 18516088, err = 0.09914025465968379, col = 7, switches = 0)
+(n = 9, m = 1, step = 7, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.4421, bytes = 552115, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 1, step = 8, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.6897, bytes = 552035, err = 0.09998339114709509, col = 7, switches = 0)
+(n = 9, m = 1, step = 9, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.6106, bytes = 584337, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 9, m = 1, step = 10, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.6721, bytes = 552423, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 9, m = 1, step = 11, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.3051, bytes = 552391, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 9, m = 1, step = 12, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.3981, bytes = 585109, err = 0.09933666787079432, col = 7, switches = 0)
+(n = 9, m = 1, step = 13, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.9273, bytes = 552939, err = 0.09978634066614944, col = 7, switches = 0)
+(n = 9, m = 1, step = 14, choice = :variable, delta = 0, admitted = 0, child = 0xd84b77a6d4c3a6f3, ms = 1.7512999999999999, bytes = 585673, err = 0.09764351454152731, col = 7, switches = 0)
+templates=9 cells=162 admitted=0 atlas_delta=0 choice=variable scale=1.0
+(n = 9, m = 6, step = 0, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 5.3663, bytes = 3385994, err = 0.09956137760614325, col = 2, switches = 0)
+(n = 9, m = 6, step = 1, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 1.6943, bytes = 82752, err = 0.09956137760614325, col = 3, switches = 0)
+(n = 9, m = 6, step = 2, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 1.3243, bytes = 82752, err = 0.09956137760614325, col = 4, switches = 0)
+(n = 9, m = 6, step = 3, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 1.4024, bytes = 82752, err = 0.09956137760614325, col = 5, switches = 0)
+(n = 9, m = 6, step = 4, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 1.5498, bytes = 84400, err = 0.09956137760614325, col = 6, switches = 0)
+(n = 9, m = 6, step = 5, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 1.3056999999999999, bytes = 86048, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 6, step = 6, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 9.5122, bytes = 3834938, err = 0.09914025465968379, col = 7, switches = 0)
+(n = 9, m = 6, step = 7, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 4.0927999999999995, bytes = 3249211, err = 0.09956137760614325, col = 7, switches = 0)
+(n = 9, m = 6, step = 8, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 4.0518, bytes = 3249403, err = 0.09998339114709509, col = 7, switches = 0)
+(n = 9, m = 6, step = 9, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 4.1305, bytes = 3433453, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 9, m = 6, step = 10, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 4.0083, bytes = 3251315, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 9, m = 6, step = 11, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 3.9931, bytes = 3251043, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 9, m = 6, step = 12, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 4.4566, bytes = 3436933, err = 0.09933666787079432, col = 7, switches = 0)
+(n = 9, m = 6, step = 13, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 4.4746999999999995, bytes = 3253659, err = 0.09978634066614944, col = 7, switches = 0)
+(n = 9, m = 6, step = 14, choice = :variable, delta = 0, admitted = 0, child = 0xe5ec2b0fe879bcfe, ms = 4.4091, bytes = 3440109, err = 0.09764351454152731, col = 7, switches = 0)
+Test Summary:            | Pass  Total   Time
+7.5 Template calibration |  152    152  12.6s
+pan left=1 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=282.6395 bytes=32681309 hit=3
+pan left=2 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=2.0064 bytes=328907 hit=4
+pan left=3 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.509 bytes=290532 hit=5
+pan left=4 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2883 bytes=318205 hit=6
+pan left=5 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2788000000000002 bytes=317357 hit=7
+pan left=6 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2666000000000002 bytes=276438 hit=8
+pan left=7 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.3368 bytes=323565 hit=9
+pan left=8 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2401 bytes=322733 hit=10
+pan left=9 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2531 bytes=278534 hit=11
+pan left=8 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.3822 bytes=325277 hit=10
+pan left=7 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2026000000000001 bytes=321069 hit=9
+pan left=6 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.3341 bytes=276358 hit=8
+pan left=5 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.3449 bytes=319917 hit=7
+pan left=4 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.1895 bytes=315677 hit=6
+pan left=3 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2756 bytes=290532 hit=5
+pan left=2 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2348999999999999 bytes=330811 hit=4
+pan left=1 distinct=9 choice=variable child=13075720835418558095 delta=0 ms=1.2470999999999999 bytes=326475 hit=3
+pan left=0 distinct=8 choice=variable child=13075720835418558095 delta=0 ms=1.2003000000000001 bytes=289039 hit=2
+Test Summary:           | Pass  Total  Time
+7.5 Moving template set |   55     55  2.4s
+9 exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 16708866048
+native=false start (screens = ["GLMakie.Screen{GLFW.Window}"], listeners = (viewport = 21, limits = 7), peak = 0x000000004146d000, live = 351431052)
+native=false round=1 ms=4718.1715 bytes=214558696 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 21, limits = 7), peak = 0x000000005c8bf000, live = 94555574)
+native=false round=2 ms=65.1382 bytes=4113333 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 21, limits = 7), peak = 0x000000005c8bf000, live = 94769723)
+native=false round=3 ms=6.3213 bytes=934901 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 21, limits = 7), peak = 0x000000005c8bf000, live = 95127424)
+native=false round=4 ms=6.4051 bytes=941125 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 21, limits = 7), peak = 0x000000005c8bf000, live = 95484645)
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-roundtrip.png
+native=false round=5 ms=6.6327 bytes=942309 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 21, limits = 7), peak = 0x000000005c8bf000, live = 95842442)
+native=false after destroy (screens = ["CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 21, limits = 7), peak = 0x000000005c8bf000, live = 95514695)
+native=true start (screens = ["GLMakie.Screen{GLFW.Window}"], listeners = (viewport = 20, limits = 6), peak = 0x000000005cbe0000, live = 112295534)
+native=true round=1 ms=179.6773 bytes=15234634 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 20, limits = 6), peak = 0x000000005cf99000, live = 99233791)
+native=true round=2 ms=7.902299999999999 bytes=1806908 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 20, limits = 6), peak = 0x000000005d085000, live = 96046024)
+native=true round=3 ms=7.5587 bytes=1809020 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 20, limits = 6), peak = 0x000000005d085000, live = 96659853)
+native=true round=4 ms=8.3158 bytes=1815244 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 20, limits = 6), peak = 0x000000005d085000, live = 97273218)
+native=true round=5 ms=8.0129 bytes=1816412 (screens = ["GLMakie.Screen{GLFW.Window}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 20, limits = 6), peak = 0x000000005d085000, live = 97886455)
+native=true after destroy (screens = ["CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}", "CairoMakie.Screen{CairoMakie.IMAGE}", "CairoMakie.Screen{CairoMakie.SVG}", "CairoMakie.Screen{CairoMakie.PDF}"], listeners = (viewport = 20, limits = 6), peak = 0x000000005d085000, live = 97236324)
+Test Summary:        | Pass  Total   Time
+7.5 Repeated exports |   20     20  20.8s
+save exit 0
+2026-12-28T16:30:19.8179394+08:00 exit 0

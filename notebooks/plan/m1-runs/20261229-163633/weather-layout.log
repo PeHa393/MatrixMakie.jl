@@ -1,0 +1,4 @@
+julia --project=. test/legend_weather.jl
+Test Summary:   | Pass  Total  Time
+M1 coastal wind |   52     52  8.1s
+EXIT=0

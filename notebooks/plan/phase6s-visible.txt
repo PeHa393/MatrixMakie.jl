@@ -1,0 +1,83 @@
+2026-12-28T15:33:37.6678560+08:00 julia --startup-file=no --project=. examples/phase5_marginals.jl --gl
+  Activating project at `E:\Julia_project\MatrixMakie`
+GLMakie 0.13.17 scale=1.0
+c5
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10-zoom
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10-pan
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [10.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [0.8, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 2.0], [13.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+e1-resize
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 566], [412, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 523], [412, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [10.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 444])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [0.8, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([854, 47], [142, 444])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 2.0], [13.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 47], [412, 444])
+reset
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([236, 566], [478, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([236, 523], [478, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 444])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([854, 47], [142, 444])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([236, 47], [478, 444])
+2026-12-28T15:34:03.9796449+08:00 examples/phase5_marginals.jl --gl exit 0
+2026-12-28T15:34:03.9856003+08:00 julia --startup-file=no --project=. examples/phase5_interaction.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+GL 0.13.17 focus=true size=(755, 695) scale=1.0 viewport=GeometryBasics.HyperRectangle{2, Int64}([100, 47], [528, 528])
+GLFW target=[316.00000643730164, 503.000013589859] delivered=(316.0, 503.0)
+position=(2, 5, -0.7) pick=(Scatter{Tuple{Vector{Point{2, Float64}}}}, 7, 2, 5, -0.7)
+position=(2, 5, -0.7) pick=(Scatter{Tuple{Vector{Point{2, Float64}}}}, 46, 2, 5, -0.7)
+position=(2, 5, -0.7) pick=(Scatter{Tuple{Vector{Point{2, Float64}}}}, 46, 2, 5, -0.7)
+position=(2, 5, -0.7) pick=(Scatter{Tuple{Vector{Point{2, Float64}}}}, 46, 2, 5, -0.7)
+position=(2, 5, -0.7) pick=(Scatter{Tuple{Vector{Point{2, Float64}}}}, 7, 2, 5, -0.7)
+GL 0.13.17 focus=true size=(790, 750) scale=1.0 viewport=GeometryBasics.HyperRectangle{2, Int64}([30, 43], [664, 664])
+limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+GLFW target=[120.54545724391937, 676.8182007074356] delivered=(121.0, 677.0)
+position=(10, 9, 0.79) pick=(Scatter{Tuple{Vector{Point{2, Float64}}}}, 1, 10, 9, 0.79)
+GLFW target=[146.5018216538429, 676.8182007074356] delivered=(147.0, 677.0)
+position=(10, 9, 0.79) pick=nothing
+GLFW target=[44.0, 612.0] delivered=(44.0, 612.0)
+position=(9, 10, 0.79) pick=(Makie.Text{Tuple{Vector{Point{2, Float64}}}}, 1, 9, 10, 0.79)
+limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 5.0], [6.0, 6.0])
+GLFW target=[196.00000494718552, 651.6666749119759] delivered=(196.0, 652.0)
+position=(10, 9, 0.79) pick=(Scatter{Tuple{Vector{Point{2, Float64}}}}, 1, 10, 9, 0.79)
+GLFW target=[243.58667303204538, 651.6666749119759] delivered=(244.0, 652.0)
+position=(10, 9, 0.79) pick=nothing
+GLFW target=[69.0, 537.0] delivered=(69.0, 537.0)
+position=(9, 10, 0.79) pick=(Makie.Text{Tuple{Vector{Point{2, Float64}}}}, 1, 9, 10, 0.79)
+2026-12-28T15:34:30.1374342+08:00 examples/phase5_interaction.jl exit 0
+2026-12-28T15:34:30.1390606+08:00 julia --startup-file=no --project=. examples/phase6_interaction.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+GL 0.13.17 scale=1.0 viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0]) focus=true
+GLFW [340.00000777840614, 151.00000268220901] delivered (340.0, 151.0) expected LineSegments actual (LineSegments{Tuple{Vector{Point{2, Float64}}}}, 108, 10, 5)
+GLFW [340.00000777840614, 160.00000268220901] delivered (340.0, 160.0) expected Scatter actual (Scatter{Tuple{Vector{Point{2, Float64}}}}, 54, 10, 5)
+GLFW [340.00000777840614, 615.0000169873238] delivered (340.0, 615.0) expected LineSegments actual (LineSegments{Tuple{Vector{Point{2, Float64}}}}, 92, 2, 5)
+GLFW [340.00000777840614, 606.0000169873238] delivered (340.0, 606.0) expected Scatter actual (Scatter{Tuple{Vector{Point{2, Float64}}}}, 46, 2, 5)
+GL 0.13.17 scale=1.0 viewport=GeometryBasics.HyperRectangle{2, Int64}([68, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0]) focus=true
+GLFW [419.00000536441803, 268.0000100135803] delivered (419.0, 268.0) expected LineSegments actual (LineSegments{Tuple{Vector{Point{2, Float64}}}}, 188, 4, 5)
+GLFW [410.00000536441803, 273.0000100135803] delivered (410.0, 273.0) expected LineSegments actual (LineSegments{Tuple{Vector{Point{2, Float64}}}}, 190, 4, 5)
+GLFW [446.00000536441803, 273.0000100135803] delivered (446.0, 273.0) expected LineSegments actual (LineSegments{Tuple{Vector{Point{2, Float64}}}}, 192, 4, 5)
+GLFW [428.00000536441803, 268.0000100135803] delivered (428.0, 268.0) expected Scatter actual (Scatter{Tuple{Vector{Point{2, Float64}}}}, 32, 4, 5)
+GLFW [428.00000536441803, 268.0000100135803] delivered (428.0, 268.0) expected nothing actual nothing
+GLFW [828.0000113248825, 76.00000143051147] delivered (828.0, 76.0) expected nothing actual nothing
+Rejected DimensionMismatch
+Rejected BoundsError
+GLFW [428.00000536441803, 268.0000100135803] delivered (428.0, 268.0) expected Scatter actual (Scatter{Tuple{Vector{Point{2, Float64}}}}, 32, 4, 5)
+2026-12-28T15:34:52.5435497+08:00 examples/phase6_interaction.jl exit 0

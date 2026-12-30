@@ -1,0 +1,2982 @@
+MatrixMakie 第六阶段  2026-12-28 UTC+8  master b9768b6 + 工作树
+Julia 1.13.5  Makie 0.24.17  CairoMakie 0.15.17  ComputePipeline 0.1.9  GLMakie 0.13.17
+开发与复验历史。含失败批次，末次有效结果见 phase6-tests.txt 和 phase6-gl.txt。preview 因缓存写权限退出，smoke2 为测试调度参数错误，均已另起进程复验。
+
+==== phase6-probe-cairo.txt  13:51:43 ====
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-native.png
+
+6.1c Native paths, fills and strokes: Test Failed at E:\Julia_project\MatrixMakie\test\phase6_probe.jl:40
+  Expression: RGBf(img[var"end" - j, i]) ≈ RGBf(Makie.to_color(ink))
+   Evaluated: RGB{Float32}(1.0, 1.0, 1.0) ≈ RGB{Float32}(0.0, 0.0, 1.0)
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] native6(gl::Bool)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6_probe.jl:40
+   [3] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6_probe.jl:1961
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [5] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [6] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [7] _start()
+     @ Base .\client.jl:577
+Test Summary:                        | Pass  Fail  Total  Time
+6.1c Native paths, fills and strokes |   12     1     13  6.6s
+RNG of the outermost testset: Random.Xoshiro(0xe2e744881145ba75, 0xf641d1bc26cbd5d5, 0x2540a481445b8034, 0x9fa1534af192a123, 0xdd59374f767524ed)
+ERROR: LoadError: Some tests did not pass: 12 passed, 1 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6_probe.jl:57
+
+
+==== phase6-probe-gl.txt  13:51:47 ====
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1.5f0
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+pkgversion(GLMakie) = v"0.13.17"
+size(f.scene) = (660, 440)
+native [110.00000327825546, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #2 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [220.00000655651093, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #3 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [440.00001311302185, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #6 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [550.0000163912773, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #7 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [330.0000098347664, 330.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Nothing visible=true
+native [132.00000393390656, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [88.00000262260438, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [297.0000088512898, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [253.00000753998754, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #8 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [440.00001311302185, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [605.000018030405, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [330.0000098347664, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [352.00001049041754, 247.5] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+
+6.1c Native paths, fills and strokes: Test Failed at E:\Julia_project\MatrixMakie\test\phase6_probe.jl:49
+  Expression: plot === obj && k in ids
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] native6(gl::Bool)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6_probe.jl:49
+   [3] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6_probe.jl:1961
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [5] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [6] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [7] _start()
+     @ Base .\client.jl:577
+Test Summary:                        | Pass  Fail  Total  Time
+6.1c Native paths, fills and strokes |   25     1     26  4.5s
+RNG of the outermost testset: Random.Xoshiro(0x199ae4650b6a8f58, 0xdcd67cfd55900255, 0xe3bd429acedde7e5, 0xfbe37b273ff0b786, 0x06090675d605227a)
+ERROR: LoadError: Some tests did not pass: 25 passed, 1 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6_probe.jl:57
+
+
+==== phase6-native-cairo.txt  13:52:27 ====
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-native-8152410327200.png
+Test Summary:                        | Pass  Total  Time
+6.1c Native paths, fills and strokes |   13     13  5.6s
+
+
+==== phase6-native-gl.txt  13:52:29 ====
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1.5f0
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+pkgversion(GLMakie) = v"0.13.17"
+size(f.scene) = (660, 440)
+native [110.00000327825546, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #2 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [220.00000655651093, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #3 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [440.00001311302185, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #6 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [550.0000163912773, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #7 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [330.0000098347664, 330.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Nothing visible=true
+native [132.00000393390656, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [88.00000262260438, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [297.0000088512898, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [253.00000753998754, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #8 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [440.00001311302185, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [605.000018030405, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [330.0000098347664, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+
+6.1c Native paths, fills and strokes: Test Failed at E:\Julia_project\MatrixMakie\test\phase6_probe.jl:40
+  Expression: RGBf(img[var"end" - j, i]) ≈ RGBf(Makie.to_color(ink))
+   Evaluated: RGB{Float32}(1.0, 0.0, 0.0) ≈ RGB{Float32}(0.0, 0.0, 1.0)
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] native6(gl::Bool)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6_probe.jl:40
+   [3] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6_probe.jl:1961
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [5] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [6] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [7] _start()
+     @ Base .\client.jl:577
+native [349.0000104010105, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+Test Summary:                        | Pass  Fail  Total  Time
+6.1c Native paths, fills and strokes |   25     1     26  4.6s
+RNG of the outermost testset: Random.Xoshiro(0x62f01021541ca237, 0xe50940fc23aef92d, 0xd8d643b3f0fb6161, 0x04fde9359b04d88a, 0x712c8610b1346069)
+ERROR: LoadError: Some tests did not pass: 25 passed, 1 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6_probe.jl:57
+
+
+==== phase6-native2-gl.txt  13:52:53 ====
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1.5f0
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+pkgversion(GLMakie) = v"0.13.17"
+size(f.scene) = (660, 440)
+native [110.00000327825546, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #2 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [220.00000655651093, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #3 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [440.00001311302185, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #6 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [550.0000163912773, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #7 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [330.0000098347664, 330.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Nothing visible=true
+native [132.00000393390656, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [88.00000262260438, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [297.0000088512898, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [253.00000753998754, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #8 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [440.00001311302185, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [605.000018030405, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [330.0000098347664, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [353.00001052021975, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+Test Summary:                        | Pass  Total  Time
+6.1c Native paths, fills and strokes |   26     26  3.7s
+
+
+==== phase6-native2-cairo.txt  13:52:53 ====
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-native-8152410327200.png
+Test Summary:                        | Pass  Total  Time
+6.1c Native paths, fills and strokes |   13     13  5.6s
+
+
+==== phase6-fixed.txt  13:53:55 ====
+p.pixel_scale[] = [160.0, 64.0]
+length.(p.batch_indices[]) = [420, 70]
+((p.batches[])[1]).positions[187:192] = Point{2, Float64}[[4.275, 3.5], [4.725, 3.5], [4.275, 3.375], [4.275, 3.625], [4.725, 3.375], [4.725, 3.625]]
+(p.encoded[]).params[1] = (size = 0.24537386440559092, color = 0.234375)
+(q.encoded[]).params[1] = (text = "15", fontsize = 13, align = (:center, :center), color = :black)
+(r.encoded[]).params[1] = (number = 101,)
+
+
+==== phase6-smoke.txt  13:55:45 ====
+ERROR: Failed to resolve raw_batch_indices:
+[ComputeEdge] raw_batch_indices, marker_colors = (::MapFunctionWrapper(#glyph_nodes!##10))((batches, glyph, rules, marker_colorrange, fill_map, fill_low, fill_high, stroke_palette, ), changed, cached)
+  @ unknown method location
+[ComputeEdge] batches, positions, diameters, indices = #glyph_nodes!##0((glyph, geometry, encoded, pixel_scale, ), changed, cached)
+  @ E:\Julia_project\MatrixMakie\src\batches.jl:310
+  with edge inputs:
+    glyph = Main.draw
+    geometry = MatrixLayout(MatrixMakie.AxisLayout([1, 2], false, [1, 2], [0.0, 1.0], [1.0, 2.0], [0.5, 1.5], [1.0, 1.0], [1.0, 1.0], (0.0, 2.0), UnitRange{Int64}[1:2], nothing, nothing, 0.0, true), MatrixMakie.AxisLayout([1], false, [1], [0.0], [1.0], [0.5], [1.0], [1.0], (0.0, 1.0), UnitRange{Int64}[1:1], nothing, nothing, 0.0, true))
+    encoded = (cells = CartesianIndex{2}[CartesianIndex(1, 1), CartesianIndex(1, 2)], sizes = Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}[], colors = Union{ColorTypes.RGBA{Float32}, Float64}[], params = NamedTuple[(v = 1,), (v = 2,)])
+    pixel_scale = [54.3, 39.5]
+Triggered by update of:
+  geometry, pixel_area, axis_limits, metadata, ##binding#144, missingcolor, glyph, colorrange, style, encode or mask
+Due to ERROR: MethodError: no method matching Int64(::GeometryBasics.OffsetInteger{-1, UInt32})
+The type `Int64` exists, but no method is defined for this combination of argument types when trying to construct it.
+
+Closest candidates are:
+  (::Type{T})(::T) where T<:Number
+   @ Core boot.jl:1018
+  Int64(!Matched::Float64)
+   @ Base float.jl:921
+  Int64(!Matched::Float32)
+   @ Base float.jl:921
+  ...
+
+Stacktrace:
+   [1] _broadcast_getindex_evalf
+     @ .\broadcast.jl:704 [inlined]
+   [2] _broadcast_getindex
+     @ .\broadcast.jl:677 [inlined]
+   [3] _getindex
+     @ .\broadcast.jl:700 [inlined]
+   [4] _broadcast_getindex
+     @ .\broadcast.jl:676 [inlined]
+   [5] (::Base.Broadcast.var"#copy##0#copy##1"{Base.Broadcast.Broadcasted{Base.Broadcast.Style{Tuple}, Nothing, typeof(+), Tuple{Base.Broadcast.Broadcasted{Base.Broadcast.Style{Tuple}, Nothing, Type{Int64}, Tuple{Tuple{GeometryBasics.OffsetInteger{-1, UInt32}, GeometryBasics.OffsetInteger{-1, UInt32}, GeometryBasics.OffsetInteger{-1, UInt32}}}}, Int64}}})(k::Int64)
+     @ Base.Broadcast .\broadcast.jl:1131
+   [6] macro expansion
+     @ .\ntuple.jl:68 [inlined]
+   [7] ntuple
+     @ .\ntuple.jl:65 [inlined]
+   [8] copy
+     @ .\broadcast.jl:1131 [inlined]
+   [9] materialize
+     @ .\broadcast.jl:899 [inlined]
+  [10] poly!(pen::MatrixMakie.Pen, points::Vector{Tuple{Float64, Float64}}; color::Symbol)
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\batches.jl:136
+  [11] poly!
+     @ E:\Julia_project\MatrixMakie\src\batches.jl:127 [inlined]
+  [12] #poly!#54
+     @ E:\Julia_project\MatrixMakie\src\batches.jl:124 [inlined]
+  [13] poly!
+     @ E:\Julia_project\MatrixMakie\src\batches.jl:121 [inlined]
+  [14] draw(p::MatrixMakie.Pen; v::Int64)
+     @ Main .\none:1
+  [15] draw
+     @ .\none:1 [inlined]
+  [16] draw!(pen::MatrixMakie.Pen, glyph::typeof(draw), params::@NamedTuple{v::Int64})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\bubbles.jl:51
+  [17] glyph_batches(glyph::Function, L::MatrixLayout, encoded::@NamedTuple{cells::Vector{CartesianIndex{2}}, sizes::Vector{Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}}, colors::Vector{Union{ColorTypes.RGBA{Float32}, Float64}}, params::Vector{NamedTuple}}, scale::Vec{2, Float64})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\batches.jl:184
+  [18] (::MatrixMakie.var"#glyph_nodes!##0#glyph_nodes!##1")(args::@NamedTuple{glyph::typeof(draw), geometry::MatrixLayout, encoded::@NamedTuple{cells::Vector{CartesianIndex{2}}, sizes::Vector{Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}}, colors::Vector{Union{ColorTypes.RGBA{Float32}, Float64}}, params::Vector{NamedTuple}}, pixel_scale::Vec{2, Float64}}, ::@NamedTuple{glyph::Bool, geometry::Bool, encoded::Bool, pixel_scale::Bool}, cached::Nothing)
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\batches.jl:310
+  [19] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}, f::MatrixMakie.var"#glyph_nodes!##0#glyph_nodes!##1", inputs::@NamedTuple{glyph::Base.RefValue{Any}, geometry::Base.RefValue{MatrixLayout}, encoded::Base.RefValue{@NamedTuple{cells::Vector{CartesianIndex{2}}, sizes::Vector{Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}}, colors::Vector{Union{ColorTypes.RGBA{Float32}, Float64}}, params::Vector{NamedTuple}}}, pixel_scale::Base.RefValue{Vec{2, Float64}}})
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:147
+  [20] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:125
+  [21] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:678
+  [22] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+     @ Base .\lock.jl:335
+  [23] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+  [24] _resolve!(computed::ComputePipeline.Computed)
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+  [25] foreach
+     @ .\abstractarray.jl:3212 [inlined]
+  [26] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:675
+  [27] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+     @ Base .\lock.jl:335
+  [28] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+  [29] _resolve!(computed::ComputePipeline.Computed)
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+  [30] resolve!(computed::ComputePipeline.Computed)
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:658
+  [31] getindex
+     @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:573 [inlined]
+  [32] (::ComputePipeline.var"#13#14"{Bool, ComputePipeline.ComputeGraph, Symbol})()
+     @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:289
+  [33] get!(default::ComputePipeline.var"#13#14"{Bool, ComputePipeline.ComputeGraph, Symbol}, h::Dict{Symbol, Observable}, key::Symbol)
+     @ Base .\dict.jl:460
+  [34] #get_observable!#11
+     @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:283 [inlined]
+  [35] get_observable!
+     @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:275 [inlined]
+  [36] #get_observable!#15
+     @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:299 [inlined]
+  [37] get_observable!
+     @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:296 [inlined]
+  [38] glyph_nodes!(p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\batches.jl:344
+  [39] plot!(p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:335
+  [40] connect_plot!(parent::Scene, plot::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+     @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\compute-plots.jl:884
+  [41] plot!
+     @ E:\Julia\packages\packages\Makie\XC3jV\src\interfaces.jl:213 [inlined]
+  [42] plot!(ax::Axis, plot::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+     @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:572
+  [43] _create_plot!(::Function, ::Dict{Symbol, Any}, ::Axis, ::MatrixMakie.MatrixContext, ::Vararg{Any})
+     @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:542
+  [44] #matrixplot!#74
+     @ E:\Julia\packages\packages\Makie\XC3jV\src\recipes.jl:571 [inlined]
+  [45] add_layer!(ctx::MatrixMakie.MatrixContext, key::Symbol; glyph::Function, encode::@NamedTuple{v::var"#45#46"}, style::@NamedTuple{}, kwargs::@Kwargs{})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:117
+  [46] add_layer!
+     @ E:\Julia_project\MatrixMakie\src\recipe.jl:113 [inlined]
+  [47] add_layer!(ctx::MatrixMakie.MatrixContext, data::@NamedTuple{value::Matrix{Int64}}; kwargs::@Kwargs{glyph::typeof(draw), encode::@NamedTuple{v::var"#45#46"}})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:126
+  [48] matrixplot!(ax::Axis, data::Matrix{Int64}; layout::Nothing, matrixticks::Bool, kwargs::@Kwargs{glyph::typeof(draw), encode::@NamedTuple{v::var"#45#46"}})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:145
+  [49] matrixplot!
+     @ E:\Julia_project\MatrixMakie\src\recipe.jl:134 [inlined]
+  [50] matrixplot(data::Matrix{Int64}; axis::@NamedTuple{}, figure::@NamedTuple{}, legend::Nothing, matrixticks::Bool, kwargs::@Kwargs{glyph::typeof(draw), encode::@NamedTuple{v::var"#45#46"}})
+     @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:159
+  [51] top-level scope
+     @ none:1
+  [52] eval(m::Module, e::Any)
+     @ Core .\boot.jl:489
+  [53] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:310
+  [54] _start()
+     @ Base .\client.jl:577
+
+
+==== phase6-smoke2.txt  13:56:19 ====
+ERROR: SystemError: opening file "E:\\Julia_project\\MatrixMakie\\51048": No such file or directory
+Stacktrace:
+ [1] include(mod::Module, _path::String)
+   @ Base .\Base.jl:309
+ [2] exec_options(opts::Base.JLOptions)
+   @ Base .\client.jl:344
+ [3] _start()
+   @ Base .\client.jl:577
+
+
+==== phase6-smoke3.txt  13:56:55 ====
+length.(p.batch_indices[]) = [1436]
+q.stroke_palette[] = ((0.0, 1.0), :plasma, Makie.Automatic(), Makie.Automatic())
+((q.plots[1]).strokecolor[])[1] = RGBA{Float32}(0.940015, 0.975158, 0.131326, 1.0)
+length.(p.batch_indices[]) = [4597, 242, 121]
+
+
+==== phase6-early.txt  13:57:25 ====
+Test Summary:       | Pass  Total  Time
+1.1 Data and layout |   79     79  1.4s
+Test Summary:           | Pass  Total  Time
+1.2a Pen and projection |   65     65  8.9s
+Test Summary:                              | Pass  Total  Time
+1.2b Automatic bounds and missing channels |   16     16  2.6s
+Test Summary:              | Pass  Total  Time
+1.3 Single binding updates |   65     65  1.7s
+Test Summary:                          | Pass  Total  Time
+2.1a Named matrices and shared updates |   26     26  1.6s
+Test Summary:     | Pass  Total  Time
+2.1b Shared stars |   29     29  1.1s
+Test Summary:                         | Pass  Total  Time
+2.2 Independent bindings and deletion |   38     38  1.2s
+Test Summary:        | Pass  Total  Time
+2.2 Context lifetime |   29     29  0.6s
+Test Summary:                              | Pass  Total  Time
+2.3a Coordinated updates and notifications |   29     29  0.9s
+Test Summary:                  | Pass  Total  Time
+2.3b Split publication control |    2      2  0.2s
+Test Summary:                            | Pass  Total  Time
+2.3b Atomic resize with a hidden binding |   52     52  1.9s
+Test Summary:                                     | Pass  Total  Time
+2.3b Released bindings, defaults and fixed limits |    7      7  0.5s
+Test Summary:                      | Pass  Total  Time
+1A.1 Original indices and metadata |   96     96  1.9s
+Test Summary:                             | Pass  Total  Time
+1A.2 Shared metadata and independent data |   81     81  2.9s
+Test Summary:                      | Pass  Total  Time
+1A.3 Shared updates and projection |  187    187  1.3s
+Test Summary:                           | Pass  Total  Time
+1A.3 Sources and targeted notifications |   17     17  3.8s
+Test Summary:                  | Pass  Total  Time
+1A.4 Full metadata replacement |   19     19  2.3s
+Test Summary:                           | Pass  Total  Time
+1A.4 Atomic resize with shared metadata |   25     25  2.4s
+Test Summary:          | Pass  Total  Time
+1A.4 Metadata lifetime |   18     18  0.6s
+Test Summary:                         | Pass  Total  Time
+3.1a Linear scales and derived values |   44     44  1.4s
+Test Summary:                   | Pass  Total  Time
+3.1b CSC extrema and zero scope |   22     22  0.7s
+Test Summary:                                               | Pass  Total  Time
+4.1b Transformed endpoints, invalid values and sparse zeros |   28     28  1.0s
+Test Summary:                                | Pass  Total  Time
+4.1c Category order, sign and bin boundaries |   29     29  0.4s
+Test Summary:                                 | Pass  Total  Time
+1B.1 Preparation, selection and marker colors |   22     22  2.6s
+Test Summary:                         | Pass  Total  Time
+1B.1 Named sources and field versions |   34     34  1.8s
+Test Summary:                       | Pass  Total  Time
+4.1b Area, transform changes and A3 |   14     14  1.6s
+Test Summary:                                           | Pass  Total  Time
+4.1b Logarithmic color, reversed ticks and notification |   10     10  3.2s
+Test Summary:                                    | Pass  Total  Time
+1B.2 Selection, whole-cell encoding and defaults |   34     34  1.8s
+Test Summary:                                  | Pass  Total  Time
+1B.2 Tile selection and missing-value priority |    8      8  0.9s
+Test Summary:                                          | Pass  Total  Time
+1B.3 Tile, marker and independent binding dependencies |   29     29  0.8s
+Test Summary:                                              | Pass  Total  Time
+1B.3 Matrix names, shared metadata and layout dependencies |   32     32  0.7s
+Test Summary:                                   | Pass  Total  Time
+1C.1 Public function glyphs, defaults and units |   22     22  1.2s
+Test Summary:                                       | Pass  Total  Time
+1C.2 Circle projection, pixels and original indices |  102    102  0.5s
+Test Summary:                          | Pass  Total  Time
+1C.2 Batch size, layering and lifetime |   44     44  1.2s
+
+4.3a Local units, offsets, object dispatch and styles: Error During Test at E:\Julia_project\MatrixMakie\test\glyphs.jl:155
+  Got exception outside of a @test
+  FieldError: type NamedTuple has no field `strokecolor`, available fields: `size`, `marker`, `rotation`, `color`
+  Stacktrace:
+    [1] getproperty
+      @ .\Base_compiler.jl:57 [inlined]
+    [2] draw!(pen::MatrixMakie.Pen, ::Marker{UnionAll}, params::@NamedTuple{size::Tuple{Float64, Float64}, marker::UnionAll, rotation::Int64, color::Symbol})
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\bubbles.jl:46
+    [3] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\glyphs.jl:156
+    [4] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+    [5] macro expansion
+      @ E:\Julia_project\MatrixMakie\test\glyphs.jl:159 [inlined]
+    [6] include(mapexpr::Function, mod::Module, _path::String)
+      @ Base .\Base.jl:310
+    [7] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\runtests.jl:70
+    [8] include(mod::Module, _path::String)
+      @ Base .\Base.jl:309
+    [9] exec_options(opts::Base.JLOptions)
+      @ Base .\client.jl:344
+   [10] _start()
+      @ Base .\client.jl:577
+Test Summary:                                         | Error  Total  Time
+4.3a Local units, offsets, object dispatch and styles |     1      1  0.7s
+RNG of the outermost testset: Random.Xoshiro(0xb704eb52e53e1cd3, 0xf21cb7f438d35415, 0x9b4160a9336023db, 0xaa3eaf876a3a3790, 0x3d58c33178305149)
+ERROR: LoadError: Some tests did not pass: 0 passed, 0 failed, 1 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\glyphs.jl:155
+in expression starting at E:\Julia_project\MatrixMakie\test\runtests.jl:70
+
+
+==== phase6-share1.txt  13:59:24 ====
+(p.rules[]).mid.prepared.domain = (-13, 15)
+(p.rules[]).mid.prepared.domain = (-13, 29)
+(p.encoded[]).params[1] = (size = 0.24537386440559092, color = 0.234375, strokecolor = :black, strokewidth = 0)
+(p.rules[]).color.prepared.domain = (-2, 8)
+(p.rules[]).color.prepared.domain = (1, 4)
+ERROR: MethodError: setproperty!(::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, ::Symbol, ::@NamedTuple{color::Pair{Symbol, Scale{typeof(identity), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}) is ambiguous.
+
+Candidates:
+  setproperty!(p::Plot{MatrixMakie.matrixplot}, key::Symbol, value::Union{Function, NamedTuple, Pair})
+    @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:178
+  setproperty!(x::Union{Attributes, AbstractPlot}, key::Symbol, value::NamedTuple)
+    @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\attributes.jl:105
+
+Possible fix, define
+  setproperty!(::Plot{MatrixMakie.matrixplot}, ::Symbol, ::NamedTuple)
+
+Stacktrace:
+ [1] top-level scope
+   @ none:1
+ [2] eval(m::Module, e::Any)
+   @ Core .\boot.jl:489
+ [3] exec_options(opts::Base.JLOptions)
+   @ Base .\client.jl:310
+ [4] _start()
+   @ Base .\client.jl:577
+
+
+==== phase6-share2.txt  14:00:36 ====
+(p.rules[]).mid.prepared.domain = (-13, 15)
+(p.rules[]).mid.prepared.domain = (-13, 29)
+(p.encoded[]).params[1] = (size = 0.24537386440559092, color = 0.234375, strokecolor = :black, strokewidth = 0)
+(p.rules[]).color.prepared.domain = (-2, 8)
+(p.rules[]).color.prepared.domain = (1, 4)
+(p.rules[]).color.prepared.domain = (-2, 8)
+(p.rules[]).color.prepared.domain = (1, 4)
+
+
+==== phase6-early2.txt  14:01:19 ====
+Test Summary:       | Pass  Total  Time
+1.1 Data and layout |   79     79  1.4s
+Test Summary:           | Pass  Total   Time
+1.2a Pen and projection |   65     65  10.4s
+Test Summary:                              | Pass  Total  Time
+1.2b Automatic bounds and missing channels |   16     16  3.1s
+Test Summary:              | Pass  Total  Time
+1.3 Single binding updates |   65     65  1.8s
+Test Summary:                          | Pass  Total  Time
+2.1a Named matrices and shared updates |   26     26  1.6s
+Test Summary:     | Pass  Total  Time
+2.1b Shared stars |   29     29  1.4s
+Test Summary:                         | Pass  Total  Time
+2.2 Independent bindings and deletion |   38     38  1.4s
+Test Summary:        | Pass  Total  Time
+2.2 Context lifetime |   29     29  0.6s
+Test Summary:                              | Pass  Total  Time
+2.3a Coordinated updates and notifications |   29     29  1.0s
+Test Summary:                  | Pass  Total  Time
+2.3b Split publication control |    2      2  0.2s
+Test Summary:                            | Pass  Total  Time
+2.3b Atomic resize with a hidden binding |   52     52  1.9s
+Test Summary:                                     | Pass  Total  Time
+2.3b Released bindings, defaults and fixed limits |    7      7  0.5s
+Test Summary:                      | Pass  Total  Time
+1A.1 Original indices and metadata |   96     96  1.7s
+Test Summary:                             | Pass  Total  Time
+1A.2 Shared metadata and independent data |   81     81  3.0s
+Test Summary:                      | Pass  Total  Time
+1A.3 Shared updates and projection |  187    187  1.3s
+Test Summary:                           | Pass  Total  Time
+1A.3 Sources and targeted notifications |   17     17  3.7s
+Test Summary:                  | Pass  Total  Time
+1A.4 Full metadata replacement |   19     19  2.2s
+Test Summary:                           | Pass  Total  Time
+1A.4 Atomic resize with shared metadata |   25     25  2.3s
+Test Summary:          | Pass  Total  Time
+1A.4 Metadata lifetime |   18     18  0.5s
+Test Summary:                         | Pass  Total  Time
+3.1a Linear scales and derived values |   44     44  1.3s
+Test Summary:                   | Pass  Total  Time
+3.1b CSC extrema and zero scope |   22     22  0.8s
+Test Summary:                                               | Pass  Total  Time
+4.1b Transformed endpoints, invalid values and sparse zeros |   28     28  1.0s
+Test Summary:                                | Pass  Total  Time
+4.1c Category order, sign and bin boundaries |   29     29  0.4s
+Test Summary:                                 | Pass  Total  Time
+1B.1 Preparation, selection and marker colors |   22     22  2.9s
+Test Summary:                         | Pass  Total  Time
+1B.1 Named sources and field versions |   34     34  2.1s
+Test Summary:                       | Pass  Total  Time
+4.1b Area, transform changes and A3 |   14     14  2.2s
+Test Summary:                                           | Pass  Total  Time
+4.1b Logarithmic color, reversed ticks and notification |   10     10  3.8s
+Test Summary:                                    | Pass  Total  Time
+1B.2 Selection, whole-cell encoding and defaults |   34     34  2.3s
+Test Summary:                                  | Pass  Total  Time
+1B.2 Tile selection and missing-value priority |    8      8  1.1s
+Test Summary:                                          | Pass  Total  Time
+1B.3 Tile, marker and independent binding dependencies |   29     29  0.7s
+Test Summary:                                              | Pass  Total  Time
+1B.3 Matrix names, shared metadata and layout dependencies |   32     32  0.7s
+Test Summary:                                   | Pass  Total  Time
+1C.1 Public function glyphs, defaults and units |   22     22  1.6s
+Test Summary:                                       | Pass  Total  Time
+1C.2 Circle projection, pixels and original indices |  102    102  0.7s
+Test Summary:                          | Pass  Total  Time
+1C.2 Batch size, layering and lifetime |   44     44  1.5s
+Test Summary:                                         | Pass  Total  Time
+4.3a Local units, offsets, object dispatch and styles |   28     28  2.7s
+Test Summary:                                         | Pass  Total  Time
+4.3a Signed ellipse projection and marker equivalence |   24     24  1.1s
+Test Summary:                                       | Pass  Total  Time
+4.3b Command order, batch counts and endpoint picks |   34     34  1.9s
+Test Summary:                                     | Pass  Total  Time
+4.3b Empty, conditional and visible text commands |   31     31  1.5s
+Test Summary:                                           | Pass  Total  Time
+4.3b Overlapping transparent commands retain cell order |    2      2  0.5s
+Test Summary:                                  | Pass  Total  Time
+4.3b Per-segment widths and multiple endpoints |    4      4  0.4s
+Test Summary:                             | Pass  Total  Time
+3.2a Tile defaults, styles and validation |   51     51  2.8s
+Test Summary:                                  | Pass  Total  Time
+3.2b Effective rectangles and original indices |  121    121  0.7s
+Test Summary:                                        | Pass  Total  Time
+3.3a Input labels, empty domains and reversed ranges |   33     33  1.7s
+Test Summary:                      | Pass  Total  Time
+3.3a Managed and manual Axis ticks |   12     12  0.6s
+Test Summary:                                          | Pass  Total  Time
+3.3b Shared scales, sparse storage and legend lifetime |   20     20  0.8s
+Test Summary:                                         | Pass  Total  Time
+3.3b Coordinated resize preserves ticks and colorbars |    8      8  0.3s
+Test Summary:                         | Pass  Total  Time
+3.4a Direction, edges and raw indices |    8      8  0.1s
+Test Summary:                                               | Pass  Total  Time
+3.4a Native matrix order, singleton axes and weighted cells |   38     38  1.3s
+Test Summary:                                     | Pass  Total  Time
+3.4b Native heatmap and ordinary rectangles agree |   50     50  0.6s
+Test Summary:                               | Pass  Total  Time
+3.4b Switching, coherent frames and cleanup |   51     51  1.2s
+Test Summary:                                     | Pass  Total  Time
+4.1a A2 signed heatmap, labels, centers and seams |    9      9  0.6s
+Test Summary:                                      | Pass  Total  Time
+4.2a Display regions, set operations and traversal |   21     21  1.1s
+Test Summary:                                                | Pass  Total  Time
+4.2a Significance follows original data through permutations |    6      6  0.5s
+Test Summary:                                            | Pass  Total  Time
+4.2b B6 and E2 strength threshold, visibility and pixels |   85     85  0.7s
+Test Summary:                                             | Pass  Total  Time
+4.1c Reusable layers, discrete colors and whole encodings |   21     21  4.1s
+Test Summary:                    | Pass  Total  Time
+4.4a B4 signs and magnitude bins |  259    259  2.0s
+Test Summary:                                        | Pass  Total  Time
+4.3b / 4.4a Rectangular significance and text legend |   10     10  1.5s
+Test Summary:                                | Pass  Total  Time
+4.3b A1 original order, centered signed text |   10     10  1.2s
+Test Summary:                                        | Pass  Total  Time
+4.3b / 4.4a A4 lower squares and horizontal colorbar |   11     11  0.7s
+Test Summary:                                           | Pass  Total  Time
+4.3b / 4.3c A5 diagonal segments and B5 mirrored shapes |   22     22  1.0s
+Test Summary:                           | Pass  Total  Time
+4.3c A6 overlapping squares and numbers |   11     11  0.7s
+Test Summary:                                                  | Pass  Total  Time
+4.3c A7 disjoint regions and E4 deletion from an existing Axis |   33     33  1.1s
+Test Summary:                                    | Pass  Total  Time
+4.4c E6 shared palette and independent text size |   30     30  0.9s
+Test Summary:                                         | Pass  Total  Time
+4.4b Raw, real-cell and final-channel ellipse legends |   19     19  2.1s
+Test Summary:                                            | Pass  Total  Time
+4.4b Missing inputs, metadata, styles and skipped labels |   16     16  0.9s
+Test Summary:                                 | Pass  Total  Time
+4.4b Independent units and shared preparation |    8      8  0.6s
+Test Summary:                                             | Pass  Total  Time
+4.4b Real-cell legend veto before coordinated publication |   68     68  0.8s
+Test Summary:                       | Pass  Total  Time
+5.1a Ordered blocks, gaps and reuse |   56     56  3.4s
+Test Summary:                              | Pass  Total  Time
+5.1b Anchors and exact half-open intervals |  477    477  0.7s
+Test Summary:                                   | Pass  Total  Time
+5.1c Atomic regrouping, metadata and tile paths |   25     25  1.4s
+Test Summary:                         | Pass  Total  Time
+5.2a Context grid, ticks and layering |   46     46  1.8s
+Test Summary:                               | Pass  Total  Time
+5.2b Repeated groups, gap pixels, C7 and E7 |   45     45  3.1s
+Test Summary:                                                  | Pass  Total  Time
+5.2c All six region figures, staircase edges and label updates |   42     42  4.6s
+Test Summary:                                       | Pass  Total  Time
+5.3a Synchronized geometry, metadata and statistics |   36     36  5.8s
+Test Summary:                            | Pass  Total  Time
+5.3b Actual viewport, links and lifetime |   62     62  1.0s
+Test Summary:                        | Pass  Total  Time
+5.3c C5 to C10, 44 spans and 22 bars | 1369   1369  2.9s
+Test Summary:                                | Pass  Total  Time
+5.3d C6 fixed merges and 22 projected leaves |  144    144  0.6s
+┌ Warning: Picking not supported yet by CairoMakie
+└ @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\interaction\events.jl:63
+Test Summary:                                   | Pass  Total  Time
+5.4b Projected cell geometry and pick ownership |   51     51  0.8s
+
+
+==== phase6-preview-phase6_shapes.txt  14:01:30 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\logs\\manifest_usage.toml.pid", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Pkg.Types.var"#write_env_usage##0#write_env_usage##1"{Vector{String}, String, Dates.DateTime, String}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:94 [inlined]
+ [11] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [12] write_env_usage(source_files::Vector{String}, usage_filepath::String)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:771
+ [13] write_env_usage
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:756 [inlined]
+ [14] Pkg.Types.EnvCache(env::Nothing)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:451
+ [15] EnvCache
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:419 [inlined]
+ [16] add_snapshot_to_undo(env::Nothing)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1729
+ [17] add_snapshot_to_undo
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1725 [inlined]
+ [18] activate(path::String; shared::Bool, temp::Bool, io::IOContext{IO})
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1513
+ [19] activate(path::String)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1472
+ [20] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\phase6_shapes.jl:3
+ [21] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [22] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [23] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\phase6_shapes.jl:1
+phase6_shapes exit 1
+
+
+==== phase6-preview-phase6_flow.txt  14:01:30 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\logs\\manifest_usage.toml.pid", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Pkg.Types.var"#write_env_usage##0#write_env_usage##1"{Vector{String}, String, Dates.DateTime, String}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:94 [inlined]
+ [11] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [12] write_env_usage(source_files::Vector{String}, usage_filepath::String)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:771
+ [13] write_env_usage
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:756 [inlined]
+ [14] Pkg.Types.EnvCache(env::Nothing)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:451
+ [15] EnvCache
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:419 [inlined]
+ [16] add_snapshot_to_undo(env::Nothing)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1729
+ [17] add_snapshot_to_undo
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1725 [inlined]
+ [18] activate(path::String; shared::Bool, temp::Bool, io::IOContext{IO})
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1513
+ [19] activate(path::String)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1472
+ [20] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\phase6_flow.jl:3
+ [21] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [22] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [23] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\phase6_flow.jl:1
+phase6_flow exit 1
+
+
+==== phase6-preview-phase6_weighted.txt  14:01:30 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\logs\\manifest_usage.toml.pid", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Pkg.Types.var"#write_env_usage##0#write_env_usage##1"{Vector{String}, String, Dates.DateTime, String}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:94 [inlined]
+ [11] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [12] write_env_usage(source_files::Vector{String}, usage_filepath::String)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:771
+ [13] write_env_usage
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:756 [inlined]
+ [14] Pkg.Types.EnvCache(env::Nothing)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:451
+ [15] EnvCache
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:419 [inlined]
+ [16] add_snapshot_to_undo(env::Nothing)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1729
+ [17] add_snapshot_to_undo
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1725 [inlined]
+ [18] activate(path::String; shared::Bool, temp::Bool, io::IOContext{IO})
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1513
+ [19] activate(path::String)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1472
+ [20] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\phase6_weighted.jl:3
+ [21] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [22] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [23] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\phase6_weighted.jl:1
+phase6_weighted exit 1
+
+
+==== phase6-preview-phase6_intervals.txt  14:01:30 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\logs\\manifest_usage.toml.pid", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Pkg.Types.var"#write_env_usage##0#write_env_usage##1"{Vector{String}, String, Dates.DateTime, String}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:94 [inlined]
+ [11] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [12] write_env_usage(source_files::Vector{String}, usage_filepath::String)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:771
+ [13] write_env_usage
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:756 [inlined]
+ [14] Pkg.Types.EnvCache(env::Nothing)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:451
+ [15] EnvCache
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:419 [inlined]
+ [16] add_snapshot_to_undo(env::Nothing)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1729
+ [17] add_snapshot_to_undo
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1725 [inlined]
+ [18] activate(path::String; shared::Bool, temp::Bool, io::IOContext{IO})
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1513
+ [19] activate(path::String)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1472
+ [20] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\phase6_intervals.jl:3
+ [21] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [22] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [23] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\phase6_intervals.jl:1
+phase6_intervals exit 1
+
+
+==== phase6-preview-phase6_dial.txt  14:01:32 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\logs\\manifest_usage.toml.pid", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Pkg.Types.var"#write_env_usage##0#write_env_usage##1"{Vector{String}, String, Dates.DateTime, String}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:94 [inlined]
+ [11] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [12] write_env_usage(source_files::Vector{String}, usage_filepath::String)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:771
+ [13] write_env_usage
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:756 [inlined]
+ [14] Pkg.Types.EnvCache(env::Nothing)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:451
+ [15] EnvCache
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:419 [inlined]
+ [16] add_snapshot_to_undo(env::Nothing)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1729
+ [17] add_snapshot_to_undo
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1725 [inlined]
+ [18] activate(path::String; shared::Bool, temp::Bool, io::IOContext{IO})
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1513
+ [19] activate(path::String)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1472
+ [20] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\phase6_dial.jl:3
+ [21] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [22] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [23] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\phase6_dial.jl:1
+phase6_dial exit 1
+
+
+==== phase6-preview-phase6_relations.txt  14:01:32 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\logs\\manifest_usage.toml.pid", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Pkg.Types.var"#write_env_usage##0#write_env_usage##1"{Vector{String}, String, Dates.DateTime, String}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:94 [inlined]
+ [11] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [12] write_env_usage(source_files::Vector{String}, usage_filepath::String)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:771
+ [13] write_env_usage
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:756 [inlined]
+ [14] Pkg.Types.EnvCache(env::Nothing)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:451
+ [15] EnvCache
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:419 [inlined]
+ [16] add_snapshot_to_undo(env::Nothing)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1729
+ [17] add_snapshot_to_undo
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1725 [inlined]
+ [18] activate(path::String; shared::Bool, temp::Bool, io::IOContext{IO})
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1513
+ [19] activate(path::String)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1472
+ [20] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\phase6_relations.jl:3
+ [21] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [22] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [23] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\phase6_relations.jl:1
+phase6_relations exit 1
+
+
+==== phase6-preview-phase6_scales.txt  14:01:32 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\logs\\manifest_usage.toml.pid", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Pkg.Types.var"#write_env_usage##0#write_env_usage##1"{Vector{String}, String, Dates.DateTime, String}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:94 [inlined]
+ [11] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [12] write_env_usage(source_files::Vector{String}, usage_filepath::String)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:771
+ [13] write_env_usage
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:756 [inlined]
+ [14] Pkg.Types.EnvCache(env::Nothing)
+    @ Pkg.Types E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:451
+ [15] EnvCache
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\Types.jl:419 [inlined]
+ [16] add_snapshot_to_undo(env::Nothing)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1729
+ [17] add_snapshot_to_undo
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1725 [inlined]
+ [18] activate(path::String; shared::Bool, temp::Bool, io::IOContext{IO})
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1513
+ [19] activate(path::String)
+    @ Pkg.API E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Pkg\src\API.jl:1472
+ [20] top-level scope
+    @ E:\Julia_project\MatrixMakie\examples\phase6_scales.jl:3
+ [21] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [22] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [23] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\examples\phase6_scales.jl:1
+phase6_scales exit 1
+
+
+==== phase6-review-phase6_shapes.txt  14:02:08 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b2.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b1-wide.png
+phase6_shapes exit 0
+
+
+==== phase6-review-phase6_weighted.txt  14:02:09 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-tall.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-tall.png
+phase6_weighted exit 0
+
+
+==== phase6-review-phase6_intervals.txt  14:02:12 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-fixed.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-shared.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-missing.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-empty.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-restored.png
+Rejected DimensionMismatch
+Rejected BoundsError
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-rejected.png
+phase6_intervals exit 0
+
+
+==== phase6-review-phase6_flow.txt  14:02:17 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-fixed.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-replaced.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-notified.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-independent.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-joint.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-groups.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-percentile.png
+phase6_flow exit 0
+
+
+==== phase6-review-phase6_dial.txt  14:02:26 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7-legend60.png
+phase6_dial exit 0
+
+
+==== phase6-review-phase6_relations.txt  14:02:32 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3-changed.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3-strength.png
+phase6_relations exit 0
+
+
+==== phase6-review-phase6_scales.txt  14:02:34 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-groups.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-added.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-deleted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke-updated.png
+phase6_scales exit 0
+
+
+==== phase6-data1.txt  14:03:33 ====
+E7 rejected DimensionMismatch, BoundsError. Publications = 0
+Test Summary: | Pass  Total   Time
+P6            | 3231   3231  29.8s
+
+
+==== phase6-group1.txt  14:05:07 ====
+
+6.3a Sparse multiplicity, custom scales and context sources: Test Failed at E:\Julia_project\MatrixMakie\test\grouped_scales.jl:33
+  Expression: matrixplot(A; encode = (color = src => Collect6(),))
+    Expected: ArgumentError
+      Thrown: ComputePipeline.ResolveException{ArgumentError}
+      Failed to resolve marker_colors:
+      [ComputeEdge] positions, diameters, marker_colors, indices, use_heatmap, heat_x, heat_y, heat_z = (::MapFunctionWrapper(#tile_nodes!##0))((geometry, encoded, rules, marker_colorrange, fill_map, fill_low, fill_high, allow_heatmap, ), changed, cached)
+        @ unknown method location
+      [ComputeEdge] encoded = (::MapFunctionWrapper(style_cells))((glyph, channels, glyph_style, substitute, ), changed, cached)
+        @ unknown method location
+      [ComputeEdge] channels = #140((glyph, binding, metadata, geometry, mask, rules, ), changed, cached)
+        @ E:\Julia_project\MatrixMakie\src\recipe.jl:406
+      [ComputeEdge] rules, marker_colorrange = #132((glyph, binding, encode, colorrange, metadata, geometry, shared, ), changed, cached)
+        @ E:\Julia_project\MatrixMakie\src\recipe.jl:381
+        with edge inputs:
+          glyph = MatrixMakie.Tile()
+          binding = MatrixMakie.DataBinding(0, (value = [-1.0 -0.5 … 0.5 1.0],), (value = 0,))
+          encode = (color = MatrixMakie.Source{typeof(abs)}(:value, abs, :all) => Main.Phase6.Collect6(Vector[Any[0.0, 0.5, 0.5, 1.0, 1.0]]),)
+          colorrange = Makie.Automatic()
+          metadata = MatrixMakie.MetadataState(0, (rowdata = NamedTuple(), coldata = NamedTuple()), (rowdata = NamedTuple(), coldata = NamedTuple(), rownames = Base.OneTo(1), colnames = Base.OneTo(5), rowweights = [1.0], colweights = [1.0, 1.0, 1.0, 1.0, 1.0]), (rowdata = NamedTuple(), coldata = NamedTuple(), rownames = 0, colnames = 0, rowweights = 0, colweights = 0))
+          geometry = MatrixMakie.MatrixLayout(MatrixMakie.AxisLayout([1, 2, 3, 4, 5], false, [1, 2, 3, 4, 5], [0.0, 1.0, 2.0, 3.0, 4.0], [1.0, 2.0, 3.0, 4.0, 5.0], [0.5, 1.5, 2.5, 3.5, 4.5], [1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 1.0, 1.0, 1.0, 1.0], (0.0, 5.0), UnitRange{Int64}[1:5], nothing, nothing, 0.0, true), MatrixMakie.AxisLayout([1], false, [1], [0.0], [1.0], [0.5], [1.0], [1.0], (0.0, 1.0), UnitRange{Int64}[1:1], nothing, nothing, 0.0, true))
+          shared = Dict{Symbol, NamedTuple}()
+      Triggered by update of:
+        metadata, geometry, shared, encode, ##binding#154, colorrange or glyph
+      Due to ERROR: ArgumentError: color requires colorrange for a custom scale without outputrange
+      Stacktrace:
+        [1] color_limits(glyph::MatrixMakie.Tile, rules::@NamedTuple{color::MatrixMakie.PreparedChannel}, ranges::Makie.Automatic, key::Symbol)
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\encoding.jl:68
+        [2] color_limits(glyph::MatrixMakie.Tile, rules::@NamedTuple{color::MatrixMakie.PreparedChannel}, ranges::Makie.Automatic)
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\encoding.jl:59
+        [3] (::MatrixMakie.var"#132#133"{Base.RefValue{Any}})(inputs::@NamedTuple{glyph::MatrixMakie.Tile, binding::MatrixMakie.DataBinding, encode::@NamedTuple{color::Pair{MatrixMakie.Source{typeof(abs)}, Main.Phase6.Collect6}}, colorrange::Makie.Automatic, metadata::MatrixMakie.MetadataState, geometry::MatrixMakie.MatrixLayout, shared::Dict{Symbol, NamedTuple}}, changed::@NamedTuple{glyph::Bool, binding::Bool, encode::Bool, colorrange::Bool, metadata::Bool, geometry::Bool, shared::Bool}, cached::Nothing)
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:386
+        [4] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}, f::MatrixMakie.var"#132#133"{Base.RefValue{Any}}, inputs::@NamedTuple{glyph::Base.RefValue{Any}, binding::Base.RefValue{MatrixMakie.DataBinding}, encode::Base.RefValue{Any}, colorrange::Base.RefValue{Any}, metadata::Base.RefValue{MatrixMakie.MetadataState}, geometry::Base.RefValue{MatrixMakie.MatrixLayout}, shared::Base.RefValue{Dict{Symbol, NamedTuple}}})
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:147
+        [5] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:125
+        [6] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:678
+        [7] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+          @ Base .\lock.jl:335
+        [8] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+        [9] _resolve!(computed::ComputePipeline.Computed)
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+       [10] foreach
+          @ .\abstractarray.jl:3212 [inlined]
+       [11] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:675
+       [12] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+          @ Base .\lock.jl:335
+       [13] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+       [14] _resolve!(computed::ComputePipeline.Computed)
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+       [15] foreach
+          @ .\abstractarray.jl:3212 [inlined]
+       [16] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:675
+       [17] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+          @ Base .\lock.jl:335
+       [18] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+       [19] _resolve!(computed::ComputePipeline.Computed)
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+       [20] foreach
+          @ .\abstractarray.jl:3212 [inlined]
+       [21] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:675
+       [22] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+          @ Base .\lock.jl:335
+       [23] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+       [24] _resolve!(computed::ComputePipeline.Computed)
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+       [25] resolve!(computed::ComputePipeline.Computed)
+          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:658
+       [26] getindex
+          @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:573 [inlined]
+       [27] tile_plot!(p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:439
+       [28] plot!(p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:420
+       [29] connect_plot!(parent::Makie.Scene, plot::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+          @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\compute-plots.jl:884
+       [30] plot!
+          @ E:\Julia\packages\packages\Makie\XC3jV\src\interfaces.jl:213 [inlined]
+       [31] plot!(ax::Makie.Axis, plot::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+          @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:572
+       [32] _create_plot!(::Function, ::Dict{Symbol, Any}, ::Makie.Axis, ::MatrixMakie.MatrixContext, ::Vararg{Any})
+          @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:542
+       [33] #matrixplot!#83
+          @ E:\Julia\packages\packages\Makie\XC3jV\src\recipes.jl:571 [inlined]
+       [34] matrixplot!
+          @ E:\Julia\packages\packages\Makie\XC3jV\src\recipes.jl:569 [inlined]
+       [35] add_layer!(ctx::MatrixMakie.MatrixContext, key::Symbol; glyph::Nothing, encode::@NamedTuple{color::Pair{MatrixMakie.Source{typeof(abs)}, Main.Phase6.Collect6}}, style::@NamedTuple{}, kwargs::@Kwargs{})
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:193
+       [36] add_layer!
+          @ E:\Julia_project\MatrixMakie\src\recipe.jl:189 [inlined]
+       [37] add_layer!(ctx::MatrixMakie.MatrixContext, data::@NamedTuple{value::Matrix{Float64}}; kwargs::@Kwargs{encode::@NamedTuple{color::Pair{MatrixMakie.Source{typeof(abs)}, Main.Phase6.Collect6}}})
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:202
+       [38] matrixplot!(ax::Makie.Axis, data::Matrix{Float64}; layout::Nothing, matrixticks::Bool, kwargs::@Kwargs{encode::@NamedTuple{color::Pair{MatrixMakie.Source{typeof(abs)}, Main.Phase6.Collect6}}})
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:221
+       [39] matrixplot!
+          @ E:\Julia_project\MatrixMakie\src\recipe.jl:210 [inlined]
+       [40] matrixplot(data::Matrix{Float64}; axis::@NamedTuple{}, figure::@NamedTuple{}, legend::Nothing, matrixticks::Bool, kwargs::@Kwargs{encode::@NamedTuple{color::Pair{MatrixMakie.Source{typeof(abs)}, Main.Phase6.Collect6}}})
+          @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:235
+       [41] top-level scope
+          @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:12
+       [42] macro expansion
+          @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+       [43] macro expansion
+          @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:33 [inlined]
+       [44] macro expansion
+          @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:870 [inlined]
+       [45] macro expansion
+          @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:33 [inlined]
+  Stacktrace:
+   [1] do_test_throws(result::Test.ExecutionResult, orig_expr::Any, extype::Any)
+     @ Test E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:915
+   [2] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:12
+   [3] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [4] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:33 [inlined]
+
+6.3b Original groups, local domains and legends: Test Failed at E:\Julia_project\MatrixMakie\test\grouped_scales.jl:141
+  Expression: matrixplot([-1 2]; encode = (color = :value => Scale(log10; by = :row),))
+    Expected: DomainError
+      Thrown: ComputePipeline.ResolveException{DomainError}
+      Failed to resolve marker_colors:
+      [ComputeEdge] positions, diameters, marker_colors, indices, use_heatmap, heat_x, heat_y, heat_z = (::MapFunctionWrapper(#tile_nodes!##0))((geometry, encoded, rules, marker_colorrange, fill_map, fill_low, fill_high, allow_heatmap, ), changed, cached)
+        @ unknown method location
+      [ComputeEdge] encoded = (::MapFunctionWrapper(style_cells))((glyph, channels, glyph_style, substitute, ), changed, cached)
+        @ unknown method location
+      [ComputeEdge] channels = #140((glyph, binding, metadata, geometry, mask, rules, ), changed, cached)
+        @ E:\Julia_project\MatrixMakie\src\recipe.jl:406
+      [ComputeEdge] rules, marker_colorrange = #132((glyph, binding, encode, colorrange, metadata, geometry, shared, ), changed, cached)
+        @ E:\Julia_project\MatrixMakie\src\recipe.jl:381
+        with edge inputs:
+          glyph = MatrixMakie.Tile()
+          binding = MatrixMakie.DataBinding(0, (value = [-1 2],), (value = 0,))
+          encode = (color = :value => MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}(log10, (nothing, nothing), (0, 1), :clamp, :row, nothing),)
+          colorrange = Makie.Automatic()
+          metadata = MatrixMakie.MetadataState(0, (rowdata = NamedTuple(), coldata = NamedTuple()), (rowdata = NamedTuple(), coldata = NamedTuple(), rownames = Base.OneTo(1), colnames = Base.OneTo(2), rowweights = [1.0], colweights = [1.0, 1.0]), (rowdata = NamedTuple(), coldata = NamedTuple(), rownames = 0, colnames = 0, rowweights = 0, colweights = 0))
+          geometry = MatrixMakie.MatrixLayout(MatrixMakie.AxisLayout([1, 2], false, [1, 2], [0.0, 1.0], [1.0, 2.0], [0.5, 1.5], [1.0, 1.0], [1.0, 1.0], (0.0, 2.0), UnitRange{Int64}[1:2], nothing, nothing, 0.0, true), MatrixMakie.AxisLayout([1], false, [1], [0.0], [1.0], [0.5], [1.0], [1.0], (0.0, 1.0), UnitRange{Int64}[1:1], nothing, nothing, 0.0, true))
+          shared = Dict{Symbol, NamedTuple}()
+      Triggered by update of:
+        ##binding#182, metadata, geometry, shared, encode, colorrange or glyph
+      Due to ERROR: DomainError with -1.0:
+      log10 was called with a negative real argument but will only return a complex result if called with a complex argument. Try log10(Complex(x)).
+      Stacktrace:
+          [1] throw_complex_domainerror(f::Symbol, x::Float64)
+            @ Base.Math .\math.jl:33
+          [2] _log
+            @ .\special\log.jl:295 [inlined]
+          [3] log10(x::Float64)
+            @ Base.Math .\special\log.jl:262
+          [4] log10
+            @ .\math.jl:1344 [inlined]
+          [5] transformed
+            @ E:\Julia_project\MatrixMakie\src\scales.jl:119 [inlined]
+          [6] prepare(scale::MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}, values::Tuple{Int64, Int64})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\scales.jl:144
+          [7] (::MatrixMakie.var"#from_extrema##0#from_extrema##1"{MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}})(::Pair{Any, Tuple})
+            @ MatrixMakie .\none:-1
+          [8] iterate
+            @ .\generator.jl:48 [inlined]
+          [9] Dict{Any, MatrixMakie.PreparedScale}(kv::Base.Generator{Dict{Any, Tuple}, MatrixMakie.var"#from_extrema##0#from_extrema##1"{MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}})
+            @ Base .\dict.jl:93
+         [10] from_extrema(scale::MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}, bounds::Dict{Any, Tuple})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\scales.jl:288
+         [11] prepare_channel(rule::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}, binding::MatrixMakie.DataBinding, previous::Nothing, keyname::Symbol, meta::MatrixMakie.MetadataState, L::MatrixMakie.MatrixLayout, shared::Dict{Symbol, NamedTuple})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\scales.jl:314
+         [12] #prepare_rules##0
+            @ E:\Julia_project\MatrixMakie\src\encoding.jl:45 [inlined]
+         [13] map
+            @ .\tuple.jl:354 [inlined]
+         [14] map(::MatrixMakie.var"#prepare_rules##0#prepare_rules##1"{MatrixMakie.DataBinding, Nothing, MatrixMakie.MetadataState, MatrixMakie.MatrixLayout, Dict{Symbol, NamedTuple}, @NamedTuple{color::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}}, ::@NamedTuple{color::Symbol})
+            @ Base .\namedtuple.jl:263
+         [15] prepare_rules(glyph::MatrixMakie.Tile, binding::MatrixMakie.DataBinding, encode::@NamedTuple{color::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}, previous::Nothing, meta::MatrixMakie.MetadataState, L::MatrixMakie.MatrixLayout, shared::Dict{Symbol, NamedTuple})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\encoding.jl:41
+         [16] (::MatrixMakie.var"#132#133"{Base.RefValue{Any}})(inputs::@NamedTuple{glyph::MatrixMakie.Tile, binding::MatrixMakie.DataBinding, encode::@NamedTuple{color::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}, colorrange::Makie.Automatic, metadata::MatrixMakie.MetadataState, geometry::MatrixMakie.MatrixLayout, shared::Dict{Symbol, NamedTuple}}, changed::@NamedTuple{glyph::Bool, binding::Bool, encode::Bool, colorrange::Bool, metadata::Bool, geometry::Bool, shared::Bool}, cached::Nothing)
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:383
+         [17] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}, f::MatrixMakie.var"#132#133"{Base.RefValue{Any}}, inputs::@NamedTuple{glyph::Base.RefValue{Any}, binding::Base.RefValue{MatrixMakie.DataBinding}, encode::Base.RefValue{Any}, colorrange::Base.RefValue{Any}, metadata::Base.RefValue{MatrixMakie.MetadataState}, geometry::Base.RefValue{MatrixMakie.MatrixLayout}, shared::Base.RefValue{Dict{Symbol, NamedTuple}}})
+            @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:147
+         [18] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+            @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:125
+         [19] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+            @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:678
+       ┌ [20] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+       │    @ Base .\lock.jl:335
+       ├ [21] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+       │    @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+       ├ [22] _resolve!(computed::ComputePipeline.Computed)
+       │    @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+       ├ [23] foreach
+       │    @ .\abstractarray.jl:3212 [inlined]
+       ├ [24] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+       │    @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:675
+       ╰───── repeated 3 times
+         [35] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+            @ Base .\lock.jl:335
+         [36] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+            @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+         [37] _resolve!(computed::ComputePipeline.Computed)
+            @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+         [38] resolve!(computed::ComputePipeline.Computed)
+            @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:658
+         [39] getindex
+            @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:573 [inlined]
+         [40] tile_plot!(p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:439
+         [41] plot!(p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:420
+         [42] connect_plot!(parent::Makie.Scene, plot::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+            @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\compute-plots.jl:884
+         [43] plot!
+            @ E:\Julia\packages\packages\Makie\XC3jV\src\interfaces.jl:213 [inlined]
+         [44] plot!(ax::Makie.Axis, plot::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+            @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:572
+         [45] _create_plot!(::Function, ::Dict{Symbol, Any}, ::Makie.Axis, ::MatrixMakie.MatrixContext, ::Vararg{Any})
+            @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:542
+         [46] #matrixplot!#83
+            @ E:\Julia\packages\packages\Makie\XC3jV\src\recipes.jl:571 [inlined]
+         [47] matrixplot!
+            @ E:\Julia\packages\packages\Makie\XC3jV\src\recipes.jl:569 [inlined]
+         [48] add_layer!(ctx::MatrixMakie.MatrixContext, key::Symbol; glyph::Nothing, encode::@NamedTuple{color::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}, style::@NamedTuple{}, kwargs::@Kwargs{})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:193
+         [49] add_layer!
+            @ E:\Julia_project\MatrixMakie\src\recipe.jl:189 [inlined]
+         [50] add_layer!(ctx::MatrixMakie.MatrixContext, data::@NamedTuple{value::Matrix{Int64}}; kwargs::@Kwargs{encode::@NamedTuple{color::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:202
+         [51] matrixplot!(ax::Makie.Axis, data::Matrix{Int64}; layout::Nothing, matrixticks::Bool, kwargs::@Kwargs{encode::@NamedTuple{color::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:221
+         [52] matrixplot!
+            @ E:\Julia_project\MatrixMakie\src\recipe.jl:210 [inlined]
+         [53] matrixplot(data::Matrix{Int64}; axis::@NamedTuple{}, figure::@NamedTuple{}, legend::Nothing, matrixticks::Bool, kwargs::@Kwargs{encode::@NamedTuple{color::Pair{Symbol, MatrixMakie.Scale{typeof(log10), Tuple{Nothing, Nothing}, Tuple{Int64, Int64}, Symbol}}}})
+            @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:235
+         [54] top-level scope
+            @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:81
+         [55] macro expansion
+            @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+         [56] macro expansion
+            @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:141 [inlined]
+         [57] macro expansion
+            @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:870 [inlined]
+         [58] macro expansion
+            @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:141 [inlined]
+  Stacktrace:
+   [1] do_test_throws(result::Test.ExecutionResult, orig_expr::Any, extype::Any)
+     @ Test E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:915
+   [2] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:81
+   [3] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [4] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\grouped_scales.jl:141 [inlined]
+Test Summary:                                                   | Pass  Fail  Total   Time
+P6                                                              |  222     2    224  33.5s
+  grouped_scales                                                |  222     2    224  33.5s
+    6.3a Sparse multiplicity, custom scales and context sources |   38     1     39  22.9s
+    6.3b Original groups, local domains and legends             |  184     1    185  10.3s
+RNG of the outermost testset: Random.Xoshiro(0x82ed4058a644d39f, 0xfa4e6ee7c3807a40, 0x2c5e1d75b5184b53, 0xaa33a1ce752fb3dd, 0xf7188d01ae8da609)
+ERROR: Some tests did not pass: 222 passed, 2 failed, 0 errored, 0 broken.
+
+
+==== phase6-group2.txt  14:06:07 ====
+
+6.3c Q14 B, both layer orders, add, re-encode and delete: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:32
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(want)
+  ArgumentError: cannot parse "−2" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:11
+   [16] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [17] macro expansion
+      @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:32 [inlined]
+   [18] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+
+6.3c Q14 B, both layer orders, add, re-encode and delete: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:32
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(want)
+  ArgumentError: cannot parse "−2" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:11
+   [16] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [17] macro expansion
+      @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:32 [inlined]
+   [18] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(bounds)
+  ArgumentError: cannot parse "−2" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+   [16] (::Main.Phase6.var"#check#check##0"{MatrixMakie.GlyphLegendView, MatrixMakie.GlyphLegendView, Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Makie.Colorbar})(bounds::Tuple{Int64, Int64}, endcolor::Float64)
+      @ Main.Phase6 E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(bounds)
+  ArgumentError: cannot parse "−2.0" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+   [16] (::Main.Phase6.var"#check#check##0"{MatrixMakie.GlyphLegendView, MatrixMakie.GlyphLegendView, Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Makie.Colorbar})(bounds::Tuple{Int64, Int64}, endcolor::Float64)
+      @ Main.Phase6 E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:74
+  Test threw exception
+  Expression: last(changes) == ((-2, 10), (-2, 10), 10)
+  BoundsError: attempt to access 0-element Vector{Tuple} at index [0]
+  Stacktrace:
+   [1] throw_boundserror(A::Vector{Tuple}, I::Tuple{Int64})
+     @ Base .\essentials.jl:14
+   [2] checkbounds
+     @ .\essentials.jl:389 [inlined]
+   [3] getindex
+     @ .\essentials.jl:974 [inlined]
+   [4] last(a::Vector{Tuple})
+     @ Base .\abstractarray.jl:530
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:53
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:74 [inlined]
+   [8] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(bounds)
+  ArgumentError: cannot parse "−2" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+   [16] (::Main.Phase6.var"#check#check##0"{MatrixMakie.GlyphLegendView, MatrixMakie.GlyphLegendView, Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Makie.Colorbar})(bounds::Tuple{Int64, Int64}, endcolor::Float64)
+      @ Main.Phase6 E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+
+6.3d Same-frame domains across independent bindings: Test Failed at E:\Julia_project\MatrixMakie\test\shared_scales.jl:83
+  Expression: changes == [((-2, 10), (-2, 10), 10)]
+   Evaluated: Tuple[] == [((-2, 10), (-2, 10), 10)]
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:53
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:83 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(bounds)
+  ArgumentError: cannot parse "−2.0" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+   [16] (::Main.Phase6.var"#check#check##0"{MatrixMakie.GlyphLegendView, MatrixMakie.GlyphLegendView, Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Makie.Colorbar})(bounds::Tuple{Int64, Int64}, endcolor::Float64)
+      @ Main.Phase6 E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(bounds)
+  ArgumentError: cannot parse "−2.0" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+   [16] (::Main.Phase6.var"#check#check##0"{MatrixMakie.GlyphLegendView, MatrixMakie.GlyphLegendView, Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Makie.Colorbar})(bounds::Tuple{Int64, Int64}, endcolor::Float64)
+      @ Main.Phase6 E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(bounds)
+  ArgumentError: cannot parse "−2.0" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+   [16] (::Main.Phase6.var"#check#check##0"{MatrixMakie.GlyphLegendView, MatrixMakie.GlyphLegendView, Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Makie.Colorbar})(bounds::Tuple{Int64, Int64}, endcolor::Float64)
+      @ Main.Phase6 E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+  Test threw exception
+  Expression: parse.(Float64, (last(cb.ticks[]))[[1, var"end"]]) == collect(bounds)
+  ArgumentError: cannot parse "−2.0" as Float64
+  Stacktrace:
+    [1] _parse_failure(T::Type, s::String, startpos::Int64, endpos::Int64)
+      @ Base .\parse.jl:388
+    [2] #tryparse_internal#478
+      @ .\parse.jl:384 [inlined]
+    [3] tryparse_internal
+      @ .\parse.jl:381 [inlined]
+    [4] parse
+      @ .\parse.jl:394 [inlined]
+    [5] _broadcast_getindex_evalf
+      @ .\broadcast.jl:704 [inlined]
+    [6] _broadcast_getindex
+      @ .\broadcast.jl:687 [inlined]
+    [7] _getindex
+      @ .\broadcast.jl:621 [inlined]
+    [8] getindex
+      @ .\broadcast.jl:617 [inlined]
+    [9] macro expansion
+      @ .\broadcast.jl:1000 [inlined]
+   [10] macro expansion
+      @ .\simdloop.jl:77 [inlined]
+   [11] copyto!
+      @ .\broadcast.jl:999 [inlined]
+   [12] copyto!
+      @ .\broadcast.jl:952 [inlined]
+   [13] copy
+      @ .\broadcast.jl:924 [inlined]
+   [14] materialize(bc::Base.Broadcast.Broadcasted{Base.Broadcast.DefaultArrayStyle{1}, Nothing, typeof(parse), Tuple{Base.RefValue{Type{Float64}}, Vector{String}}})
+      @ Base.Broadcast .\broadcast.jl:899
+   [15] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+   [16] (::Main.Phase6.var"#check#check##0"{MatrixMakie.GlyphLegendView, MatrixMakie.GlyphLegendView, Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Makie.Colorbar})(bounds::Tuple{Int64, Int64}, endcolor::Float64)
+      @ Main.Phase6 E:\Julia_project\MatrixMakie\test\shared_scales.jl:63
+Test Summary:                                                | Pass  Fail  Error  Total   Time
+P6                                                           |  317     1     10    328  41.2s
+  shared_scales                                              |   93     1     10    104  24.0s
+    6.3c Q14 B, both layer orders, add, re-encode and delete |   51            2     53  13.5s
+    6.3d Same-frame domains across independent bindings      |   42     1      8     51  10.3s
+  grouped_scales                                             |  224                 224  17.2s
+RNG of the outermost testset: Random.Xoshiro(0x21386795169623a0, 0x6a74171c6374cf56, 0xa9d5c9d241ff5941, 0xa75a09d5d573f6d3, 0x4537e2de611d0fac)
+ERROR: Some tests did not pass: 317 passed, 1 failed, 10 errored, 0 broken.
+
+
+==== phase6-geo1.txt  14:07:39 ====
+
+6.3d Same-frame domains across independent bindings: Error During Test at E:\Julia_project\MatrixMakie\test\shared_scales.jl:74
+  Test threw exception
+  Expression: last(changes) == ((-2, 10), (-2, 10), 10)
+  BoundsError: attempt to access 0-element Vector{Tuple} at index [0]
+  Stacktrace:
+   [1] throw_boundserror(A::Vector{Tuple}, I::Tuple{Int64})
+     @ Base .\essentials.jl:14
+   [2] checkbounds
+     @ .\essentials.jl:389 [inlined]
+   [3] getindex
+     @ .\essentials.jl:974 [inlined]
+   [4] last(a::Vector{Tuple})
+     @ Base .\abstractarray.jl:530
+   [5] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:53
+   [6] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:74 [inlined]
+   [8] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:755 [inlined]
+
+6.3d Same-frame domains across independent bindings: Test Failed at E:\Julia_project\MatrixMakie\test\shared_scales.jl:83
+  Expression: changes == [((-2, 10), (-2, 10), 10)]
+   Evaluated: Tuple[] == [((-2, 10), (-2, 10), 10)]
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:53
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\shared_scales.jl:83 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+C1/C2 GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) maximum center error 3.0249357223510742e-5
+C1/C2 GeometryBasics.HyperRectangle{2, Int64}([129, 53], [360, 600]) maximum center error 3.0249357223510742e-5
+Test Summary:                                                | Pass  Fail  Error  Total   Time
+P6                                                           | 4535     1      1   4537  35.6s
+  shared_scales                                              |  102     1      1    104  23.7s
+    6.3c Q14 B, both layer orders, add, re-encode and delete |   53                  53  12.4s
+    6.3d Same-frame domains across independent bindings      |   49     1      1     51  11.1s
+  local_geometry                                             | 4433                4433  11.9s
+RNG of the outermost testset: Random.Xoshiro(0x18ed386f8abd884e, 0xf9ac593f80754adc, 0x7d2812e5c9073b3a, 0xb2ce77eff61c0e16, 0x5b5fea3ab405f39e)
+ERROR: Some tests did not pass: 4535 passed, 1 failed, 1 errored, 0 broken.
+
+
+==== phase6-debugobs.txt  14:08:21 ====
+n = 0
+p.marker_colors[] = [0.3, 0.6]
+(p.attributes.observables[:marker_colors])[] = [0.3, 0.6]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :index_map, :indices, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed channels [0.25, 0.5]
+start Set([:positions, :channels, :batches, :raw_batch_indices, :indices, :index_map, :pixel_scale, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed rules [0.25, 0.5]
+changed rules [0.25, 0.5]
+p.marker_colors[] = [0.25, 0.5]
+(p.attributes.observables[:marker_colors])[] = [0.25, 0.5]
+n = 1
+p.marker_colors[] = [0.3, 0.6]
+(p.attributes.observables[:marker_colors])[] = [0.3, 0.6]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :index_map, :indices, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed channels [0.25, 0.5]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :indices, :index_map, :pixel_scale, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed rules [0.25, 0.5]
+changed rules [0.25, 0.5]
+p.marker_colors[] = [0.25, 0.5]
+(p.attributes.observables[:marker_colors])[] = [0.25, 0.5]
+n = 2
+p.marker_colors[] = [0.3, 0.6]
+(p.attributes.observables[:marker_colors])[] = [0.3, 0.6]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :index_map, :indices, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed channels [0.25, 0.5]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :indices, :index_map, :pixel_scale, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed rules [0.25, 0.5]
+changed rules [0.25, 0.5]
+p.marker_colors[] = [0.25, 0.5]
+(p.attributes.observables[:marker_colors])[] = [0.25, 0.5]
+
+
+==== phase6-style1.txt  14:08:41 ====
+
+6.4b D3 categorical and strength variants: Test Failed at E:\Julia_project\MatrixMakie\test\relations.jl:21
+  Expression: (q.encoded[]).params[141] == (weight = 4, shape = :cross, color = :firebrick3)
+   Evaluated: (weight = 4, color = :firebrick3, shape = :cross) == (weight = 4, shape = :cross, color = :firebrick3)
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\relations.jl:2
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\relations.jl:21 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+Test Summary:                                 | Pass  Fail  Total   Time
+P6                                            |   57     1     58  29.2s
+  styles                                      |   31           31  19.3s
+  relations                                   |   26     1     27   9.9s
+    6.4b D3 categorical and strength variants |   26     1     27   9.8s
+RNG of the outermost testset: Random.Xoshiro(0x3188a1ac83598fae, 0x42ac199daa739732, 0xf44c5fdf728f2d19, 0x156ef3eea4000ee9, 0x551379693b809f20)
+ERROR: Some tests did not pass: 57 passed, 1 failed, 0 errored, 0 broken.
+
+
+==== phase6-debugobs2.txt  14:09:10 ====
+n = 0
+p.marker_colors[] = [0.3, 0.6]
+(p.attributes.observables[:marker_colors])[] = [0.3, 0.6]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :index_map, :indices, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed channels [0.25, 0.5]
+changed rules [0.25, 0.5]
+changed shared [0.25, 0.5]
+changed encoded [0.25, 0.5]
+changed marker_colors [0.25, 0.5]
+start Set([:positions, :batches, :raw_batch_indices, :indices, :index_map, :pixel_scale, :marker_colors, :batch_indices, :diameters])
+p.marker_colors[] = [0.25, 0.5]
+(p.attributes.observables[:marker_colors])[] = [0.25, 0.5]
+n = 1
+p.marker_colors[] = [0.3, 0.6]
+(p.attributes.observables[:marker_colors])[] = [0.3, 0.6]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :index_map, :indices, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed channels [0.25, 0.5]
+changed rules [0.25, 0.5]
+changed shared [0.25, 0.5]
+changed encoded [0.25, 0.5]
+changed marker_colors [0.25, 0.5]
+start Set([:positions, :batches, :raw_batch_indices, :indices, :index_map, :pixel_scale, :marker_colors, :batch_indices, :diameters])
+p.marker_colors[] = [0.25, 0.5]
+(p.attributes.observables[:marker_colors])[] = [0.25, 0.5]
+n = 2
+p.marker_colors[] = [0.3, 0.6]
+(p.attributes.observables[:marker_colors])[] = [0.3, 0.6]
+start Set([:positions, :stroke_palette, :channels, :batches, :raw_batch_indices, :index_map, :indices, :rules, :marker_colorrange, :shared, :encoded, :marker_colors, :batch_indices, :diameters])
+changed channels [0.25, 0.5]
+changed rules [0.25, 0.5]
+changed shared [0.25, 0.5]
+changed encoded [0.25, 0.5]
+changed marker_colors [0.25, 0.5]
+start Set([:positions, :batches, :raw_batch_indices, :indices, :index_map, :pixel_scale, :marker_colors, :batch_indices, :diameters])
+p.marker_colors[] = [0.25, 0.5]
+(p.attributes.observables[:marker_colors])[] = [0.25, 0.5]
+
+
+==== phase6-combined.txt  14:09:38 ====
+Test Summary: | Pass  Total   Time
+P6            |  162    162  37.7s
+
+
+==== phase6-examples-phase1_bubbles.txt  14:11:48 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-01-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-02-resized.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-03-notified.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-04-replaced.png
+phase1_bubbles exit 0
+
+
+==== phase6-examples-phase1a_metadata.txt  14:11:51 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1a-01-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1a-02-area.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1a-03-notified.png
+phase1a_metadata exit 0
+
+
+==== phase6-examples-phase2_layers.txt  14:11:52 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-01-star.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-02-threshold.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-03-after-delete.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-04-rejected.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase2-05-resized.png
+phase2_layers exit 0
+
+
+==== phase6-examples-phase3_heatmap.txt  14:11:56 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-01-full.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-02-masked.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-03-empty.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-04-updated.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-05-missing.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-06-circles.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-07-a2.png
+phase3_heatmap exit 0
+
+
+==== phase6-gl1.txt  14:12:00 ====
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1.5f0
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+pkgversion(GLMakie) = v"0.13.17"
+size(f.scene) = (660, 440)
+native [110.00000327825546, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #2 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [220.00000655651093, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #3 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [440.00001311302185, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #6 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [550.0000163912773, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #7 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [330.0000098347664, 330.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Nothing visible=true
+native [132.00000393390656, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [88.00000262260438, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [297.0000088512898, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [253.00000753998754, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #8 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [440.00001311302185, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [605.000018030405, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [330.0000098347664, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [353.00001052021975, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+Test Summary:                        | Pass  Total  Time
+6.1c Native paths, fills and strokes |   26     26  6.2s
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([-2, 44], [1600, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [700.0000107288361, 268.0000100135803] Plot #188 pointer=(4, 5) owner=(4, 5, 1)
+  [682.0000107288361, 273.0000100135803] Plot #190 pointer=(4, 5) owner=(4, 5, 1)
+  [754.0000107288361, 273.0000100135803] Plot #192 pointer=(4, 5) owner=(4, 5, 1)
+  [718.0000107288361, 268.0000100135803] Plot #32 pointer=(4, 5) owner=(4, 5, 1)
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([-2, 44], [1600, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-pick.png
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([-2, 44], [1600, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([398, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [749.000005364418, 268.0000100135803] Plot #188 pointer=(4, 5) owner=(4, 5, 1)
+  [740.000005364418, 273.0000100135803] Plot #190 pointer=(4, 5) owner=(4, 5, 1)
+  [776.000005364418, 273.0000100135803] Plot #192 pointer=(4, 5) owner=(4, 5, 1)
+  [758.000005364418, 268.0000100135803] Plot #32 pointer=(4, 5) owner=(4, 5, 1)
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([398, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [829.0000065565109, 268.0000100135803] Plot #230 pointer=(4, 5) owner=(4, 5, 1)
+  [820.0000065565109, 273.0000100135803] Plot #232 pointer=(4, 5) owner=(4, 5, 1)
+  [856.0000065565109, 273.0000100135803] Plot #234 pointer=(4, 5) owner=(4, 5, 1)
+  [838.0000065565109, 268.0000100135803] Plot #39 pointer=(4, 5) owner=(4, 5, 1)
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([398, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [749.000005364418, 268.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+  [740.000005364418, 273.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+  [776.000005364418, 273.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+  [758.000005364418, 268.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+  [412.2857148817607, 460.00001859664917] Plot #1 pointer=(1, 1) owner=(1, 1, -9)
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([398, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [749.000005364418, 268.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+  [740.000005364418, 273.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+  [776.000005364418, 273.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+  [758.000005364418, 268.0000100135803] Plot #4 pointer=(4, 5) owner=nothing
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([398, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [749.000005364418, 268.0000100135803] Plot #188 pointer=(4, 5) owner=(4, 5, 1)
+  [740.000005364418, 273.0000100135803] Plot #190 pointer=(4, 5) owner=(4, 5, 1)
+  [776.000005364418, 273.0000100135803] Plot #192 pointer=(4, 5) owner=(4, 5, 1)
+  [758.000005364418, 268.0000100135803] Plot #32 pointer=(4, 5) owner=(4, 5, 1)
+Rejected DimensionMismatch
+Rejected BoundsError
+frame scale=1.5 size=(1709, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([398, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [749.000005364418, 268.0000100135803] Plot #188 pointer=(4, 5) owner=(4, 5, 1)
+  [740.000005364418, 273.0000100135803] Plot #190 pointer=(4, 5) owner=(4, 5, 1)
+  [776.000005364418, 273.0000100135803] Plot #192 pointer=(4, 5) owner=(4, 5, 1)
+  [758.000005364418, 268.0000100135803] Plot #32 pointer=(4, 5) owner=(4, 5, 1)
+Test Summary:                               | Pass  Total   Time
+6.4d GL D2/E7 stems, both caps and estimate |   99     99  11.5s
+frame scale=1.5 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [361.00000804662704, 152.00000268220901] Plot #712 pointer=(10, 5) owner=(10, 5, 0.7)
+  [343.00000804662704, 129.00000268220901] Plot #720 pointer=(10, 5) owner=(10, 5, 0.7)
+  [337.00000804662704, 153.00000268220901] Plot #3 pointer=(10, 5) owner=nothing
+  [361.00000804662704, 632.0000169873238] Plot #614 pointer=(2, 5) owner=(2, 5, -0.7)
+  [343.00000804662704, 609.0000169873238] Plot #622 pointer=(2, 5) owner=(2, 5, -0.7)
+  [337.00000804662704, 633.0000169873238] Plot #4 pointer=(2, 5) owner=nothing
+  [109.00000089406967, 695.0000187754631] Plot #17 pointer=(1, 1) owner=(1, 1, 1.0)
+frame scale=1.5 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [109.00000089406967, 695.0000187754631] Plot #4 pointer=(1, 1) owner=nothing
+frame scale=1.5 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [109.00000089406967, 695.0000187754631] Plot #17 pointer=(1, 1) owner=(1, 1, 1.0)
+frame scale=1.5 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [357.00000804662704, 151.00000268220901] Plot #215 pointer=(10, 5) owner=(10, 5, 0.7)
+  [357.00000804662704, 615.0000169873238] Plot #183 pointer=(2, 5) owner=(2, 5, -0.7)
+frame scale=1.5 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [349.00000804662704, 151.00000268220901] Plot #108 pointer=(10, 5) owner=(10, 5, 0.7)
+  [349.00000804662704, 159.80000268220903] Plot #54 pointer=(10, 5) owner=(10, 5, 0.7)
+  [349.00000804662704, 615.0000169873238] Plot #92 pointer=(2, 5) owner=(2, 5, -0.7)
+  [349.00000804662704, 606.2000169873238] Plot #46 pointer=(2, 5) owner=(2, 5, -0.7)
+frame scale=1.5 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b3-pick.png
+frame scale=1.5 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+frame scale=1.5 size=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 55], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [378.00000804662704, 169.00000268220901] Plot #2033 pointer=(10, 5) owner=(10, 5, 0.7)
+  [390.4740993852642, 151.35586967856267] Plot #108 pointer=(10, 5) owner=(10, 5, 0.7)
+  [378.00000804662704, 649.0000169873238] Plot #1729 pointer=(2, 5) owner=(2, 5, -0.7)
+  [365.5259167079899, 631.3558839836775] Plot #92 pointer=(2, 5) owner=(2, 5, -0.7)
+Test Summary:           | Pass  Total  Time
+6.4d GL B1 B2 B3 and B7 |   60     60  4.6s
+frame scale=1.5 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+D11 bounds (0.25, 2.15, 1.25, 1.75) indices=[[1, 1, 1, 1]]
+  [373.0, 307.0] Plot #3 pointer=(1, 2) owner=(1, 1, 1)
+  [428.0, 307.0] Plot #1 pointer=(1, 2) owner=(1, 2, 2)
+frame scale=1.5 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-cross-cell.png
+frame scale=1.5 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [373.0, 307.0] Plot #2 pointer=(1, 2) owner=(1, 1, 1)
+  [428.0, 307.0] Plot #1 pointer=(1, 2) owner=(1, 2, 2)
+frame scale=1.5 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-overlap.png
+frame scale=1.5 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [428.0, 307.0] Plot #2 pointer=(1, 2) owner=(1, 1, 1)
+frame scale=1.5 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [428.0, 307.0] Plot #2 pointer=(1, 2) owner=(1, 1, 1)
+frame scale=1.5 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [428.0, 307.0] Plot #4 pointer=(1, 2) owner=nothing
+Test Summary:                                        | Pass  Total  Time
+6.2b GL inter-cell coverage across a gap and rebuild |   22     22  4.2s
+frame scale=1.5 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1776.0, 1776.0])
+  [108.77477513253689, 598.6081214407459] Plot #1 pointer=(1, 1) owner=(1, 1, 15)
+frame scale=1.5 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1776.0, 1776.0])
+  [103.77477513253689, 600.6081214407459] Plot #1 pointer=(1, 1) owner=(1, 1, 15)
+  [101.77477513253689, 619.6081214407459] Plot #1 pointer=(1, 1) owner=(1, 1, 101)
+frame scale=1.5 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1785.0, 1785.0])
+  [104.76750774553511, 592.2941419786075] Plot #1 pointer=(1, 1) owner=(1, 1, 24)
+  [103.76750774553511, 618.2941419786075] Plot #1 pointer=(1, 1) owner=(1, 1, 101)
+frame scale=1.5 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1785.0, 1785.0])
+  [104.76750774553511, 592.2941419786075] Plot #1 pointer=(1, 1) owner=(1, 1, 26)
+frame scale=1.5 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1785.0, 1785.0])
+  [110.76750774553511, 597.2941419786075] Plot #1 pointer=(1, 1) owner=(1, 1, 26)
+frame scale=1.5 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1776.0, 1776.0])
+  [101.77477513253689, 619.6081214407459] Plot #1 pointer=(1, 1) owner=(1, 1, 102)
+frame scale=1.5 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 50], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [131.00000135600567, 535.0000073611736] Plot #3 pointer=(1, 1) owner=(1, 1, :ok)
+  [186.000004068017, 544.0000073611736] Plot #137 pointer=(1, 2) owner=(1, 2, :conditional)
+  [186.000004068017, 534.0000073611736] Plot #38 pointer=(1, 2) owner=(1, 2, :conditional)
+  [238.00000678002834, 544.0000073611736] Plot #20 pointer=(1, 3) owner=(1, 3, :incompatible)
+frame scale=1.5 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 50], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [134.00000135600567, 544.0000073611736] Plot #4 pointer=(1, 15) owner=(1, 15, :incompatible)
+frame scale=1.5 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 50], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [134.00000135600567, 544.0000073611736] Plot #136 pointer=(1, 15) owner=(1, 15, :incompatible)
+frame scale=1.5 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 41], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [342.000012204051, 535.0000073611736] Plot #4 pointer=(1, 5) owner=nothing
+  [134.00000135600567, 535.0000073611736] Plot #1 pointer=(1, 1) owner=(1, 1, :promote)
+  [308.0000094920397, 535.0000073611736] Plot #25 pointer=(1, 4) owner=(1, 4, :unknown)
+Test Summary:        | Pass  Total   Time
+6.4d GL D1 E3 and D3 |   57     57  11.5s
+gl1 exit 0
+
+
+==== phase6-examples-phase4_heatmap.txt  14:12:07 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a2.png
+phase4_heatmap exit 0
+
+
+==== phase6-examples-phase4_ellipse.txt  14:12:11 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b5.png
+phase4_ellipse exit 0
+
+
+==== phase6-examples-phase4_symbols.txt  14:12:15 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b4.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-b6-070.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e2-080.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-p-bins.png
+phase4_symbols exit 0
+
+
+==== phase6-examples-phase4_regions.txt  14:12:20 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a4.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a5.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a6.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-a7.png
+phase4_regions exit 0
+
+
+==== phase6-examples-phase4_updates.txt  14:12:30 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-deleted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-added.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e4-clean.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-palette.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-e6-font.png
+phase4_updates exit 0
+
+
+==== phase6-examples-phase4_samples.txt  14:12:32 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-samples.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase4-cells-rejected.png
+phase4_samples exit 0
+
+
+==== phase6-examples-phase5_blocks.txt  14:12:36 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c3-5699107016900.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c4-5701052641200.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-band-5701208379600.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-group-5701290070600.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-custom-5701388032000.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-mixed-5701481234000.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e7-empty-5701562821200.png
+phase5_blocks exit 0
+
+
+==== phase6-examples-phase5_regions.txt  14:12:45 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a4.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a5.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a6.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-a7.png
+phase5_regions exit 0
+
+
+==== phase6-examples-phase5_tree.txt  14:12:52 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-weighted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-gapped.png
+phase5_tree exit 0
+
+
+==== phase6-examples-phase5_marginals.txt  14:12:55 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+c5
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c5.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c10.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [19.5, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10-zoom
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c10-zoom.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [0.8, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([1.0, 0.0], [13.0, 18.1]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+c10-pan
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c10-pan.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 666], [618, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 623], [618, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [10.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 544])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [0.8, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([734, 47], [142, 544])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 2.0], [13.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([106, 47], [618, 544])
+e1-resize
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e1-resize.png
+top xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 0.8]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 566], [412, 110])
+col xreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 0.0], [13.0, 10.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 523], [412, 34])
+row yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [10.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([24, 47], [34, 444])
+right yreversed=false limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 2.0], [0.8, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([854, 47], [142, 444])
+projection Δ=0.0 limits=GeometryBasics.HyperRectangle{2, Float64}([4.0, 2.0], [13.0, 14.0]) viewport=GeometryBasics.HyperRectangle{2, Int64}([269, 47], [412, 444])
+phase5_marginals exit 0
+
+
+==== phase6-examples-phase6_intervals.txt  14:12:58 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-fixed.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-shared.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-missing.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-empty.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-restored.png
+Rejected DimensionMismatch
+Rejected BoundsError
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e7-rejected.png
+phase6_intervals exit 0
+
+
+==== phase6-examples-phase6_shapes.txt  14:13:10 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b1.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b2.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b1-wide.png
+phase6_shapes exit 0
+
+
+==== phase6-examples-phase6_flow.txt  14:13:12 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-fixed-9388850093100.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-fixed-9388850093100.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-initial-9392272314700.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-replaced-9394555603500.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-notified-9394830244300.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-independent-9394983939200.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-e3-joint-9395162730500.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-groups.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d1-percentile.png
+phase6_flow exit 0
+
+
+==== phase6-examples-phase6_weighted.txt  14:13:14 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c1-tall.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-c2-tall.png
+phase6_weighted exit 0
+
+
+==== phase6-examples-phase6_dial.txt  14:13:17 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b7-legend60.png
+phase6_dial exit 0
+
+
+==== phase6-bounds1.txt  14:13:28 ====
+Test Summary:       | Pass  Total  Time
+1.1 Data and layout |   79     79  1.4s
+Test Summary:           | Pass  Total   Time
+1.2a Pen and projection |   65     65  10.2s
+Test Summary:                              | Pass  Total  Time
+1.2b Automatic bounds and missing channels |   16     16  3.2s
+Test Summary:              | Pass  Total  Time
+1.3 Single binding updates |   65     65  1.9s
+Test Summary:                          | Pass  Total  Time
+2.1a Named matrices and shared updates |   26     26  1.8s
+Test Summary:     | Pass  Total  Time
+2.1b Shared stars |   29     29  1.4s
+Test Summary:                         | Pass  Total  Time
+2.2 Independent bindings and deletion |   38     38  1.6s
+Test Summary:        | Pass  Total  Time
+2.2 Context lifetime |   29     29  0.7s
+Test Summary:                              | Pass  Total  Time
+2.3a Coordinated updates and notifications |   29     29  1.0s
+Test Summary:                  | Pass  Total  Time
+2.3b Split publication control |    2      2  0.2s
+Test Summary:                            | Pass  Total  Time
+2.3b Atomic resize with a hidden binding |   52     52  2.0s
+Test Summary:                                     | Pass  Total  Time
+2.3b Released bindings, defaults and fixed limits |    7      7  0.5s
+Test Summary:                      | Pass  Total  Time
+1A.1 Original indices and metadata |   96     96  1.9s
+Test Summary:                             | Pass  Total  Time
+1A.2 Shared metadata and independent data |   81     81  3.2s
+Test Summary:                      | Pass  Total  Time
+1A.3 Shared updates and projection |  187    187  1.5s
+Test Summary:                           | Pass  Total  Time
+1A.3 Sources and targeted notifications |   17     17  4.0s
+Test Summary:                  | Pass  Total  Time
+1A.4 Full metadata replacement |   19     19  2.4s
+Test Summary:                           | Pass  Total  Time
+1A.4 Atomic resize with shared metadata |   25     25  2.5s
+Test Summary:          | Pass  Total  Time
+1A.4 Metadata lifetime |   18     18  0.6s
+Test Summary:                         | Pass  Total  Time
+3.1a Linear scales and derived values |   44     44  1.5s
+Test Summary:                   | Pass  Total  Time
+3.1b CSC extrema and zero scope |   22     22  0.8s
+Test Summary:                                               | Pass  Total  Time
+4.1b Transformed endpoints, invalid values and sparse zeros |   28     28  1.1s
+Test Summary:                                | Pass  Total  Time
+4.1c Category order, sign and bin boundaries |   29     29  0.4s
+Test Summary:                                 | Pass  Total  Time
+1B.1 Preparation, selection and marker colors |   22     22  3.3s
+Test Summary:                         | Pass  Total  Time
+1B.1 Named sources and field versions |   34     34  2.1s
+Test Summary:                       | Pass  Total  Time
+4.1b Area, transform changes and A3 |   14     14  2.2s
+Test Summary:                                           | Pass  Total  Time
+4.1b Logarithmic color, reversed ticks and notification |   10     10  4.2s
+Test Summary:                                    | Pass  Total  Time
+1B.2 Selection, whole-cell encoding and defaults |   34     34  2.4s
+Test Summary:                                  | Pass  Total  Time
+1B.2 Tile selection and missing-value priority |    8      8  1.0s
+Test Summary:                                          | Pass  Total  Time
+1B.3 Tile, marker and independent binding dependencies |   29     29  0.8s
+Test Summary:                                              | Pass  Total  Time
+1B.3 Matrix names, shared metadata and layout dependencies |   32     32  0.7s
+Test Summary:                                   | Pass  Total  Time
+1C.1 Public function glyphs, defaults and units |   22     22  1.8s
+Test Summary:                                       | Pass  Total  Time
+1C.2 Circle projection, pixels and original indices |  102    102  0.7s
+Test Summary:                          | Pass  Total  Time
+1C.2 Batch size, layering and lifetime |   44     44  1.6s
+Test Summary:                                         | Pass  Total  Time
+4.3a Local units, offsets, object dispatch and styles |   28     28  2.8s
+Test Summary:                                         | Pass  Total  Time
+4.3a Signed ellipse projection and marker equivalence |   24     24  1.0s
+Test Summary:                                       | Pass  Total  Time
+4.3b Command order, batch counts and endpoint picks |   34     34  2.1s
+Test Summary:                                     | Pass  Total  Time
+4.3b Empty, conditional and visible text commands |   31     31  1.6s
+Test Summary:                                           | Pass  Total  Time
+4.3b Overlapping transparent commands retain cell order |    2      2  0.6s
+Test Summary:                                  | Pass  Total  Time
+4.3b Per-segment widths and multiple endpoints |    4      4  0.5s
+Test Summary:                             | Pass  Total  Time
+3.2a Tile defaults, styles and validation |   51     51  3.5s
+Test Summary:                                  | Pass  Total  Time
+3.2b Effective rectangles and original indices |  121    121  0.9s
+Test Summary:                                        | Pass  Total  Time
+3.3a Input labels, empty domains and reversed ranges |   33     33  2.2s
+Test Summary:                      | Pass  Total  Time
+3.3a Managed and manual Axis ticks |   12     12  0.7s
+Test Summary:                                          | Pass  Total  Time
+3.3b Shared scales, sparse storage and legend lifetime |   20     20  0.8s
+Test Summary:                                         | Pass  Total  Time
+3.3b Coordinated resize preserves ticks and colorbars |    8      8  0.3s
+Test Summary:                         | Pass  Total  Time
+3.4a Direction, edges and raw indices |    8      8  0.1s
+Test Summary:                                               | Pass  Total  Time
+3.4a Native matrix order, singleton axes and weighted cells |   38     38  1.4s
+Test Summary:                                     | Pass  Total  Time
+3.4b Native heatmap and ordinary rectangles agree |   50     50  0.6s
+Test Summary:                               | Pass  Total  Time
+3.4b Switching, coherent frames and cleanup |   51     51  1.3s
+Test Summary:                                     | Pass  Total  Time
+4.1a A2 signed heatmap, labels, centers and seams |    9      9  0.6s
+Test Summary:                                      | Pass  Total  Time
+4.2a Display regions, set operations and traversal |   21     21  1.3s
+Test Summary:                                                | Pass  Total  Time
+4.2a Significance follows original data through permutations |    6      6  0.6s
+Test Summary:                                            | Pass  Total  Time
+4.2b B6 and E2 strength threshold, visibility and pixels |   85     85  0.7s
+Test Summary:                                             | Pass  Total  Time
+4.1c Reusable layers, discrete colors and whole encodings |   21     21  4.7s
+Test Summary:                    | Pass  Total  Time
+4.4a B4 signs and magnitude bins |  259    259  2.3s
+Test Summary:                                        | Pass  Total  Time
+4.3b / 4.4a Rectangular significance and text legend |   10     10  2.0s
+Test Summary:                                | Pass  Total  Time
+4.3b A1 original order, centered signed text |   10     10  1.4s
+Test Summary:                                        | Pass  Total  Time
+4.3b / 4.4a A4 lower squares and horizontal colorbar |   11     11  0.8s
+Test Summary:                                           | Pass  Total  Time
+4.3b / 4.3c A5 diagonal segments and B5 mirrored shapes |   22     22  1.1s
+Test Summary:                           | Pass  Total  Time
+4.3c A6 overlapping squares and numbers |   11     11  0.8s
+Test Summary:                                                  | Pass  Total  Time
+4.3c A7 disjoint regions and E4 deletion from an existing Axis |   33     33  1.2s
+Test Summary:                                    | Pass  Total  Time
+4.4c E6 shared palette and independent text size |   30     30  1.1s
+Test Summary:                                         | Pass  Total  Time
+4.4b Raw, real-cell and final-channel ellipse legends |   19     19  2.5s
+Test Summary:                                            | Pass  Total  Time
+4.4b Missing inputs, metadata, styles and skipped labels |   16     16  1.1s
+Test Summary:                                 | Pass  Total  Time
+4.4b Independent units and shared preparation |    8      8  0.7s
+Test Summary:                                             | Pass  Total  Time
+4.4b Real-cell legend veto before coordinated publication |   68     68  1.0s
+Test Summary:                       | Pass  Total  Time
+5.1a Ordered blocks, gaps and reuse |   56     56  4.0s
+Test Summary:                              | Pass  Total  Time
+5.1b Anchors and exact half-open intervals |  477    477  0.7s
+Test Summary:                                   | Pass  Total  Time
+5.1c Atomic regrouping, metadata and tile paths |   25     25  1.5s
+Test Summary:                         | Pass  Total  Time
+5.2a Context grid, ticks and layering |   46     46  1.9s
+Test Summary:                               | Pass  Total  Time
+5.2b Repeated groups, gap pixels, C7 and E7 |   45     45  3.5s
+Test Summary:                                                  | Pass  Total  Time
+5.2c All six region figures, staircase edges and label updates |   42     42  5.1s
+Test Summary:                                       | Pass  Total  Time
+5.3a Synchronized geometry, metadata and statistics |   36     36  6.2s
+Test Summary:                            | Pass  Total  Time
+5.3b Actual viewport, links and lifetime |   62     62  1.2s
+Test Summary:                        | Pass  Total  Time
+5.3c C5 to C10, 44 spans and 22 bars | 1369   1369  3.3s
+Test Summary:                                | Pass  Total  Time
+5.3d C6 fixed merges and 22 projected leaves |  144    144  0.6s
+┌ Warning: Picking not supported yet by CairoMakie
+└ @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\interaction\events.jl:63
+Test Summary:                                   | Pass  Total  Time
+5.4b Projected cell geometry and pick ownership |   51     51  1.0s
+Test Summary:                                | Pass  Total  Time
+6.1a and 6.3c D2 fixed, shared and reordered | 1728   1728  4.0s
+E7 rejected DimensionMismatch, BoundsError. Publications = 0
+Test Summary:                                     | Pass  Total  Time
+6.4c D2 and E7 missing, empty, restored, rejected |   85     85  1.2s
+Test Summary:                                     | Pass  Total  Time
+6.1b / 6.3e D1 shares and E3 independent controls | 1418   1418  5.5s
+Test Summary:                             | Pass  Total  Time
+6.2a Local paths, polygons and projection |   15     15  0.8s
+Test Summary:                                               | Pass  Total  Time
+6.2b Repeated phases, empty batches, visibility and overlap |   29     29  2.1s
+Test Summary:                        | Pass  Total  Time
+6.2c B1 B2 B3 two actual projections | 3385   3385  1.5s
+C1/C2 GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) maximum center error 3.0249357223510742e-5
+C1/C2 GeometryBasics.HyperRectangle{2, Int64}([129, 53], [360, 600]) maximum center error 3.0249357223510742e-5
+Test Summary:                            | Pass  Total  Time
+6.2d Weighted C1 C2 in the same viewport |  977    977  2.2s
+Test Summary:                           | Pass  Total  Time
+6.2e B7 one dial for three legend modes |   27     27  1.6s
+Test Summary:                                               | Pass  Total  Time
+6.3a Sparse multiplicity, custom scales and context sources |   39     39  5.7s
+Test Summary:                                   | Pass  Total  Time
+6.3b Original groups, local domains and legends |  185    185  9.1s
+Test Summary:                                            | Pass  Total  Time
+6.3c Q14 B, both layer orders, add, re-encode and delete |   53     53  4.0s
+Test Summary:                                       | Pass  Total  Time
+6.3d Same-frame domains across independent bindings |   51     51  1.3s
+Test Summary:                                           | Pass  Total  Time
+6.4a Theme precedence, outline units and missing colors |   31     31  4.9s
+Test Summary:                             | Pass  Total  Time
+6.4b D3 categorical and strength variants |   27     27  4.0s
+bounds1 exit 0
+
+
+==== phase6-pkg1.txt  14:13:32 ====
+     Testing MatrixMakie
+      Status `C:\Users\peter\AppData\Local\Temp\jl_OZR9t7\Project.toml`
+  [13f3f980] CairoMakie v0.15.17
+  [e9467ef8] GLMakie v0.13.17
+  [ee78f7c6] Makie v0.24.17
+  [a4e66856] MatrixMakie v1.0.0-DEV `E:\Julia_project\MatrixMakie`
+  [276b4fcb] WGLMakie v0.13.17
+  [de0858da] Printf v1.11.0
+  [2f01184e] SparseArrays v1.13.0
+  [8dfed614] Test v1.11.0
+      Status `C:\Users\peter\AppData\Local\Temp\jl_OZR9t7\Manifest.toml`
+  [a4c015fc] ANSIColoredPrinters v0.0.1
+  [621f4979] AbstractFFTs v1.5.0
+  [1520ce14] AbstractTrees v0.4.5
+  [7d9f7c33] Accessors v0.1.46
+  [79e6a3ab] Adapt v4.8.1
+  [4f381ef7] AdaptiveArrayPools v0.3.12
+  [35492f91] AdaptivePredicates v1.2.0
+  [66dad0bd] AliasTables v1.1.3
+  [27a7e980] Animations v0.4.2
+  [67c07d97] Automa v1.2.0
+  [13072b0f] AxisAlgorithms v1.1.0
+  [39de3d68] AxisArrays v0.4.8
+  [18cc8868] BaseDirs v1.4.0
+  [824d6782] Bonito v5.3.1
+⌅ [fa961155] CEnum v0.5.0
+  [96374032] CRlibm v1.2.0
+  [159f3aea] Cairo v1.1.1
+  [13f3f980] CairoMakie v0.15.17
+  [d360d2e6] ChainRulesCore v1.27.1
+  [944b1d66] CodecZlib v0.7.9
+  [6b39b394] CodecZstd v0.8.7
+  [a2cac450] ColorBrewer v0.4.2
+  [35d6a980] ColorSchemes v3.32.0
+  [3da002f7] ColorTypes v0.12.5
+  [c3611d14] ColorVectorSpace v0.11.3
+  [5ae59095] Colors v0.13.4
+  [a80b9123] CommonMark v1.0.4
+  [38540f10] CommonSolve v0.2.14
+  [34da2185] Compat v4.18.1
+  [a33af91c] CompositionsBase v0.1.2
+  [95dc2771] ComputePipeline v0.1.9
+  [187b0558] ConstructionBase v1.6.1
+  [d38c429a] Contour v0.6.3
+  [b7a15901] CoreMath v0.1.0
+  [9a962f9c] DataAPI v1.16.0
+  [864edb3b] DataStructures v0.19.7
+  [e2d170a0] DataValueInterfaces v1.0.0
+  [927a84f5] DelaunayTriangulation v1.7.0
+  [31c24e10] Distributions v0.25.136
+  [ffbed154] DocStringExtensions v0.10.2
+  [4e289a0a] EnumX v1.0.7
+  [429591f6] ExactPredicates v2.3.0
+  [b86e33f2] FFTA v0.3.3
+  [9ea80cae] FastInterpolations v0.4.20
+  [5789e2e9] FileIO v1.20.0
+  [8fc22ac5] FilePaths v0.9.0
+  [48062228] FilePathsBase v0.9.25
+  [1a297f60] FillArrays v1.19.0
+⌅ [53c48c17] FixedPointNumbers v0.8.6
+  [1fa38f19] Format v1.3.7
+  [b38be410] FreeType v4.1.1
+  [663a7486] FreeTypeAbstraction v0.10.8
+  [f7f18e0c] GLFW v4.0.1
+  [e9467ef8] GLMakie v0.13.17
+  [a0844989] Gamma v1.2.2
+  [5c1252a2] GeometryBasics v0.5.13
+  [a2bd30eb] Graphics v1.1.3
+  [3955a311] GridLayoutBase v0.11.3
+  [cd3eb016] HTTP v2.18.0
+  [5880b2e8] HelpPlots v1.1.1
+  [34004b35] HypergeometricFunctions v0.3.31
+  [47d2ed2b] Hyperscript v0.0.5
+  [2803e5a7] ImageAxes v0.6.12
+  [c817782e] ImageBase v0.1.7
+  [a09fc81d] ImageCore v0.10.5
+  [82e4d734] ImageIO v0.6.10
+  [bc367c6b] ImageMetadata v0.9.10
+  [9b13fd28] IndirectArrays v1.0.0
+  [d25df0c9] Inflate v0.1.5
+  [18e54dd8] IntegerMathUtils v0.1.4
+  [a98d9a8b] Interpolations v0.16.3
+  [d1acc4aa] IntervalArithmetic v1.0.16
+  [8197267c] IntervalSets v0.7.15
+  [3587e190] InverseFunctions v0.1.18
+  [92d709cd] IrrationalConstants v0.2.7
+  [f1662d9f] Isoband v0.1.1
+  [c8e1da08] IterTools v1.11.0
+  [82899510] IteratorInterfaceExtensions v1.0.0
+  [692b3bcd] JLLWrappers v1.8.0
+  [682c06a0] JSON v1.14.0
+  [b835a17e] JpegTurbo v0.1.6
+  [5ab0869b] KernelDensity v0.6.13
+  [b964fa9f] LaTeXStrings v1.4.1
+  [21706172] LazyJLLWrappers v1.2.7
+  [8cdb02fc] LazyModules v0.3.1
+  [2ab3a3ac] LogExpFunctions v1.0.6
+  [1914dd2f] MacroTools v0.5.17
+  [ee78f7c6] Makie v0.24.17
+  [dbb5928d] MappedArrays v0.4.3
+  [0a4f8689] MathTeXEngine v0.6.9
+  [a4e66856] MatrixMakie v1.0.0-DEV `E:\Julia_project\MatrixMakie`
+  [739be429] MbedTLS v1.2.0
+  [7269a6da] MeshIO v0.5.5
+  [e1d29d7a] Missings v1.2.1
+  [66fc600b] ModernGL v1.1.8
+  [e94cdb99] MosaicViews v0.3.4
+  [99f44e22] MsgPack v1.3.1
+  [46d2c3a1] MuladdMacro v0.2.8
+  [77ba4419] NaNMath v1.2.0
+  [f09324ee] Netpbm v1.1.1
+  [510215fc] Observables v0.5.7
+  [6fe1bfb0] OffsetArrays v1.18.0
+  [52e1d378] OpenEXR v0.3.3
+  [bac558e1] OrderedCollections v2.0.3
+  [90014a1f] PDMats v0.11.41
+  [f57f5aa1] PNGFiles v0.4.5
+  [19eb6ba3] Packing v0.5.1
+  [5432bcbf] PaddedViews v0.5.12
+  [69de0a69] Parsers v3.0.6
+  [eebad327] PkgVersion v0.3.4
+  [995b91a9] PlotUtils v1.5.1
+  [647866c9] PolygonOps v0.1.2
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [27ebfcd6] Primes v0.5.7
+  [92933f4c] ProgressMeter v1.13.0
+  [43287f4e] PtrArrays v1.4.0
+  [4b34888f] QOI v1.0.3
+  [1fd47b50] QuadGK v2.11.3
+  [b3c3ace0] RangeArrays v0.3.2
+  [c84ed2f1] Ratios v0.4.5
+  [3cdcf5f2] RecipesBase v1.4.0
+  [189a3867] Reexport v1.2.2
+  [05181044] RelocatableFolders v1.0.1
+  [ae029012] Requires v1.3.1
+  [802f3686] Reseau v1.7.4
+  [79098fc4] Rmath v0.9.0
+  [f2b01f46] Roots v3.0.18
+  [5eaf0fd0] RoundingEmulator v0.2.2
+  [fdea26ae] SIMD v3.10.1
+  [6c6a2e73] Scratch v1.3.0
+  [65257c39] ShaderAbstractions v0.5.2
+  [73760f76] SignedDistanceFields v0.4.1
+  [699a6c99] SimpleTraits v0.9.6
+  [45858cf5] Sixel v0.1.7
+  [a2af1166] SortingAlgorithms v1.2.3
+  [276daf66] SpecialFunctions v2.9.2
+  [cae243ae] StackViews v0.1.2
+  [90137ffa] StaticArrays v1.9.26
+  [1e83bf80] StaticArraysCore v1.4.5
+  [10745b16] Statistics v1.11.5
+  [82ae8749] StatsAPI v1.8.0
+  [2913bbd2] StatsBase v0.34.14
+  [4c63d2b9] StatsFuns v2.3.1
+  [09ab397b] StructArrays v0.7.5
+  [ec057cc2] StructUtils v2.12.1
+  [3783bdb8] TableTraits v1.0.1
+  [bd369af6] Tables v1.14.0
+  [62fd8b95] TensorCore v0.1.1
+  [b189fb0b] ThreadPools v2.1.1
+  [731e570b] TiffImages v0.11.10
+  [3bb67fe8] TranscodingStreams v0.11.3
+  [981d1d27] TriplotBase v0.1.0
+  [5c2747f8] URIs v1.8.0
+  [1cfade01] UnicodeFun v0.4.1
+  [1986cc42] Unitful v1.29.0
+  [276b4fcb] WGLMakie v0.13.17
+  [e3aaa7dc] WebP v0.1.3
+  [eead4739] WidgetsBase v0.1.4
+  [efce3f68] WoodburyMatrices v1.1.0
+  [6e34b625] Bzip2_jll v1.0.11
+  [4e9b3aee] CRlibm_jll v1.0.3+0
+  [83423d85] Cairo_jll v1.18.8+1
+  [a38c48d9] CoreMath_jll v0.1.0+0
+  [ee1fde0b] Dbus_jll v1.16.2+0
+⌅ [04572ae6] Deno_jll v1.33.4+0
+⌅ [5ae413db] EarCut_jll v2.2.4+0
+  [2702e6a9] EpollShim_jll v0.0.20230411+1
+  [2e619515] Expat_jll v2.11.0+0
+  [b22a6f82] FFMPEG_jll v9.1.0+0
+  [a3f928ae] Fontconfig_jll v2.18.4+0
+⌅ [d7e528f0] FreeType2_jll v2.14.3+1
+  [559328eb] FriBidi_jll v1.0.19+0
+  [0656b61e] GLFW_jll v3.5.1+0
+⌅ [b0724c58] GettextRuntime_jll v0.22.4+0
+  [59f7168a] Giflib_jll v6.1.3+0
+  [7746bdde] Glib_jll v2.90.3+0
+  [3b182d85] Graphite2_jll v1.3.16+0
+  [2e76f6c2] HarfBuzz_jll v100.15002.0+0
+  [905a6f67] Imath_jll v3.2.2+0
+  [aacddb02] JpegTurbo_jll v3.2.2
+  [c1c5ebd0] LAME_jll v4.1.0
+  [88015f11] LERC_jll v4.3.1
+  [1d63c593] LLVMOpenMP_jll v23.1.1+0
+⌅ [e9f186c6] Libffi_jll v3.4.7+0
+  [7e76a0d4] Libglvnd_jll v1.7.2+0
+  [94ce4f54] Libiconv_jll v1.18.2
+  [4b2f31a3] Libmount_jll v2.42.4+0
+  [89763e89] Libtiff_jll v4.7.3+0
+  [38a345b3] Libuuid_jll v2.42.4+0
+  [c8ffd9c3] MbedTLS_jll v2.28.1010+0
+  [e7412a2a] Ogg_jll v1.3.6+0
+  [6cdc7f73] OpenBLASConsistentFPCSR_jll v0.3.34+0
+  [18a262bb] OpenEXR_jll v3.5.5+0
+⌅ [95196869] OpenJPH_jll v0.32.0+0
+  [efe28fd5] OpenSpecFun_jll v0.5.6+0
+  [91d4177d] Opus_jll v1.6.1+0
+  [36c8627f] Pango_jll v1.58.3+0
+  [30392449] Pixman_jll v0.46.4+0
+  [f50d1b31] Rmath_jll v0.5.2+0
+  [a2964d1f] Wayland_jll v1.24.0+0
+  [ffd25f8a] XZ_jll v5.8.5+0
+  [4f6342f7] Xorg_libX11_jll v1.8.14+1
+  [0c0b7dd1] Xorg_libXau_jll v1.0.13+0
+  [935fb764] Xorg_libXcursor_jll v1.2.4+1
+  [a3789734] Xorg_libXdmcp_jll v1.1.6+0
+  [1082639a] Xorg_libXext_jll v1.3.8+0
+  [d091e8ba] Xorg_libXfixes_jll v6.0.2+0
+  [a51aa0fd] Xorg_libXi_jll v1.8.5+0
+  [d1454406] Xorg_libXinerama_jll v1.1.7+0
+  [ec84b674] Xorg_libXrandr_jll v1.5.6+0
+  [ea2f1a96] Xorg_libXrender_jll v0.9.13+0
+  [a65dc6b1] Xorg_libpciaccess_jll v0.19.1+0
+  [c7cfdc94] Xorg_libxcb_jll v1.17.1+0
+  [cc61e674] Xorg_libxkbfile_jll v1.2.0+0
+  [35661453] Xorg_xkbcomp_jll v1.5.0+0
+  [33bec58e] Xorg_xkeyboard_config_jll v2.48.0+0
+  [c5fb5394] Xorg_xtrans_jll v1.6.0+0
+  [9a68df92] isoband_jll v0.2.4+0
+  [a4ae2306] libaom_jll v3.15.3+0
+  [0ac62f75] libass_jll v0.17.5+0
+  [1183f4f0] libdecor_jll v0.2.2+0
+  [46979653] libdeflate_jll v1.27.0+0
+  [8e53e030] libdrm_jll v2.4.134+0
+  [f638f0a6] libfdk_aac_jll v3.0.0+0
+  [b53b4c65] libpng_jll v1.6.59+1
+  [075b6546] libsixel_jll v1.80.702+0
+  [9a156e7d] libva_jll v2.24.1+0
+  [f27f6e37] libvorbis_jll v1.3.8+0
+  [c5f90fcd] libwebp_jll v1.6.1+0
+  [3205ef68] mpg123_jll v1.34.0
+  [1270edf5] x264_jll v10165.0.0+0
+  [dfaa095f] x265_jll v4.2.0+0
+  [d8fb68d0] xkbcommon_jll v1.13.0+0
+  [0dad84c5] ArgTools v1.1.2
+  [56f22d72] Artifacts v1.11.0
+  [2a0f44e3] Base64 v1.11.0
+  [8bf52ea8] CRC32c v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [8ba89e20] Distributed v1.11.0
+  [f43a241f] Downloads v1.7.0
+  [7b1f6079] FileWatching v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.12.0
+  [b27032c2] LibCURL v1.0.0
+  [76f85450] LibGit2 v1.11.0
+  [8f399da3] Libdl v1.11.0
+  [37e2e46d] LinearAlgebra v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [a63ad114] Mmap v1.11.0
+  [ca575930] NetworkOptions v1.3.0
+  [44cfe95a] Pkg v1.13.0
+  [de0858da] Printf v1.11.0
+  [3fa0cd96] REPL v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.0.0
+  [9e88b42a] Serialization v1.11.0
+  [1a1011a3] SharedArrays v1.11.0
+  [6462fe0b] Sockets v1.11.0
+  [2f01184e] SparseArrays v1.13.0
+  [f489334b] StyledStrings v1.11.0
+  [4607b0f0] SuiteSparse
+  [fa267f1f] TOML v1.0.3
+  [a4e569a6] Tar v1.10.0
+  [8dfed614] Test v1.11.0
+  [cf7118a7] UUIDs v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+  [e66e0078] CompilerSupportLibraries_jll v1.5.5+2
+  [deac9b47] LibCURL_jll v8.23.0+0
+  [e37daf67] LibGit2_jll v1.9.7+0
+  [29816b5a] LibSSH2_jll v1.11.104+0
+  [14a3606d] MozillaCACerts_jll v2026.12.3
+  [4536629a] OpenBLAS_jll v0.3.30+1
+  [05823500] OpenLibm_jll v0.8.7+0
+  [458c3c95] OpenSSL_jll v3.5.10+0
+  [efcefdf7] PCRE2_jll v10.49.1+0
+  [bea87d4a] SuiteSparse_jll v7.10.1+0
+  [83775a58] Zlib_jll v1.4.0+0
+  [3161d3a3] Zstd_jll v1.6.0+1
+  [8e850b90] libblastrampoline_jll v5.15.0+0
+  [8e850ede] nghttp2_jll v1.70.0+0
+  [3f19e933] p7zip_jll v17.8.5+0
+        Info Packages marked with ⌅ have new versions available but compatibility constraints restrict them from upgrading.
+Precompiling for configuration --code-coverage=none --color=no --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   4.2 s  ✓ MatrixMakie
+  1 dependency successfully precompiled in 7 seconds. 346 already precompiled.
+     Testing Running tests...
+Test Summary:       | Pass  Total  Time
+1.1 Data and layout |   79     79  1.3s
+Test Summary:           | Pass  Total   Time
+1.2a Pen and projection |   65     65  10.0s
+Test Summary:                              | Pass  Total  Time
+1.2b Automatic bounds and missing channels |   16     16  3.1s
+Test Summary:              | Pass  Total  Time
+1.3 Single binding updates |   65     65  1.8s
+Test Summary:                          | Pass  Total  Time
+2.1a Named matrices and shared updates |   26     26  1.7s
+Test Summary:     | Pass  Total  Time
+2.1b Shared stars |   29     29  1.4s
+Test Summary:                         | Pass  Total  Time
+2.2 Independent bindings and deletion |   38     38  1.4s
+Test Summary:        | Pass  Total  Time
+2.2 Context lifetime |   29     29  0.7s
+Test Summary:                              | Pass  Total  Time
+2.3a Coordinated updates and notifications |   29     29  1.0s
+Test Summary:                  | Pass  Total  Time
+2.3b Split publication control |    2      2  0.2s
+Test Summary:                            | Pass  Total  Time
+2.3b Atomic resize with a hidden binding |   52     52  2.0s
+Test Summary:                                     | Pass  Total  Time
+2.3b Released bindings, defaults and fixed limits |    7      7  0.6s
+Test Summary:                      | Pass  Total  Time
+1A.1 Original indices and metadata |   96     96  1.7s
+Test Summary:                             | Pass  Total  Time
+1A.2 Shared metadata and independent data |   81     81  2.9s
+Test Summary:                      | Pass  Total  Time
+1A.3 Shared updates and projection |  187    187  1.3s
+Test Summary:                           | Pass  Total  Time
+1A.3 Sources and targeted notifications |   17     17  3.7s
+Test Summary:                  | Pass  Total  Time
+1A.4 Full metadata replacement |   19     19  2.4s
+Test Summary:                           | Pass  Total  Time
+1A.4 Atomic resize with shared metadata |   25     25  2.4s
+Test Summary:          | Pass  Total  Time
+1A.4 Metadata lifetime |   18     18  0.6s
+Test Summary:                         | Pass  Total  Time
+3.1a Linear scales and derived values |   44     44  1.4s
+Test Summary:                   | Pass  Total  Time
+3.1b CSC extrema and zero scope |   22     22  0.7s
+Test Summary:                                               | Pass  Total  Time
+4.1b Transformed endpoints, invalid values and sparse zeros |   28     28  1.0s
+Test Summary:                                | Pass  Total  Time
+4.1c Category order, sign and bin boundaries |   29     29  0.4s
+Test Summary:                                 | Pass  Total  Time
+1B.1 Preparation, selection and marker colors |   22     22  3.0s
+Test Summary:                         | Pass  Total  Time
+1B.1 Named sources and field versions |   34     34  2.1s
+Test Summary:                       | Pass  Total  Time
+4.1b Area, transform changes and A3 |   14     14  2.2s
+Test Summary:                                           | Pass  Total  Time
+4.1b Logarithmic color, reversed ticks and notification |   10     10  4.2s
+Test Summary:                                    | Pass  Total  Time
+1B.2 Selection, whole-cell encoding and defaults |   34     34  2.5s
+Test Summary:                                  | Pass  Total  Time
+1B.2 Tile selection and missing-value priority |    8      8  0.9s
+Test Summary:                                          | Pass  Total  Time
+1B.3 Tile, marker and independent binding dependencies |   29     29  0.8s
+Test Summary:                                              | Pass  Total  Time
+1B.3 Matrix names, shared metadata and layout dependencies |   32     32  0.7s
+Test Summary:                                   | Pass  Total  Time
+1C.1 Public function glyphs, defaults and units |   22     22  1.8s
+Test Summary:                                       | Pass  Total  Time
+1C.2 Circle projection, pixels and original indices |  102    102  0.8s
+Test Summary:                          | Pass  Total  Time
+1C.2 Batch size, layering and lifetime |   44     44  1.8s
+Test Summary:                                         | Pass  Total  Time
+4.3a Local units, offsets, object dispatch and styles |   28     28  3.2s
+Test Summary:                                         | Pass  Total  Time
+4.3a Signed ellipse projection and marker equivalence |   24     24  1.2s
+Test Summary:                                       | Pass  Total  Time
+4.3b Command order, batch counts and endpoint picks |   34     34  2.1s
+Test Summary:                                     | Pass  Total  Time
+4.3b Empty, conditional and visible text commands |   31     31  1.6s
+Test Summary:                                           | Pass  Total  Time
+4.3b Overlapping transparent commands retain cell order |    2      2  0.5s
+Test Summary:                                  | Pass  Total  Time
+4.3b Per-segment widths and multiple endpoints |    4      4  0.4s
+Test Summary:                             | Pass  Total  Time
+3.2a Tile defaults, styles and validation |   51     51  3.2s
+Test Summary:                                  | Pass  Total  Time
+3.2b Effective rectangles and original indices |  121    121  0.8s
+Test Summary:                                        | Pass  Total  Time
+3.3a Input labels, empty domains and reversed ranges |   33     33  1.9s
+Test Summary:                      | Pass  Total  Time
+3.3a Managed and manual Axis ticks |   12     12  0.8s
+Test Summary:                                          | Pass  Total  Time
+3.3b Shared scales, sparse storage and legend lifetime |   20     20  0.9s
+Test Summary:                                         | Pass  Total  Time
+3.3b Coordinated resize preserves ticks and colorbars |    8      8  0.3s
+Test Summary:                         | Pass  Total  Time
+3.4a Direction, edges and raw indices |    8      8  0.1s
+Test Summary:                                               | Pass  Total  Time
+3.4a Native matrix order, singleton axes and weighted cells |   38     38  1.4s
+Test Summary:                                     | Pass  Total  Time
+3.4b Native heatmap and ordinary rectangles agree |   50     50  0.5s
+Test Summary:                               | Pass  Total  Time
+3.4b Switching, coherent frames and cleanup |   51     51  1.4s
+Test Summary:                                     | Pass  Total  Time
+4.1a A2 signed heatmap, labels, centers and seams |    9      9  0.6s
+Test Summary:                                      | Pass  Total  Time
+4.2a Display regions, set operations and traversal |   21     21  1.4s
+Test Summary:                                                | Pass  Total  Time
+4.2a Significance follows original data through permutations |    6      6  0.6s
+Test Summary:                                            | Pass  Total  Time
+4.2b B6 and E2 strength threshold, visibility and pixels |   85     85  0.8s
+Test Summary:                                             | Pass  Total  Time
+4.1c Reusable layers, discrete colors and whole encodings |   21     21  4.7s
+Test Summary:                    | Pass  Total  Time
+4.4a B4 signs and magnitude bins |  259    259  2.3s
+Test Summary:                                        | Pass  Total  Time
+4.3b / 4.4a Rectangular significance and text legend |   10     10  1.7s
+Test Summary:                                | Pass  Total  Time
+4.3b A1 original order, centered signed text |   10     10  1.3s
+Test Summary:                                        | Pass  Total  Time
+4.3b / 4.4a A4 lower squares and horizontal colorbar |   11     11  0.7s
+Test Summary:                                           | Pass  Total  Time
+4.3b / 4.3c A5 diagonal segments and B5 mirrored shapes |   22     22  1.1s
+Test Summary:                           | Pass  Total  Time
+4.3c A6 overlapping squares and numbers |   11     11  0.7s
+Test Summary:                                                  | Pass  Total  Time
+4.3c A7 disjoint regions and E4 deletion from an existing Axis |   33     33  1.1s
+Test Summary:                                    | Pass  Total  Time
+4.4c E6 shared palette and independent text size |   30     30  1.1s
+Test Summary:                                         | Pass  Total  Time
+4.4b Raw, real-cell and final-channel ellipse legends |   19     19  2.4s
+Test Summary:                                            | Pass  Total  Time
+4.4b Missing inputs, metadata, styles and skipped labels |   16     16  0.9s
+Test Summary:                                 | Pass  Total  Time
+4.4b Independent units and shared preparation |    8      8  0.7s
+Test Summary:                                             | Pass  Total  Time
+4.4b Real-cell legend veto before coordinated publication |   68     68  0.8s
+Test Summary:                       | Pass  Total  Time
+5.1a Ordered blocks, gaps and reuse |   56     56  3.2s
+Test Summary:                              | Pass  Total  Time
+5.1b Anchors and exact half-open intervals |  477    477  0.7s
+Test Summary:                                   | Pass  Total  Time
+5.1c Atomic regrouping, metadata and tile paths |   25     25  1.4s
+Test Summary:                         | Pass  Total  Time
+5.2a Context grid, ticks and layering |   46     46  2.1s
+Test Summary:                               | Pass  Total  Time
+5.2b Repeated groups, gap pixels, C7 and E7 |   45     45  3.2s
+Test Summary:                                                  | Pass  Total  Time
+5.2c All six region figures, staircase edges and label updates |   42     42  4.6s
+Test Summary:                                       | Pass  Total  Time
+5.3a Synchronized geometry, metadata and statistics |   36     36  5.9s
+Test Summary:                            | Pass  Total  Time
+5.3b Actual viewport, links and lifetime |   62     62  1.4s
+Test Summary:                        | Pass  Total  Time
+5.3c C5 to C10, 44 spans and 22 bars | 1369   1369  3.1s
+Test Summary:                                | Pass  Total  Time
+5.3d C6 fixed merges and 22 projected leaves |  144    144  0.6s
+┌ Warning: Picking not supported yet by CairoMakie
+└ @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\interaction\events.jl:63
+Test Summary:                                   | Pass  Total  Time
+5.4b Projected cell geometry and pick ownership |   51     51  0.8s
+Test Summary:                                | Pass  Total  Time
+6.1a and 6.3c D2 fixed, shared and reordered | 1728   1728  3.8s
+E7 rejected DimensionMismatch, BoundsError. Publications = 0
+Test Summary:                                     | Pass  Total  Time
+6.4c D2 and E7 missing, empty, restored, rejected |   85     85  1.1s
+Test Summary:                                     | Pass  Total  Time
+6.1b / 6.3e D1 shares and E3 independent controls | 1418   1418  5.3s
+Test Summary:                             | Pass  Total  Time
+6.2a Local paths, polygons and projection |   15     15  0.7s
+Test Summary:                                               | Pass  Total  Time
+6.2b Repeated phases, empty batches, visibility and overlap |   29     29  2.0s
+Test Summary:                        | Pass  Total  Time
+6.2c B1 B2 B3 two actual projections | 3385   3385  1.5s
+C1/C2 GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) maximum center error 3.0249357223510742e-5
+C1/C2 GeometryBasics.HyperRectangle{2, Int64}([129, 53], [360, 600]) maximum center error 3.0249357223510742e-5
+Test Summary:                            | Pass  Total  Time
+6.2d Weighted C1 C2 in the same viewport |  977    977  1.8s
+Test Summary:                           | Pass  Total  Time
+6.2e B7 one dial for three legend modes |   27     27  1.6s
+Test Summary:                                               | Pass  Total  Time
+6.3a Sparse multiplicity, custom scales and context sources |   39     39  5.7s
+Test Summary:                                   | Pass  Total  Time
+6.3b Original groups, local domains and legends |  185    185  8.7s
+Test Summary:                                            | Pass  Total  Time
+6.3c Q14 B, both layer orders, add, re-encode and delete |   53     53  3.8s
+Test Summary:                                       | Pass  Total  Time
+6.3d Same-frame domains across independent bindings |   51     51  1.2s
+Test Summary:                                           | Pass  Total  Time
+6.4a Theme precedence, outline units and missing colors |   31     31  4.8s
+Test Summary:                             | Pass  Total  Time
+6.4b D3 categorical and strength variants |   27     27  3.9s
+     Testing MatrixMakie tests passed 
+pkg1 exit 0
+
+
+==== phase6-examples-phase6_relations.txt  14:13:33 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3-changed.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d3-strength.png
+phase6_relations exit 0
+
+
+==== phase6-examples-phase6_scales.txt  14:13:35 ====
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-groups.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-before.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-added.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-shared-deleted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-stroke-updated.png
+phase6_scales exit 0
+
+
+==== phase6-counts.txt  14:16:14 ====
+6.3d two bindings, observed publications Tuple[((-2, 10), (-2, 10), 10)]
+6.3d joint update source calls 5 (2 observations, 2 cells, 1 legend), parameter calls 3
+Test Summary: | Pass  Total     Time
+P6            |  367    367  1m03.9s
+

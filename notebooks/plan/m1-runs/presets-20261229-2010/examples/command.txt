@@ -1,0 +1,1 @@
+julia --project=docs -e 'root=abspath("docs/tutorials/guide"); cd(ENV["M1_RUN"]); for page in ARGS; println(page); Base.include(Module(gensym(),true,true),joinpath(root,page*".jl")); end' legend_presets/bubbles legend_presets legends/channels legends/colorbars legends/samples legends/placement

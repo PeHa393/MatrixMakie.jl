@@ -1,0 +1,38 @@
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-50a2-6874feceb2a3 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+labels(key) = ["25", "75", "125", "175"]
+labels(fixed) = ["25", "30", "35", "40", "45", "50", "55", "60", "65", "70", "75", "80", "85", "90", "95", "100"]
+labels(control) = ["25", "50", "75", "100"]
+Test Summary:                              | Pass  Total   Time
+M1 fixed values and prepared input domains |   11     11  16.2s
+Test Summary:                                   | Pass  Total  Time
+M1 recommended ticks, grouped and shared scales |    9      9  5.7s
+mode = :all
+visible(k) = ["25%", "30%", "35%", "40%", "45%", "50%", "55%", "60%", "65%", "70%", "75%", "80%", "85%", "90%", "95%", "100%"]
+mode = :ends
+visible(k) = ["25%", "100%"]
+mode = 3
+visible(k) = ["25%", "40%", "55%", "70%", "85%", "100%"]
+mode = :none
+visible(k) = String[]
+mode = 4
+visible(k) = ["25%", "45%", "65%", "85%"]
+mode = 1
+visible(k) = ["25%", "30%", "35%", "40%", "45%", "50%", "55%", "60%", "65%", "70%", "75%", "80%", "85%", "90%", "95%", "100%"]
+length(before[1]) = 5
+before[2:3] = (4, 3)
+length((snapshot(p))[1]) = 5
+(snapshot(p))[2:3] = (4, 3)
+Test Summary:                     | Pass  Total  Time
+M1 label selection and validation |   38     38  6.4s
+vp.(keys) = GeometryBasics.HyperRectangle{2, Int64}[GeometryBasics.HyperRectangle{2, Int64}([218, 406], [112, 32]), GeometryBasics.HyperRectangle{2, Int64}([348, 406], [112, 32]), GeometryBasics.HyperRectangle{2, Int64}([498, 406], [164, 32]), GeometryBasics.HyperRectangle{2, Int64}([680, 406], [155, 32]), GeometryBasics.HyperRectangle{2, Int64}([258, 94], [32, 175]), GeometryBasics.HyperRectangle{2, Int64}([388, 94], [32, 175]), GeometryBasics.HyperRectangle{2, Int64}([564, 125], [32, 112]), GeometryBasics.HyperRectangle{2, Int64}([741, 125], [32, 112])]
+Test Summary:                                   | Pass  Total   Time
+M1 horizontal and vertical labels on every side |   86     86  17.7s
+Test Summary:                                      | Pass  Total  Time
+M1 colorbar endpoint ownership and reverse mapping |   29     29  3.5s

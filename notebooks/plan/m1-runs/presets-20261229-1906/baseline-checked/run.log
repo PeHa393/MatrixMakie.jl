@@ -1,0 +1,32 @@
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
+pathof(Makie) = "E:\\Julia\\packages\\packages\\Makie\\XC3jV\\src\\Makie.jl"
+[e.label for e = k.entries] = ["25.0", "62.5", "100.0"]
+length(r.entries) = 16
+[e.label for e = r.entries[1:3:var"end"]] = ["25%", "40%", "55%", "70%", "85%", "100%"]
+MethodError: no method matching matrixlegend(::GridPosition, ::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}; channel::Symbol, nsamples::Int64)
+This method does not support all of the given keyword arguments (and may not support any).
+
+Closest candidates are:
+  matrixlegend(::Any, ::Plot{MatrixMakie.matrixplot}; source, vertical, channel, title, cellsize, group, values, labels, label, cells, samples, index, fixed, layout, size) got unsupported keyword argument "nsamples"
+   @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:140
+  matrixlegend(::Any, ::Plot{MatrixMakie.matrixplot}, !Matched::Makie.Automatic; layout, size, cellsize, kwargs...)
+   @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:223
+  matrixlegend(::Any, ::Plot{MatrixMakie.matrixplot}, !Matched::GlyphLegend; cellsize, layout, size, kwargs...)
+   @ MatrixMakie E:\Julia_project\MatrixMakie\src\glyphlegends.jl:271
+  ...
+
+MethodError: no method matching matrixlegend(::GridPosition, ::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}; channel::Symbol, labelmode::Int64)
+This method does not support all of the given keyword arguments (and may not support any).
+
+Closest candidates are:
+  matrixlegend(::Any, ::Plot{MatrixMakie.matrixplot}; source, vertical, channel, title, cellsize, group, values, labels, label, cells, samples, index, fixed, layout, size) got unsupported keyword argument "labelmode"
+   @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:140
+  matrixlegend(::Any, ::Plot{MatrixMakie.matrixplot}, !Matched::Makie.Automatic; layout, size, cellsize, kwargs...)
+   @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:223
+  matrixlegend(::Any, ::Plot{MatrixMakie.matrixplot}, !Matched::GlyphLegend; cellsize, layout, size, kwargs...)
+   @ MatrixMakie E:\Julia_project\MatrixMakie\src\glyphlegends.jl:271
+  ...
+

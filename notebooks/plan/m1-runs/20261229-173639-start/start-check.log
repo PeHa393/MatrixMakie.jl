@@ -1,0 +1,8 @@
+julia --project=docs -e 'using CairoMakie, MatrixMakie; @show VERSION pkgversion(Makie) pkgversion(CairoMakie) pathof(MatrixMakie); @assert samefile(pathof(MatrixMakie), "src/MatrixMakie.jl"); A=[2 0 6; 1 4 3]; fig,ax,p=matrixplot(A; legend=Makie.automatic); @assert content(fig[1,2]) isa Colorbar; @show content(fig[1,2]).ticks[]; fig = Figure(); ax=Axis(fig[1,1]); p=matrixplot!(ax,A; glyph=Bubble(), encode=(size=:value=>Scale(sqrt; domain=(0,6), range=(0,0.85)), color=:value=>identity)); bar=matrixlegend(fig[1,2],p); @assert bar isa Colorbar && content(fig[1,2])===bar; @show bar.ticks[]'
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
+(content(fig[1, 2])).ticks[] = ([0.0, 0.19999999999999998, 0.39999999999999997, 0.6, 0.7999999999999999, 1.0], ["0.0", "1.2", "2.4", "3.6", "4.8", "6.0"])
+bar.ticks[] = ([0.0, 0.19999999999999998, 0.39999999999999997, 0.6, 0.7999999999999999, 1.0], ["0.0", "1.2", "2.4", "3.6", "4.8", "6.0"])
+EXIT=0

@@ -1,0 +1,17 @@
+generated/guide/legends.html OK 5 images 0 API refs pager generated/guide/glyphs/custom_scales generated/guide/legends/placement
+generated/guide/legends/placement.html OK 3 images 4 API refs pager generated/guide/legends generated/guide/legends/colorbars
+generated/guide/legends/colorbars.html OK 4 images 3 API refs pager generated/guide/legends/placement generated/guide/legends/channels
+generated/guide/legends/channels.html OK 5 images 6 API refs pager generated/guide/legends/colorbars generated/guide/legends/samples
+generated/guide/legends/samples.html OK 6 images 4 API refs pager generated/guide/legends/channels generated/guide/legend_presets
+generated/guide/legend_presets.html OK 3 images 2 API refs pager generated/guide/legends/samples generated/guide/legend_presets/bubbles
+generated/guide/legend_presets/bubbles.html OK 3 images 3 API refs pager generated/guide/legend_presets generated/guide/legend_presets/gallery
+generated/guide/legend_presets/gallery.html OK 2 images 3 API refs pager generated/guide/legend_presets/bubbles generated/cases
+en/generated/guide/legends.html OK 5 images 0 API refs pager en/generated/guide/glyphs/custom_scales en/generated/guide/legends/placement
+en/generated/guide/legends/placement.html OK 3 images 4 API refs pager en/generated/guide/legends en/generated/guide/legends/colorbars
+en/generated/guide/legends/colorbars.html OK 4 images 3 API refs pager en/generated/guide/legends/placement en/generated/guide/legends/channels
+en/generated/guide/legends/channels.html OK 5 images 6 API refs pager en/generated/guide/legends/colorbars en/generated/guide/legends/samples
+en/generated/guide/legends/samples.html OK 6 images 4 API refs pager en/generated/guide/legends/channels en/generated/guide/legend_presets
+en/generated/guide/legend_presets.html OK 3 images 2 API refs pager en/generated/guide/legends/samples en/generated/guide/legend_presets/bubbles
+en/generated/guide/legend_presets/bubbles.html OK 3 images 3 API refs pager en/generated/guide/legend_presets en/generated/guide/legend_presets/gallery
+en/generated/guide/legend_presets/gallery.html OK 2 images 3 API refs pager en/generated/guide/legend_presets/bubbles en/generated/cases
+PASS bilingual links, translated alts, matching image paths and code, navigation and anchors

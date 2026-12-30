@@ -1,0 +1,17 @@
+2026-12-28T16:18:56.7799914+08:00 pid=27788 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_gl.jl --trial
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+trial B=2 K=5 slots=12 (rows = 1:20, cols = 1:40, slots = 12, candidates = 10, calls = 10, hits = 0, resident = 10) memory=680 build_bytes=902437527 free=15712112640 peak_rss=984018944
+trial B=2 K=20 slots=42 (rows = 1:20, cols = 1:40, slots = 42, candidates = 40, calls = 40, hits = 0, resident = 40) memory=1160 build_bytes=4575034 free=15710633984 peak_rss=984018944
+trial B=2 K=80 slots=162 (rows = 1:20, cols = 1:40, slots = 162, candidates = 160, calls = 160, hits = 0, resident = 160) memory=3080 build_bytes=4838168 free=15710633984 peak_rss=984018944
+trial B=10 K=5 slots=60 (rows = 1:100, cols = 1:200, slots = 60, candidates = 50, calls = 50, hits = 0, resident = 50) memory=2728 build_bytes=4760760 free=15710593024 peak_rss=984018944
+trial B=10 K=20 slots=210 (rows = 1:100, cols = 1:200, slots = 210, candidates = 200, calls = 200, hits = 0, resident = 200) memory=5128 build_bytes=5075622 free=15710593024 peak_rss=984018944
+trial B=10 K=80 slots=810 (rows = 1:100, cols = 1:200, slots = 810, candidates = 800, calls = 800, hits = 0, resident = 800) memory=14728 build_bytes=6194155 free=15710593024 peak_rss=984018944
+trial B=100 K=5 slots=600 (rows = 1:1000, cols = 1:2000, slots = 600, candidates = 500, calls = 500, hits = 0, resident = 500) memory=25768 build_bytes=5888475 free=15710330880 peak_rss=984018944
+trial B=100 K=20 slots=2100 (rows = 1:1000, cols = 1:2000, slots = 2100, candidates = 2000, calls = 2000, hits = 0, resident = 2000) memory=49768 build_bytes=8830242 free=15710134272 peak_rss=984018944
+trial B=100 K=80 slots=8100 (rows = 1:1000, cols = 1:2000, slots = 8100, candidates = 8000, calls = 8000, hits = 0, resident = 8000) memory=145768 build_bytes=21012393 free=15709339648 peak_rss=984018944
+Test Summary: | Pass  Total  Time
+7.4 D4 trials |   39     39  6.4s
+2026-12-28T16:19:09.3430895+08:00 exit 0

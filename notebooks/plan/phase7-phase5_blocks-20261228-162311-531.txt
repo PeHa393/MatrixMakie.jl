@@ -1,0 +1,10 @@
+2026-12-28T16:23:11.5310718+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase5_blocks.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c3-5699107016900.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c4-5701052641200.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-band-5701208379600.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-group-5701290070600.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-custom-5701388032000.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c7-mixed-5701481234000.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e7-empty-5701562821200.png
+2026-12-28T16:23:40.1583730+08:00 exit 0

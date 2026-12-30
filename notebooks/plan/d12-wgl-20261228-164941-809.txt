@@ -1,0 +1,166 @@
+2026-12-28T16:49:41.8111386+08:00 pid=7828 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. -e using WGLMakie, MatrixMakie; @show pkgversion(WGLMakie); B=WGLMakie.Bonito; out=joinpath(mktempdir(;cleanup=false),"matrix.html"); app=B.App() do session; A=[1 0 3;4 2 5]; f,a,p=matrixplot(A;glyph=Bubble(),encode=(size=0.65,color=:value=>identity),mask=Nonzero(:value),figure=(size=(600,380),),axis=(title="MatrixMakie",)); @assert cellat(p,cellcenter(p,1,2)).value==0; f; end; B.export_static(out,app;asset_server=B.NoServer(),connection=B.NoConnection()); @assert filesize(out)>100000; println("HTML ",out," bytes=",filesize(out))
+pkgversion(WGLMakie) = v"0.13.17"
+┌ Error: Type Vector{Float32} isn't supported for uniform: strokewidth
+└ @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\shader-abstractions.jl:60
+┌ Error: Error rendering app
+│   exception =
+│    Failed to resolve wgl_renderobject:
+│    [ComputeEdge] wgl_renderobject, wgl_update_obs = #create_wgl_renderobject##0((wgl_positions, vertex_color, uniform_color, uniform_colormap, uniform_colorrange, nan_color, highclip_color, lowclip_color, pattern, converted_rotation, billboard, quad_scale, quad_offset, sdf_uv, sdf_marker_shape, image, strokewidth, converted_strokecolor, glowwidth, glowcolor, depth_shift, atlas, markerspace, visible, transform_marker, f32c_scale, model_f32c, marker_offset, glyph_data, uniform_clip_planes, uniform_num_clip_planes, ), changed, cached)
+│      @ E:\Julia\packages\packages\WGLMakie\Urh2H\src\plot-primitives.jl:123
+│      with edge inputs:
+│        wgl_positions = Point{2, Float32}[[0.5, 1.5], [0.5, 0.5], [1.5, 0.5], [2.5, 1.5], [2.5, 0.5]]
+│        vertex_color = Float32[0.2, 0.8, 0.4, 0.6, 1.0]
+│        uniform_color = false
+│        uniform_colormap = ColorTypes.RGBA{Float32}[RGBA(0.267004, 0.004874, 0.329415, 1.0), RGBA(0.26851, 0.009605, 0.335427, 1.0), RGBA(0.269944, 0.014625, 0.341379, 1.0), RGBA(0.271305, 0.019942, 0.347269, 1.0), RGBA(0.272594, 0.025563, 0.353093, 1.0), RGBA(0.273809, 0.031497, 0.358853, 1.0), RGBA(0.274952, 0.037752, 0.364543, 1.0), RGBA(0.276022, 0.044167, 0.370164, 1.0), RGBA(0.277018, 0.050344, 0.375715, 1.0), RGBA(0.277941, 0.056324, 0.381191, 1.0)  …  RGBA(0.906311, 0.894855, 0.098125, 1.0), RGBA(0.916242, 0.896091, 0.100717, 1.0), RGBA(0.926106, 0.89733, 0.104071, 1.0), RGBA(0.935904, 0.89857, 0.108131, 1.0), RGBA(0.945636, 0.899815, 0.112838, 1.0), RGBA(0.9553, 0.901065, 0.118128, 1.0), RGBA(0.964894, 0.902323, 0.123941, 1.0), RGBA(0.974417, 0.90359, 0.130215, 1.0), RGBA(0.983868, 0.904867, 0.136897, 1.0), RGBA(0.993248, 0.906157, 0.143936, 1.0)]
+│        uniform_colorrange = Float32[0.0, 1.0]
+│        nan_color = RGBA{Float32}(0.0, 0.0, 0.0, 0.0)
+│        highclip_color = RGBA{Float32}(0.993248, 0.906157, 0.143936, 1.0)
+│        lowclip_color = RGBA{Float32}(0.267004, 0.004874, 0.329415, 1.0)
+│        pattern = false
+│        converted_rotation = Quaternionf[1.0 + 0.0im + 0.0jm + 0.0km, 1.0 + 0.0im + 0.0jm + 0.0km, 1.0 + 0.0im + 0.0jm + 0.0km, 1.0 + 0.0im + 0.0jm + 0.0km, 1.0 + 0.0im + 0.0jm + 0.0km]
+│        billboard = false
+│        quad_scale = Vec{2, Float32}[[99.125, 99.125], [99.125, 99.125], [99.125, 99.125], [99.125, 99.125], [99.125, 99.125]]
+│        quad_offset = Vec{2, Float32}[[-49.5625, -49.5625], [-49.5625, -49.5625], [-49.5625, -49.5625], [-49.5625, -49.5625], [-49.5625, -49.5625]]
+│        sdf_uv = Float32[0.0, 0.0, 1.0, 1.0]
+│        sdf_marker_shape = 0
+│        image = nothing
+│        strokewidth = Float32[0.0, 0.0, 0.0, 0.0, 0.0]
+│        converted_strokecolor = ColorTypes.RGBA{Float32}[RGBA(0.0, 0.0, 0.0, 1.0), RGBA(0.0, 0.0, 0.0, 1.0), RGBA(0.0, 0.0, 0.0, 1.0), RGBA(0.0, 0.0, 0.0, 1.0), RGBA(0.0, 0.0, 0.0, 1.0)]
+│        glowwidth = 0.0f0
+│        glowcolor = RGBA{Float32}(0.0, 0.0, 0.0, 0.0)
+│        depth_shift = 0.0f0
+│        atlas = TextureAtlas:
+│      mappings: 278
+│      data: (2048, 2048)
+│      pix_per_glyph: 64
+│      glyph_padding: 12
+│      downsample: 5
+│      font_render_callback: 0
+│    
+│        markerspace = :pixel
+│        visible = true
+│        transform_marker = false
+│        f32c_scale = Float32[1.0, 1.0, 1.0]
+│        model_f32c = Float32[1.0 0.0 0.0 0.0; 0.0 1.0 0.0 0.0; 0.0 0.0 1.0 0.0; 0.0 0.0 0.0 1.0]
+│        marker_offset = Float32[0.0, 0.0, 0.0]
+│        glyph_data = nothing
+│        uniform_clip_planes = Vec{4, Float32}[[0.0, 0.0, 0.0, -1.0f9], [0.0, 0.0, 0.0, -1.0f9], [0.0, 0.0, 0.0, -1.0f9], [0.0, 0.0, 0.0, -1.0f9], [0.0, 0.0, 0.0, -1.0f9], [0.0, 0.0, 0.0, -1.0f9], [0.0, 0.0, 0.0, -1.0f9], [0.0, 0.0, 0.0, -1.0f9]]
+│        uniform_num_clip_planes = 0
+│    Triggered by update of:
+│      transform_marker, alpha, geometry, strokecolor, colormap, visible, space, colorscale, glowwidth, clip_planes, highclip, markersize, metadata, marker_offset, font, missingcolor, glyph, strokewidth, shared, rotation, arg1, f32c, model, colorrange, marker, color, depth_shift, ##binding#142, matrix_visible, transform_func, markerspace, encode, lowclip or glowcolor
+│    Due to ERROR: Type Vector{Float32} not supported
+│    Stacktrace:
+│        [1] error(s::String)
+│          @ Base .\error.jl:44
+│        [2] type_string(context::WGLMakie.WebGL, t::Type)
+│          @ ShaderAbstractions E:\Julia\packages\packages\ShaderAbstractions\ImLd4\src\uniforms.jl:143
+│        [3] type_string(context::WGLMakie.WebGL, x::Vector{Float32})
+│          @ ShaderAbstractions E:\Julia\packages\packages\ShaderAbstractions\ImLd4\src\uniforms.jl:115
+│        [4] (::WGLMakie.var"#create_shader##0#create_shader##1"{Dict{Symbol, Any}, WGLMakie.WebGL})(io::IOBuffer)
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\shader-abstractions.jl:58
+│        [5] #sprint#429
+│          @ .\strings\io.jl:111 [inlined]
+│        [6] sprint
+│          @ .\strings\io.jl:104 [inlined]
+│        [7] create_shader(vertex_attr::GeometryBasics.Mesh{2, Float32, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position, :uv), Tuple{Vector{Point{2, Float32}}, Vector{Vec{2, Float32}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}, uniforms::Dict{Symbol, Any}, vertshader::String, fragshader::String)
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\shader-abstractions.jl:53
+│        [8] create_instanced_shader(per_instance::Dict{Symbol, Any}, vertexbuffers::GeometryBasics.Mesh{2, Float32, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position, :uv), Tuple{Vector{Point{2, Float32}}, Vector{Vec{2, Float32}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}, uniforms::Dict{Symbol, Any}, vertshader::String, fragshader::String)
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\shader-abstractions.jl:110
+│        [9] scatter_program(attr::@NamedTuple{wgl_positions::Vector{Point{2, Float32}}, vertex_color::Vector{Float32}, uniform_color::Bool, uniform_colormap::ShaderAbstractions.Sampler{ColorTypes.RGBA{Float32}, 1, Vector{ColorTypes.RGBA{Float32}}}, uniform_colorrange::Vec{2, Float32}, nan_color::ColorTypes.RGBA{Float32}, highclip_color::ColorTypes.RGBA{Float32}, lowclip_color::ColorTypes.RGBA{Float32}, pattern::Bool, converted_rotation::Vector{Quaternionf}, billboard::Bool, quad_scale::Vector{Vec{2, Float32}}, quad_offset::Vector{Vec{2, Float32}}, sdf_uv::Vec{4, Float32}, sdf_marker_shape::Int32, image::Nothing, strokewidth::Vector{Float32}, converted_strokecolor::Vector{ColorTypes.RGBA{Float32}}, glowwidth::Float32, glowcolor::ColorTypes.RGBA{Float32}, depth_shift::Float32, atlas::Makie.TextureAtlas, markerspace::Symbol, visible::Bool, transform_marker::Bool, f32c_scale::Vec{3, Float32}, model_f32c::StaticArraysCore.SMatrix{4, 4, Float32, 16}, marker_offset::Vec{3, Float32}, glyph_data::Nothing, uniform_clip_planes::Vector{Vec{4, Float32}}, uniform_num_clip_planes::Int32})
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\plot-primitives.jl:238
+│       [10] #create_wgl_renderobject##0
+│          @ E:\Julia\packages\packages\WGLMakie\Urh2H\src\plot-primitives.jl:124 [inlined]
+│       [11] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}, f::WGLMakie.var"#create_wgl_renderobject##0#create_wgl_renderobject##1"{typeof(WGLMakie.scatter_program)}, inputs::@NamedTuple{wgl_positions::Base.RefValue{Vector{Point{2, Float32}}}, vertex_color::Base.RefValue{Vector{Float32}}, uniform_color::Base.RefValue{Bool}, uniform_colormap::Base.RefValue{ShaderAbstractions.Sampler{ColorTypes.RGBA{Float32}, 1, Vector{ColorTypes.RGBA{Float32}}}}, uniform_colorrange::Base.RefValue{Vec{2, Float32}}, nan_color::Base.RefValue{ColorTypes.RGBA{Float32}}, highclip_color::Base.RefValue{ColorTypes.RGBA{Float32}}, lowclip_color::Base.RefValue{ColorTypes.RGBA{Float32}}, pattern::Base.RefValue{Bool}, converted_rotation::Base.RefValue{Vector{Quaternionf}}, billboard::Base.RefValue{Bool}, quad_scale::Base.RefValue{Vector{Vec{2, Float32}}}, quad_offset::Base.RefValue{Vector{Vec{2, Float32}}}, sdf_uv::Base.RefValue{Vec{4, Float32}}, sdf_marker_shape::Base.RefValue{Int32}, image::Base.RefValue{Nothing}, strokewidth::Base.RefValue{Vector{Float32}}, converted_strokecolor::Base.RefValue{Vector{ColorTypes.RGBA{Float32}}}, glowwidth::Base.RefValue{Float32}, glowcolor::Base.RefValue{ColorTypes.RGBA{Float32}}, depth_shift::Base.RefValue{Float32}, atlas::Base.RefValue{Makie.TextureAtlas}, markerspace::Base.RefValue{Symbol}, visible::Base.RefValue{Bool}, transform_marker::Base.RefValue{Bool}, f32c_scale::Base.RefValue{Vec{3, Float32}}, model_f32c::Base.RefValue{StaticArraysCore.SMatrix{4, 4, Float32, 16}}, marker_offset::Base.RefValue{Vec{3, Float32}}, glyph_data::Base.RefValue{Nothing}, uniform_clip_planes::Base.RefValue{Vector{Vec{4, Float32}}}, uniform_num_clip_planes::Base.RefValue{Int32}})
+│          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:147
+│       [12] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+│          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:125
+│       [13] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+│          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:678
+│       [14] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+│          @ Base .\lock.jl:335
+│       [15] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+│          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+│       [16] _resolve!(computed::ComputePipeline.Computed)
+│          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+│       [17] resolve!(computed::ComputePipeline.Computed)
+│          @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:658
+│       [18] getindex
+│          @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:573 [inlined]
+│       [19] create_wgl_renderobject(callback::typeof(WGLMakie.scatter_program), attr::ComputePipeline.ComputeGraph, inputs::Vector{Symbol})
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\plot-primitives.jl:134
+│       [20] create_shader(scene::Scene, plot::Scatter{Tuple{Vector{Point{2, Float64}}}})
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\plot-primitives.jl:299
+│       [21] serialize_three(scene::Scene, plot::Scatter{Tuple{Vector{Point{2, Float64}}}})
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\plot-primitives.jl:9
+│       [22] serialize_plots(scene::Scene, plots::Vector{Plot}, result::Vector{Any})
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\serialization.jl:236
+│       [23] serialize_plots(scene::Scene, plots::Vector{Plot}, result::Vector{Any})
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\serialization.jl:241
+│       [24] serialize_plots
+│          @ E:\Julia\packages\packages\WGLMakie\Urh2H\src\serialization.jl:233 [inlined]
+│       [25] serialize_scene(scene::Scene)
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\serialization.jl:213
+│     ┌ [26] (::WGLMakie.var"#serialize_scene##9#serialize_scene##10")(child::Scene)
+│     │    @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\serialization.jl:198
+│     ├ [27] iterate(::Base.Generator{Vector{Scene}, WGLMakie.var"#serialize_scene##9#serialize_scene##10"})
+│     │    @ Base .\generator.jl:48
+│     ├ [28] _collect(c::Vector{Scene}, itr::Base.Generator{Vector{Scene}, WGLMakie.var"#serialize_scene##9#serialize_scene##10"}, ::Base.EltypeUnknown, isz::Base.HasShape{1})
+│     │    @ Base .\array.jl:848
+│     ├ [29] collect_similar(cont::Vector{Scene}, itr::Base.Generator{Vector{Scene}, WGLMakie.var"#serialize_scene##9#serialize_scene##10"})
+│     │    @ Base .\array.jl:763
+│     ├ [30] map(f::Function, A::Vector{Scene})
+│     │    @ Base .\abstractarray.jl:3396
+│     ├ [31] serialize_scene(scene::Scene)
+│     │    @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\serialization.jl:198
+│     ╰───── repeated 2 times
+│       [38] three_display(screen::WGLMakie.Screen, session::Bonito.Session{Bonito.NoConnection}, scene::Scene)
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\three_plot.jl:77
+│       [39] render_with_init(screen::WGLMakie.Screen, session::Bonito.Session{Bonito.NoConnection}, scene::Scene, figure::Figure)
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\display.jl:149
+│       [40] jsrender(session::Bonito.Session{Bonito.NoConnection}, fig::Figure)
+│          @ WGLMakie E:\Julia\packages\packages\WGLMakie\Urh2H\src\display.jl:196
+│       [41] (::Bonito.var"#33#34"{Bool, Bonito.Session{Bonito.NoConnection}, Bonito.App, HTTP.Request{HTTP.EmptyBody}})()
+│          @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\app.jl:114
+│       [42] handle_render_error(f::Bonito.var"#33#34"{Bool, Bonito.Session{Bonito.NoConnection}, Bonito.App, HTTP.Request{HTTP.EmptyBody}}, session::Bonito.Session{Bonito.NoConnection})
+│          @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\app.jl:90
+│       [43] #rendered_dom#31
+│          @ E:\Julia\packages\packages\Bonito\8qcfr\src\app.jl:111 [inlined]
+│       [44] rendered_dom
+│          @ E:\Julia\packages\packages\Bonito\8qcfr\src\app.jl:108 [inlined]
+│       [45] session_dom(session::Bonito.Session{Bonito.NoConnection}, app::Bonito.App; init::Bool, html_document::Bool, request::HTTP.Request{HTTP.EmptyBody})
+│          @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\session.jl:787
+│       [46] session_dom
+│          @ E:\Julia\packages\packages\Bonito\8qcfr\src\session.jl:786 [inlined]
+│       [47] page_html(io::IOStream, session::Bonito.Session{Bonito.NoConnection}, app_node::Bonito.App; kw::@Kwargs{})
+│          @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\display.jl:115
+│       [48] page_html
+│          @ E:\Julia\packages\packages\Bonito\8qcfr\src\display.jl:114 [inlined]
+│       [49] export_static(html_io::IOStream, app::Bonito.App; asset_server::Nothing, connection::Nothing, session::Bonito.Session{Bonito.NoConnection})
+│          @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\export.jl:331
+│       [50] export_static
+│          @ E:\Julia\packages\packages\Bonito\8qcfr\src\export.jl:323 [inlined]
+│       [51] #315
+│          @ E:\Julia\packages\packages\Bonito\8qcfr\src\export.jl:312 [inlined]
+│       [52] #open#324
+│          @ .\io.jl:429 [inlined]
+│       [53] open
+│          @ .\io.jl:426 [inlined]
+│       [54] export_static(html_file::String, app::Bonito.App; asset_server::Bonito.NoServer, connection::Bonito.NoConnection, session::Nothing)
+│          @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\export.jl:311
+│       [55] top-level scope
+│          @ none:1
+│       [56] eval(m::Module, e::Any)
+│          @ Core .\boot.jl:489
+│       [57] exec_options(opts::Base.JLOptions)
+│          @ Base .\client.jl:310
+│       [58] _start()
+│          @ Base .\client.jl:577
+└ @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\app.jl:94
+┌ Warning: slow render-error recovery
+│   page = "dcc772a5"
+│   logging_seconds = 1.1589641
+│   recording_seconds = 0.0071293
+│   html_seconds = 0.1700123
+└ @ Bonito E:\Julia\packages\packages\Bonito\8qcfr\src\app.jl:102
+HTML C:\Users\peter\AppData\Local\Temp\jl_WQv0J7\matrix.html bytes=257961
+2026-12-28T16:49:57.7304273+08:00 exit 0

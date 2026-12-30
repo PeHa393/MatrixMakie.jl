@@ -1,0 +1,41 @@
+b1 curved fill/stroke SVG 121 0 PDF 121 0 images 0
+b1-wide curved fill/stroke SVG 121 0 PDF 121 0 images 0
+b7 curved fill/stroke SVG 126 126 PDF 126 126 images 0
+b7-legend60 curved fill/stroke SVG 126 126 PDF 126 126 images 0
+fill curved fill/stroke SVG 2 0 PDF 2 0 images 0
+arc curved fill/stroke SVG 0 1 PDF 0 1 images 0
+path-override curved fill/stroke SVG 0 2 PDF 0 2 images 0
+polygon-vs-arc curved fill/stroke SVG 0 1 PDF 0 1 images 0
+roundtrip-before curved fill/stroke SVG 3 3 PDF 3 3 images 0
+roundtrip-updated curved fill/stroke SVG 3 3 PDF 3 3 images 0
+b2 rectangles 121 changed 10434 of 2595392 max channel 7 away from edges 0
+c2-wide rectangles 121 changed 6768 of 1601280 max channel 8 away from edges 0
+c2-tall rectangles 121 changed 4870 of 1846720 max channel 7 away from edges 0
+2026-12-28T15:30:37.5581502+08:00 python test/phase6s_vectors.py exit 0
+b1 curved fill/stroke SVG 121 0 PDF 121 0 images 0
+b1-wide curved fill/stroke SVG 121 0 PDF 121 0 images 0
+b7 curved fill/stroke SVG 126 126 PDF 126 126 images 0
+b7-legend60 curved fill/stroke SVG 126 126 PDF 126 126 images 0
+fill curved fill/stroke SVG 2 0 PDF 2 0 images 0
+arc curved fill/stroke SVG 0 1 PDF 0 1 images 0
+path-override curved fill/stroke SVG 0 2 PDF 0 2 images 0
+polygon-vs-arc curved fill/stroke SVG 0 1 PDF 0 1 images 0
+roundtrip-before curved fill/stroke SVG 3 3 PDF 3 3 images 0
+roundtrip-updated curved fill/stroke SVG 3 3 PDF 3 3 images 0
+cross-cell curved fill/stroke SVG 0 1 PDF 0 1 images 0
+overlap curved fill/stroke SVG 1 1 PDF 1 1 images 0
+phase6s-arc-14316989144700.pdf drawings unchanged
+phase6s-b1-14308786342900.pdf drawings unchanged
+phase6s-b1-wide-14309264635900.pdf drawings unchanged
+phase6s-b7-14313788626300.pdf drawings unchanged
+phase6s-b7-legend60-14314692908300.pdf drawings unchanged
+phase6s-fill-14316634407000.pdf drawings unchanged
+phase6s-path-override-14172374135000.pdf drawings unchanged
+phase6s-path-override-14316510021600.pdf drawings unchanged
+phase6s-polygon-vs-arc-14316111884300.pdf drawings unchanged
+phase6s-roundtrip-before-14147399666400.pdf drawings unchanged
+phase6s-roundtrip-updated-14147987965400.pdf drawings unchanged
+b2 rectangles 121 changed 10434 of 2595392 max channel 7 away from edges 0
+c2-wide rectangles 121 changed 6768 of 1601280 max channel 8 away from edges 0
+c2-tall rectangles 121 changed 4870 of 1846720 max channel 7 away from edges 0
+2026-12-28T15:37:10.2602997+08:00 python test/phase6s_vectors.py exit 0

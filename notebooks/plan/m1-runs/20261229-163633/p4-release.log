@@ -1,0 +1,12 @@
+julia --check-bounds=yes --project=. test/legend_weather.jl
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-451f-6f7066316174 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:   | Pass  Total  Time
+M1 coastal wind |   52     52  8.1s
+EXIT=0

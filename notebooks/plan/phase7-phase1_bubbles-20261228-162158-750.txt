@@ -1,0 +1,7 @@
+2026-12-28T16:21:58.7502067+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase1_bubbles.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-01-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-02-resized.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-03-notified.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase1-04-replaced.png
+2026-12-28T16:22:23.9678981+08:00 exit 0

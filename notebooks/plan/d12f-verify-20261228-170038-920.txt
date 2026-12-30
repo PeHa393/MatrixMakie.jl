@@ -1,0 +1,414 @@
+2026-12-28T17:00:38.9212324+08:00 python -B test/d12_verify.py
+phase7-bounds-20261228-163442-154.txt exit 0
+bounds 104 24823
+d12f-bounds-20261228-165240-176.txt exit 0
+bounds 106 24887
+d12f-pkg-20261228-165240-176.txt exit 0
+pkg 106 24887
+phase7-phase5_gl-20261228-162112-896.txt exit 0
+phase5_gl 7 1697
+d12f-phase5_gl-20261228-165315-525.txt exit 0
+phase5_gl 7 1697
+phase7-phase6_gl-20261228-162115-166.txt exit 0
+phase6_gl 5 271
+d12f-phase6_gl-20261228-165315-809.txt exit 0
+phase6_gl 5 271
+phase7-phase6s_gl-20261228-162115-479.txt exit 0
+phase6s_gl 6 879
+d12f-phase6s_gl-20261228-165325-907.txt exit 0
+phase6s_gl 6 879
+phase7-phase6s_probe-20261228-162130-452.txt exit 0
+phase6s_probe 1 18
+d12f-phase6s_probe-20261228-165329-523.txt exit 0
+phase6s_probe 1 18
+phase7-small-20261228-162051-171.txt exit 0
+small 3 1526
+d12f-small-20261228-165333-521.txt exit 0
+small 3 1526
+phase7-large-20261228-162051-171.txt exit 0
+large 1 264
+d12f-d4-20261228-165331-045.txt exit 0
+d4 1 264
+d12f-phase7_probe-20261228-165356-341.txt exit 0
+phase7_probe 2 50
+phase7-q18-20261228-160116-147.txt exit 0
+q18 2 50
+d12f-vectors-20261228-165506-220.txt exit 0
+d12f-d4-20261228-165331-045.txt exit 0
+phase7-large-20261228-162051-171.txt exit 0
+verified phase7-d4-gl-full-16971285927700.png
+verified phase7-d4-gl-mid-16971306057900.png
+verified phase7-d4-gl-a-16971357611400.png
+verified phase7-d4-gl-b-16971371880300.png
+verified phase7-d4-gl-empty-16971384491700.png
+verified phase7-d4-gl-a-16971357611400.png
+verified phase7-d4-gl-full-16971285927700.png
+d12f-pathsGL-20261228-165355-846.txt exit 0
+phase7-pathsGL-20261228-162154-439.txt exit 0
+verified phase6s-path-override.png
+verified phase6s-path-override.svg
+verified phase6s-path-override-19068958083900.pdf
+d12f-phase1_bubbles-20261228-165539-363.txt exit 0
+phase7-phase1_bubbles-20261228-162158-750.txt exit 0
+verified phase1-01-initial.png
+verified phase1-02-resized.png
+verified phase1-03-notified.png
+verified phase1-04-replaced.png
+d12f-phase1a_metadata-20261228-165540-360.txt exit 0
+phase7-phase1a_metadata-20261228-162209-864.txt exit 0
+verified phase1a-01-initial.png
+verified phase1a-02-area.png
+verified phase1a-03-notified.png
+d12f-phase2_layers-20261228-165555-971.txt exit 0
+phase7-phase2_layers-20261228-162205-991.txt exit 0
+verified phase2-01-star.png
+verified phase2-02-threshold.png
+verified phase2-03-after-delete.png
+verified phase2-04-rejected.png
+verified phase2-05-resized.png
+d12f-phase3_heatmap-20261228-165537-952.txt exit 0
+phase7-phase3_heatmap-20261228-162222-485.txt exit 0
+verified phase3-01-full.png
+verified phase3-02-masked.png
+verified phase3-03-empty.png
+verified phase3-04-updated.png
+verified phase3-05-missing.png
+verified phase3-06-circles.png
+verified phase3-07-a2.png
+d12f-phase4_ellipse-20261228-165512-419.txt exit 0
+phase7-phase4_ellipse-20261228-162237-442.txt exit 0
+verified phase4-b5.png
+d12f-phase4_heatmap-20261228-165459-023.txt exit 0
+phase7-phase4_heatmap-20261228-162223-974.txt exit 0
+verified phase4-a2.png
+d12f-phase4_regions-20261228-165528-549.txt exit 0
+phase7-phase4_regions-20261228-162247-578.txt exit 0
+verified phase4-a1.png
+verified phase4-a3.png
+verified phase4-a4.png
+verified phase4-a5.png
+verified phase4-a6.png
+verified phase4-a7.png
+d12f-phase4_samples-20261228-165526-340.txt exit 0
+phase7-phase4_samples-20261228-162304-947.txt exit 0
+verified phase4-samples.png
+verified phase4-cells-rejected.png
+d12f-phase4_symbols-20261228-165501-100.txt exit 0
+phase7-phase4_symbols-20261228-162235-549.txt exit 0
+verified phase4-b4.png
+verified phase4-b6-070.png
+verified phase4-e2-080.png
+verified phase4-p-bins.png
+d12f-phase4_updates-20261228-165507-711.txt exit 0
+phase7-phase4_updates-20261228-162256-734.txt exit 0
+verified phase4-e4-before.png
+verified phase4-e4-deleted.png
+verified phase4-e4-added.png
+verified phase4-e4-clean.png
+verified phase4-e6-before.png
+verified phase4-e6-palette.png
+verified phase4-e6-font.png
+d12f-phase5_blocks-20261228-165442-866.txt exit 0
+phase7-phase5_blocks-20261228-162311-531.txt exit 0
+verified phase5-c3-5699107016900.png
+verified phase5-c4-5701052641200.png
+verified phase5-c7-band-5701208379600.png
+verified phase5-c7-group-5701290070600.png
+verified phase5-c7-custom-5701388032000.png
+verified phase5-c7-mixed-5701481234000.png
+verified phase5-e7-empty-5701562821200.png
+d12f-phase5_gl-20261228-165315-525.txt exit 0
+phase7-phase5_gl-20261228-162112-896.txt exit 0
+verified phase5-overlap.png
+verified phase5-e2-070.png
+verified phase5-e2-080.png
+verified phase5-e2-hidden.png
+verified phase5-e2-restored.png
+verified phase5-e5-bubble.png
+verified phase5-e5-blank.png
+verified phase5-e5-text-6305282412700.png
+d12f-visible5-20261228-165450-654.txt exit 0
+phase7-visible5-20261228-162221-386.txt exit 0
+d12f-phase5_marginals-20261228-165240-176.txt exit 0
+phase7-phase5_marginals-20261228-162331-907.txt exit 0
+verified phase5-c5.png
+verified phase5-c10.png
+verified phase5-c10-zoom.png
+verified phase5-c10-pan.png
+verified phase5-e1-resize.png
+d12f-phase5_regions-20261228-165451-324.txt exit 0
+phase7-phase5_regions-20261228-162323-793.txt exit 0
+verified phase5-a1.png
+verified phase5-a3.png
+verified phase5-a4.png
+verified phase5-a5.png
+verified phase5-a6.png
+verified phase5-a7.png
+d12f-phase5_tree-20261228-165434-900.txt exit 0
+phase7-phase5_tree-20261228-162335-948.txt exit 0
+verified phase5-c6-initial.png
+verified phase5-c6-weighted.png
+verified phase5-c6-gapped.png
+d12f-phase6_dial-20261228-165407-646.txt exit 0
+phase7-phase6_dial-20261228-162407-273.txt exit 0
+verified phase6-b7.png
+verified phase6-b7-legend60.png
+d12f-phase6_flow-20261228-165240-176.txt exit 0
+phase7-phase6_flow-20261228-162340-165.txt exit 0
+verified phase6-d1-fixed-9388850093100.png
+verified phase6-d1-fixed-9388850093100.png
+verified phase6-e3-initial-9392272314700.png
+verified phase6-e3-replaced-9394555603500.png
+verified phase6-e3-notified-9394830244300.png
+verified phase6-e3-independent-9394983939200.png
+verified phase6-e3-joint-9395162730500.png
+verified phase6-d1-groups.png
+verified phase6-d1-percentile.png
+d12f-phase6_gl-20261228-165315-809.txt exit 0
+phase7-phase6_gl-20261228-162115-166.txt exit 0
+verified phase6-d2-pick-9541362513000.png
+verified phase6-b3-pick-9546150566100.png
+verified phase6-cross-cell-9552583632700.png
+verified phase6-overlap-9552941079200.png
+d12f-visible6-20261228-165524-844.txt exit 0
+phase7-visible6-20261228-162337-822.txt exit 0
+d12f-phase6_intervals-20261228-165420-905.txt exit 0
+phase7-phase6_intervals-20261228-162420-335.txt exit 0
+verified phase6-d2-fixed.png
+verified phase6-d2-wide.png
+verified phase6-d2-shared.png
+verified phase6-e7-missing.png
+verified phase6-e7-empty.png
+verified phase6-e7-restored.png
+verified phase6-e7-rejected.png
+d12f-phase6_relations-20261228-165425-037.txt exit 0
+phase7-phase6_relations-20261228-162423-967.txt exit 0
+verified phase6-d3.png
+verified phase6-d3-changed.png
+verified phase6-d3-strength.png
+d12f-phase6_scales-20261228-165432-464.txt exit 0
+phase7-phase6_scales-20261228-162428-098.txt exit 0
+verified phase6-groups.png
+verified phase6-shared-before.png
+verified phase6-shared-added.png
+verified phase6-shared-deleted.png
+verified phase6-stroke.png
+verified phase6-stroke-updated.png
+d12f-phase6_shapes-20261228-165406-317.txt exit 0
+phase7-phase6_shapes-20261228-162359-857.txt exit 0
+verified phase6-b1.png
+verified phase6-b2-14233508860300.png
+verified phase6-b3.png
+verified phase6-b1-wide.png
+d12f-phase6_weighted-20261228-165417-010.txt exit 0
+phase7-phase6_weighted-20261228-162403-989.txt exit 0
+verified phase6-c1-wide.png
+verified phase6-c2-wide-14264164842800.png
+verified phase6-c1-tall.png
+verified phase6-c2-tall-14264956414800.png
+d12f-phase6s_gl-20261228-165325-907.txt exit 0
+phase7-phase6s_gl-20261228-162115-479.txt exit 0
+verified phase6s-mix-fixed.png
+verified phase6s-mix-reversed.png
+verified phase6s-rebuild.png
+verified phase6s-gl-before.png
+verified phase6s-roundtrip-before.png
+verified phase6s-roundtrip-before.svg
+verified phase6s-roundtrip-before-19061263604200.pdf
+verified phase6s-gl-after.png
+verified phase6s-gl-updated.png
+verified phase6s-roundtrip-updated.png
+verified phase6s-roundtrip-updated.svg
+verified phase6s-roundtrip-updated-19061988920500.pdf
+verified phase6s-cross-cell.png
+verified phase6s-cross-cell.svg
+verified phase6s-cross-cell-19065874558700.pdf
+verified phase6s-overlap.png
+verified phase6s-overlap.svg
+verified phase6s-overlap-19066114514000.pdf
+verified phase6s-cross-cell.png
+verified phase6s-cross-cell.svg
+verified phase6s-cross-cell-19066223956900.pdf
+verified phase6s-overlap.png
+verified phase6s-overlap.svg
+verified phase6s-overlap-19066243557500.pdf
+d12f-phase6s_paths-20261228-165240-176.txt exit 0
+phase7-phase6s_paths-20261228-162431-705.txt exit 0
+verified phase6s-b1-1x.png
+verified phase6s-b1-2x.png
+verified phase6s-b1-4x.png
+verified phase6s-b1.svg
+verified phase6s-b1-19000546829400.pdf
+verified phase6s-b1-wide-1x.png
+verified phase6s-b1-wide-2x.png
+verified phase6s-b1-wide-4x.png
+verified phase6s-b1-wide.svg
+verified phase6s-b1-wide-19000984405200.pdf
+verified phase6s-b2.png
+verified phase6s-b2.svg
+verified phase6s-c2-wide.png
+verified phase6s-c2-wide.svg
+verified phase6s-c2-tall.png
+verified phase6s-c2-tall.svg
+verified phase6s-b7.png
+verified phase6s-b7.svg
+verified phase6s-b7-19009813813700.pdf
+verified phase6s-b7-legend60.png
+verified phase6s-b7-legend60.svg
+verified phase6s-b7-legend60-19011470764600.pdf
+verified phase6s-polygon-vs-arc.png
+verified phase6s-polygon-vs-arc.svg
+verified phase6s-polygon-vs-arc-19013463469300.pdf
+verified phase6s-path-override.png
+verified phase6s-path-override.svg
+verified phase6s-path-override-19014175889100.pdf
+verified phase6s-fill.png
+verified phase6s-fill.svg
+verified phase6s-fill-19014378728800.pdf
+verified phase6s-arc.png
+verified phase6s-arc.svg
+verified phase6s-arc-19014994588200.pdf
+d12f-phase7_sparse-20261228-165240-176.txt exit 0
+phase7-sparse-20261228-162051-171.txt exit 0
+verified phase7-d4-full-17078545774100.png
+verified phase7-d4-mid-17080721005700.png
+verified phase7-d4-a-17080816511100.png
+verified phase7-d4-b-17080881994200.png
+verified phase7-d4-empty-17080922449500.png
+d12f-phase7_viewport-20261228-165240-176.txt exit 0
+phase7-viewport-20261228-162051-171.txt exit 0
+verified phase7-e1-full.png
+verified phase7-e1-resize.png
+verified phase7-e1-a.png
+verified phase7-e1-b.png
+verified phase7-e1-reset.png
+d12f-small-20261228-165333-521.txt exit 0
+phase7-small-20261228-162051-171.txt exit 0
+verified phase7-gap-full.png
+verified phase7-gap-full-cairo.png
+verified phase7-gap.png
+verified phase7-gap-cairo.png
+verified phase7-stroke-full.png
+verified phase7-stroke-full-cairo.png
+verified phase7-stroke.png
+verified phase7-stroke-cairo.png
+verified phase7-arc-pan-full.png
+verified phase7-arc-pan-full-cairo.png
+verified phase7-arc-pan-full.svg
+verified phase7-arc-pan-full-19053194063600.pdf
+verified phase7-arc-pan.png
+verified phase7-arc-pan-cairo.png
+verified phase7-arc-pan.svg
+verified phase7-arc-pan-19053276815000.pdf
+verified phase7-overlap-full.png
+verified phase7-overlap-full-cairo.png
+verified phase7-overlap.png
+verified phase7-overlap-cairo.png
+verified phase7-e1-gl-full.png
+verified phase7-e1-gl-resize.png
+verified phase7-e1-gl-a.png
+verified phase7-e1-gl-b.png
+verified phase7-e1-gl-back.png
+verified phase7-e1-gl-reset.png
+d12f-visibleMargins-20261228-165419-107.txt exit 0
+phase7-visibleMargins-20261228-162150-475.txt exit 0
+d12f-small-20261228-165333-521.txt exit 0
+phase7-arc-pan-full.svg
+phase7-arc-pan-full-19053194063600.pdf
+phase7-arc-pan.svg
+phase7-arc-pan-19053276815000.pdf
+Image references including repeated frames {'.png': 175, '.svg': 20, '.pdf': 17}
+d12f-perf-20261228-165839-733.txt exit 0
+d12f-perf-20261228-165839-733.txt exit 0
+phase7-e8-19331447614000.csv
+5 None build median_ms 28.5457 median_bytes 17597886
+5 None display median_ms 336.96229999999997 median_bytes 30585359
+5 None replace median_ms 4.5935999999999995 median_bytes 5739710
+5 None notify median_ms 4.5302 median_bytes 5740718
+20 None build median_ms 34.8461 median_bytes 47097365
+20 None display median_ms 25.2294 median_bytes 7109022
+20 None replace median_ms 12.3743 median_bytes 18926154
+20 None notify median_ms 12.4367 median_bytes 18927050
+80 None build median_ms 140.847 median_bytes 165683596
+80 None display median_ms 26.0076 median_bytes 11188894
+80 None replace median_ms 56.020399999999995 median_bytes 71747014
+80 None notify median_ms 51.0938 median_bytes 71748022
+80 None mid median_ms 4.803800000000001 median_bytes 6240116
+80 None a median_ms 2.6889000000000003 median_bytes 429803
+80 None pick_a median_ms 0.1747 median_bytes 2352
+80 None b median_ms 1.9681 median_bytes 303025
+80 None pick_b median_ms 0.1463 median_bytes 2480
+80 None empty median_ms 1.8162 median_bytes 206944
+80 None pick_empty median_ms 0.1486 median_bytes 672
+80 None return_a median_ms 1.7495 median_bytes 214305
+80 None pick_return_a median_ms 0.11220000000000001 median_bytes 2352
+80 None reset median_ms 81.4129 median_bytes 101985430
+80 None resize median_ms 41.0279 median_bytes 42869791
+80 None palette median_ms 5.6241 median_bytes 5784577
+80 None readback median_ms 1.4997 median_bytes 3056
+80 None export_png median_ms 175.893 median_bytes 21676517
+d12f-measure-20261228-165936-910.txt exit 0
+phase7-e8-19392234246700.csv
+5 None build median_ms 24.011999999999997 median_bytes 17597790
+5 None display median_ms 311.7057 median_bytes 28006453
+5 None replace median_ms 4.8512 median_bytes 5739742
+5 None notify median_ms 4.5141 median_bytes 5740702
+20 None build median_ms 34.9775 median_bytes 47097253
+20 None display median_ms 29.092 median_bytes 7107982
+20 None replace median_ms 12.464400000000001 median_bytes 18926090
+20 None notify median_ms 12.723 median_bytes 18927002
+80 None build median_ms 138.68449999999999 median_bytes 165683324
+80 None display median_ms 27.1591 median_bytes 11187870
+80 None replace median_ms 77.6578 median_bytes 71747078
+80 None notify median_ms 56.7193 median_bytes 71747878
+80 None mid median_ms 4.91 median_bytes 6240308
+80 None a median_ms 2.5609 median_bytes 429883
+80 None pick_a median_ms 0.10919999999999999 median_bytes 2320
+80 None b median_ms 2.2424 median_bytes 303025
+80 None pick_b median_ms 0.1839 median_bytes 2448
+80 None empty median_ms 2.0125 median_bytes 206944
+80 None pick_empty median_ms 0.0805 median_bytes 672
+80 None return_a median_ms 1.9618 median_bytes 214305
+80 None pick_return_a median_ms 0.23479999999999998 median_bytes 2320
+80 None reset median_ms 83.5829 median_bytes 101985174
+80 None resize median_ms 39.9365 median_bytes 42869583
+80 None palette median_ms 5.9603 median_bytes 5784577
+80 None readback median_ms 1.3128 median_bytes 3056
+80 None export_png median_ms 174.55360000000002 median_bytes 21682181
+d12f-work-20261228-165914-418.txt exit 0
+phase7-e8-segments-19368998593000.csv
+5 full extrema median_ms 0.3437 median_bytes 960352
+5 full selection median_ms 0.1923 median_bytes 961648
+5 full selection_encode median_ms 1.7945 median_bytes 3789743
+5 full style median_ms 0.9684 median_bytes 2975102
+5 full geometry median_ms 1.9308 median_bytes 2058568
+20 full extrema median_ms 1.1927999999999999 median_bytes 3360352
+20 full selection median_ms 0.184 median_bytes 961648
+20 full selection_encode median_ms 7.3521 median_bytes 12416075
+20 full style median_ms 3.8073 median_bytes 12182758
+20 full geometry median_ms 11.846499999999999 median_bytes 8889510
+80 full extrema median_ms 5.9468000000000005 median_bytes 12960352
+80 full selection median_ms 0.5046999999999999 median_bytes 961648
+80 full selection_encode median_ms 44.3433 median_bytes 46997127
+80 full style median_ms 22.0491 median_bytes 49168062
+80 full geometry median_ms 41.895799999999994 median_bytes 36572788
+80 mid selection median_ms 0.0393 median_bytes 97936
+80 mid selection_encode median_ms 0.2405 median_bytes 500723
+80 mid style median_ms 0.1273 median_bytes 449286
+80 mid geometry median_ms 0.438 median_bytes 345450
+80 a selection median_ms 0.0017000000000000001 median_bytes 2608
+80 a selection_encode median_ms 0.0309 median_bytes 42039
+80 a style median_ms 0.0131 median_bytes 48238
+80 a geometry median_ms 0.0434 median_bytes 34988
+80 b selection median_ms 0.0015 median_bytes 2608
+80 b selection_encode median_ms 0.0322 median_bytes 44583
+80 b style median_ms 0.0135 median_bytes 48238
+80 b geometry median_ms 0.0439 median_bytes 35004
+80 empty selection median_ms 0.0015999999999999999 median_bytes 2608
+80 empty selection_encode median_ms 0.0005 median_bytes 1504
+80 empty style median_ms 0.00019999999999999998 median_bytes 272
+80 empty geometry median_ms 0.00019999999999999998 median_bytes 368
+d12f-window-20261228-170015-055.txt exit 0
+window 1 24
+D12 verification complete
+2026-12-28T17:00:40.9011365+08:00 exit 0

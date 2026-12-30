@@ -1,0 +1,4 @@
+k.arrangement = (vertical = false, labelmode = :ends, labelposition = nothing, gap = 5, labelgap = 4)
+k.spec = (channel = :size, source = nothing, title = "", group = nothing, values = 25:25:100, labels = nothing, nsamples = nothing, preset = :size_range, style = (color = :black, strokewidth = 0))
+[only((s[1])[]) for s = k.axis.scene.plots if s isa Makie.Scatter] = Point{2, Float64}[[25.40000009536743, 24.0], [46.60000038146973, 24.0], [78.60000133514404, 24.0], [121.40000247955322, 24.0]]
+(first(k.entries)).params = (size = 0.45, color = :black, strokecolor = :black, strokewidth = 0)

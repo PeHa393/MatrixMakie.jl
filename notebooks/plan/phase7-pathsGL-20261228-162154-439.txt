@@ -1,0 +1,6 @@
+2026-12-28T16:21:54.4398043+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase6s_paths.jl --gl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override.png bytes=25860
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override.svg bytes=2279
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-path-override-17146528739200.pdf bytes=1535
+2026-12-28T16:22:22.4777552+08:00 exit 0

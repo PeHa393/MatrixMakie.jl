@@ -1,0 +1,42 @@
+2026-12-28T20:38:10.8267082+08:00 PID=10880 E:\Julia_project\MatrixMakie
+  Activating project at `E:\Julia_project\MatrixMakie\docs`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\bubbles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\bubbles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\bubbles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\bubbles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\triangles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\triangles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\triangles.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\triangles.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\builtin_glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\generated\builtin_glyphs.md`
+[ Info: generating markdown page from `E:\Julia_project\MatrixMakie\docs\tutorials\builtin_glyphs.jl`
+[ Info: writing result to `E:\Julia_project\MatrixMakie\docs\src\en\generated\builtin_glyphs.md`
+[ Info: SetupBuildDirectory: setting up build directory.
+[ Info: Doctest: running doctests.
+[ Info: ExpandTemplates: expanding markdown templates.
+[ Info: CrossReferences: building cross-references.
+[ Info: CheckDocument: running document checks.
+[ Info: Populate: populating indices.
+[ Info: RenderDocument: rendering document.
+[ Info: DocumenterVitepress: rendering MarkdownVitepress pages.
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\AuthorBadge.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\Authors.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\CitationPreview.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\SidebarDrawerToggle.vue
+Copied: E:\Julia_project\MatrixMakie\docs\build\.documenter\components\VersionPicker.vue
+[ Info: Bases that will be built: [""]
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/mathjax-plugin.ts` file. Substituting in the default file.
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/julia-repl-transformer.ts` file. Substituting in the default file.
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/theme\docstrings.css` file. Substituting in the default file.
+[ Info: DocumenterVitepress: Did not detect `docs/src/.vitepress/theme\overrides.css` file. Substituting in the default file.
+[ Info: Base is "" and ENV["CI"] is not set so this is a local build. Not adding any additional base prefix based on the repository or deploy url and instead using absolute path "/" to facilitate serving docs locally.
+┌ Info: DocumenterVitepress: did not build Vitepress site because `build_vitepress` was set to `false`.
+│ You can view it yourself by running the following in the `docs` folder:
+│ ```
+│ npm run docs:dev
+│ ```
+│ and if you haven't run `npm` in this repo before, install all packages by running `npm install`.
+│ 
+└ All emitted markdown can be found in `E:\Julia_project\MatrixMakie\docs\build\.documenter`.
+2026-12-28T20:39:08.5322437+08:00 exit 0

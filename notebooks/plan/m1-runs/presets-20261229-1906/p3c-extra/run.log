@@ -1,0 +1,6 @@
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pathof(MatrixMakie) = "E:\\Julia_project\\MatrixMakie\\src\\MatrixMakie.jl"
+Test Summary:                                                       | Pass  Total   Time
+M1 direct output, grouped reverse ticks, explicit order and styling |   10     10  14.9s

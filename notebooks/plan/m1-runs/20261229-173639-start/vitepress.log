@@ -1,0 +1,16 @@
+npm.cmd --prefix docs run docs:build
+
+> docs:build
+> vitepress build build/.documenter
+
+
+  vitepress v1.6.4
+
+- building client + server bundles...
+✓ building client + server bundles...
+- rendering pages...
+✖ rendering pages...
+build error:
+EPERM: operation not permitted, mkdir 'E:\Julia_project\MatrixMakie\docs\build\1\en\generated\cases\interaction'
+Error: EPERM: operation not permitted, mkdir 'E:\Julia_project\MatrixMakie\docs\build\1\en\generated\cases\interaction'
+EXIT=1

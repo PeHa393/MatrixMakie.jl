@@ -1,0 +1,10 @@
+2026-12-28T16:22:22.4851671+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase3_heatmap.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-01-full.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-02-masked.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-03-empty.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-04-updated.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-05-missing.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-06-circles.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase3-07-a2.png
+2026-12-28T16:22:56.7279767+08:00 exit 0

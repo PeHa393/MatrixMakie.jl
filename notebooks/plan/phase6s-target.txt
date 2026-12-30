@@ -1,0 +1,229 @@
+2026-12-28T15:17:43.6244696+08:00 julia --startup-file=no --project=. test/phase6s.jl
+┌ Warning: Assignment to `f` in soft scope is ambiguous because a global variable by the same name exists: `f` will be treated as a new local. Disambiguate by using `local f` to suppress this warning or `global f` to assign to the existing global variable.
+└ @ E:\Julia_project\MatrixMakie\examples\phase6s_paths.jl:71
+┌ Warning: Assignment to `a` in soft scope is ambiguous because a global variable by the same name exists: `a` will be treated as a new local. Disambiguate by using `local a` to suppress this warning or `global a` to assign to the existing global variable.
+└ @ E:\Julia_project\MatrixMakie\examples\phase6s_paths.jl:71
+┌ Warning: Assignment to `p` in soft scope is ambiguous because a global variable by the same name exists: `p` will be treated as a new local. Disambiguate by using `local p` to suppress this warning or `global p` to assign to the existing global variable.
+└ @ E:\Julia_project\MatrixMakie\examples\phase6s_paths.jl:71
+radius=23.2 segments=34
+radius=46.4 segments=48
+radius=92.8 segments=68
+radius=185.6 segments=96
+radius=17.6 segments=30
+radius=35.2 segments=42
+radius=70.4 segments=59
+radius=140.8 segments=84
+max circular sagitta=0.09996666556151013
+Makie.EllipticalArc segments=78 worst=0.09919100963195286
+Makie.CurveTo segments=104 worst=0.02948504509861005
+Makie.CurveTo segments=103 worst=0.06430621161213075
+Test Summary:                            | Pass  Total  Time
+6S physical error, endpoints and budgets | 3267   3267  0.9s
+
+6S commands, layers, legend replay and errors: Error During Test at E:\Julia_project\MatrixMakie\test\phase6s.jl:14
+  Got exception outside of a @test
+  Failed to resolve raw_batch_indices:
+  [ComputeEdge] raw_batch_indices, marker_colors = (::MapFunctionWrapper(#glyph_nodes!##10))((batches, glyph, rules, marker_colorrange, fill_map, fill_low, fill_high, stroke_palette, ), changed, cached)
+    @ unknown method location
+  [ComputeEdge] batches, positions, diameters, indices = #glyph_nodes!##0((glyph, geometry, encoded, pixel_scale, pathmode, ), changed, cached)
+    @ E:\Julia_project\MatrixMakie\src\batches.jl:343
+    with edge inputs:
+      glyph = Main.Phase6S.combined6s!
+      geometry = MatrixMakie.MatrixLayout(MatrixMakie.AxisLayout([1, 2], false, [1, 2], [0.0, 1.0], [1.0, 2.0], [0.5, 1.5], [1.0, 1.0], [1.0, 1.0], (0.0, 2.0), UnitRange{Int64}[1:2], nothing, nothing, 0.0, true), MatrixMakie.AxisLayout([1], false, [1], [0.0], [1.0], [0.5], [1.0], [1.0], (0.0, 1.0), UnitRange{Int64}[1:1], nothing, nothing, 0.0, true))
+      encoded = (cells = CartesianIndex{2}[CartesianIndex(1, 1), CartesianIndex(1, 2)], sizes = Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}[], colors = Union{ColorTypes.RGBA{Float32}, Float64}[], params = NamedTuple[(color = :steelblue4, r = 0.5), (color = :steelblue4, r = 1.0)])
+      pixel_scale = [32.9, 39.5]
+      pathmode = :path
+  Triggered by update of:
+    geometry, pixel_area, axis_limits, metadata, missingcolor, glyph, shared, ##binding#143, colorrange, style, pathmode, encode or mask
+  Due to ERROR: ArgumentError: self-intersecting contours are unsupported
+  Stacktrace:
+    [1] path_bounds(path::Makie.BezierPath, fill::Bool, scale::Float64)
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\paths.jl:90
+    [2] local_path!(pen::MatrixMakie.Pen, path::Makie.BezierPath, kind::Symbol, color::Symbol, scale::MatrixMakie.LocalLength, linewidth::Int64, mode::Symbol)
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\paths.jl:101
+    [3] poly!
+      @ E:\Julia_project\MatrixMakie\src\paths.jl:112 [inlined]
+    [4] sector6s!(pen::MatrixMakie.Pen; r::Float64, color::Symbol)
+      @ Main.Phase6S E:\Julia_project\MatrixMakie\examples\phase6s_paths.jl:19
+    [5] sector6s!
+      @ E:\Julia_project\MatrixMakie\examples\phase6s_paths.jl:17 [inlined]
+    [6] #combined6s!#27
+      @ E:\Julia_project\MatrixMakie\examples\phase6s_paths.jl:29 [inlined]
+    [7] combined6s!
+      @ E:\Julia_project\MatrixMakie\examples\phase6s_paths.jl:28 [inlined]
+    [8] draw!(pen::MatrixMakie.Pen, glyph::typeof(Main.Phase6S.combined6s!), params::@NamedTuple{color::Symbol, r::Float64})
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\bubbles.jl:51
+    [9] glyph_batches(glyph::Function, L::MatrixMakie.MatrixLayout, encoded::@NamedTuple{cells::Vector{CartesianIndex{2}}, sizes::Vector{Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}}, colors::Vector{Union{ColorTypes.RGBA{Float32}, Float64}}, params::Vector{NamedTuple}}, scale::GeometryBasics.Vec{2, Float64}, pathmode::Symbol)
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\batches.jl:200
+   [10] (::MatrixMakie.var"#glyph_nodes!##0#glyph_nodes!##1"{Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}})(args::@NamedTuple{glyph::typeof(Main.Phase6S.combined6s!), geometry::MatrixMakie.MatrixLayout, encoded::@NamedTuple{cells::Vector{CartesianIndex{2}}, sizes::Vector{Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}}, colors::Vector{Union{ColorTypes.RGBA{Float32}, Float64}}, params::Vector{NamedTuple}}, pixel_scale::GeometryBasics.Vec{2, Float64}, pathmode::Symbol}, ::@NamedTuple{glyph::Bool, geometry::Bool, encoded::Bool, pixel_scale::Bool, pathmode::Bool}, cached::Nothing)
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\batches.jl:343
+   [11] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}, f::MatrixMakie.var"#glyph_nodes!##0#glyph_nodes!##1"{Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}}, inputs::@NamedTuple{glyph::Base.RefValue{Any}, geometry::Base.RefValue{MatrixMakie.MatrixLayout}, encoded::Base.RefValue{@NamedTuple{cells::Vector{CartesianIndex{2}}, sizes::Vector{Union{MatrixMakie.LocalLength, Real, Tuple, AbstractVector}}, colors::Vector{Union{ColorTypes.RGBA{Float32}, Float64}}, params::Vector{NamedTuple}}}, pixel_scale::Base.RefValue{GeometryBasics.Vec{2, Float64}}, pathmode::Base.RefValue{Any}})
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:147
+   [12] ComputePipeline.TypedEdge(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:125
+   [13] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:678
+   [14] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+      @ Base .\lock.jl:335
+   [15] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+   [16] _resolve!(computed::ComputePipeline.Computed)
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+   [17] foreach
+      @ .\abstractarray.jl:3212 [inlined]
+   [18] (::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}})()
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:675
+   [19] lock(f::ComputePipeline.var"#resolve!##4#resolve!##5"{ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph}}, l::ReentrantLock)
+      @ Base .\lock.jl:335
+   [20] resolve!(edge::ComputePipeline.ComputeEdge{ComputePipeline.ComputeGraph})
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:673
+   [21] _resolve!(computed::ComputePipeline.Computed)
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:666
+   [22] resolve!(computed::ComputePipeline.Computed)
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:658
+   [23] getindex
+      @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:573 [inlined]
+   [24] (::ComputePipeline.var"#13#14"{Bool, ComputePipeline.ComputeGraph, Symbol})()
+      @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:289
+   [25] get!(default::ComputePipeline.var"#13#14"{Bool, ComputePipeline.ComputeGraph, Symbol}, h::Dict{Symbol, Observables.Observable}, key::Symbol)
+      @ Base .\dict.jl:460
+   [26] #get_observable!#11
+      @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:283 [inlined]
+   [27] get_observable!
+      @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:275 [inlined]
+   [28] #get_observable!#15
+      @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:299 [inlined]
+   [29] get_observable!
+      @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:296 [inlined]
+   [30] glyph_nodes!(p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\batches.jl:382
+   [31] plot!(p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:437
+   [32] connect_plot!(parent::Makie.Scene, plot::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+      @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\compute-plots.jl:884
+   [33] plot!
+      @ E:\Julia\packages\packages\Makie\XC3jV\src\interfaces.jl:213 [inlined]
+   [34] plot!(ax::Makie.Axis, plot::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+      @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:572
+   [35] _create_plot!(::Function, ::Dict{Symbol, Any}, ::Makie.Axis, ::MatrixMakie.MatrixContext, ::Vararg{Any})
+      @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figureplotting.jl:542
+   [36] #matrixplot!#90
+      @ E:\Julia\packages\packages\Makie\XC3jV\src\recipes.jl:571 [inlined]
+   [37] add_layer!(ctx::MatrixMakie.MatrixContext, key::Symbol; glyph::Function, encode::@NamedTuple{r::Pair{Symbol, MatrixMakie.Scale{typeof(identity), Tuple{Int64, Int64}, Tuple{Int64, Int64}, Symbol}}, color::Pair{MatrixMakie.Source{typeof(sign)}, MatrixMakie.Levels{Tuple{Int64, Int64, Int64}, Tuple{Symbol, Symbol, Symbol}}}}, style::@NamedTuple{}, kwargs::@Kwargs{pathmode::Symbol})
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:211
+   [38] add_layer!
+      @ E:\Julia_project\MatrixMakie\src\recipe.jl:207 [inlined]
+   [39] add_layer!(ctx::MatrixMakie.MatrixContext, data::@NamedTuple{value::Matrix{Float64}}; kwargs::@Kwargs{glyph::typeof(Main.Phase6S.combined6s!), pathmode::Symbol, encode::@NamedTuple{r::Pair{Symbol, MatrixMakie.Scale{typeof(identity), Tuple{Int64, Int64}, Tuple{Int64, Int64}, Symbol}}, color::Pair{MatrixMakie.Source{typeof(sign)}, MatrixMakie.Levels{Tuple{Int64, Int64, Int64}, Tuple{Symbol, Symbol, Symbol}}}}})
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:220
+   [40] matrixplot!(p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, data::Matrix{Float64}; kwargs::@Kwargs{glyph::typeof(Main.Phase6S.combined6s!), pathmode::Symbol, encode::@NamedTuple{r::Pair{Symbol, MatrixMakie.Scale{typeof(identity), Tuple{Int64, Int64}, Tuple{Int64, Int64}, Symbol}}, color::Pair{MatrixMakie.Source{typeof(sign)}, MatrixMakie.Levels{Tuple{Int64, Int64, Int64}, Tuple{Symbol, Symbol, Symbol}}}}})
+      @ MatrixMakie E:\Julia_project\MatrixMakie\src\recipe.jl:304
+   [41] matrixplot!
+      @ E:\Julia_project\MatrixMakie\src\recipe.jl:287 [inlined]
+   [42] #matrixplot!#96
+      @ E:\Julia_project\MatrixMakie\src\recipe.jl:74 [inlined]
+   [43] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\phase6s.jl:15
+   [44] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [45] macro expansion
+      @ E:\Julia_project\MatrixMakie\test\phase6s.jl:20 [inlined]
+   [46] include(mod::Module, _path::String)
+      @ Base .\Base.jl:309
+   [47] exec_options(opts::Base.JLOptions)
+      @ Base .\client.jl:344
+   [48] _start()
+      @ Base .\client.jl:577
+Test Summary:                                 | Error  Total  Time
+6S commands, layers, legend replay and errors |     1      1  8.1s
+RNG of the outermost testset: Random.Xoshiro(0x73ccff06cecbe36a, 0xed248bafcd601721, 0xe4145a59228945c4, 0x65a2ce27865f2244, 0x771408e89034757d)
+ERROR: LoadError: Some tests did not pass: 0 passed, 0 failed, 1 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6s.jl:1
+2026-12-28T15:18:11.4510348+08:00 test/phase6s.jl exit 1
+2026-12-28T15:18:32.0289966+08:00 julia --startup-file=no --project=. test/phase6s.jl
+radius=23.2 segments=34
+radius=46.4 segments=48
+radius=92.8 segments=68
+radius=185.6 segments=96
+radius=17.6 segments=30
+radius=35.2 segments=42
+radius=70.4 segments=59
+radius=140.8 segments=84
+max circular sagitta=0.09996666556151013
+Makie.EllipticalArc segments=78 worst=0.09919100963195286
+Makie.CurveTo segments=104 worst=0.02948504509861005
+Makie.CurveTo segments=103 worst=0.06430621161213075
+Test Summary:                            | Pass  Total  Time
+6S physical error, endpoints and budgets | 3267   3267  0.9s
+Test Summary:                                 | Pass  Total   Time
+6S commands, layers, legend replay and errors |   54     54  13.4s
+
+6S fixed, encoded and constructed geometry: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s.jl:69
+  Expression: (pred[], encode[], draw[]) == (3, 2, 2)
+   Evaluated: (3, 2, 4) == (3, 2, 2)
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s.jl:60
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\phase6s.jl:69 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+
+6S fixed, encoded and constructed geometry: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s.jl:69
+  Expression: (pred[], encode[], draw[]) == (3, 2, 2)
+   Evaluated: (3, 2, 4) == (3, 2, 2)
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s.jl:60
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\phase6s.jl:69 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+
+6S fixed, encoded and constructed geometry: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s.jl:69
+  Expression: (pred[], encode[], draw[]) == (3, 2, 2)
+   Evaluated: (3, 2, 4) == (3, 2, 2)
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s.jl:60
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\phase6s.jl:69 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+Test Summary:                              | Pass  Fail  Total  Time
+6S fixed, encoded and constructed geometry |   15     3     18  1.3s
+RNG of the outermost testset: Random.Xoshiro(0x8f8d0ab45455ecb9, 0x5b31c4f22a09da7a, 0xe70d66e059120f38, 0x8278188f577d5236, 0xb5ae07d7f43b07b9)
+ERROR: LoadError: Some tests did not pass: 15 passed, 3 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6s.jl:1
+2026-12-28T15:19:06.0875204+08:00 test/phase6s.jl exit 1
+2026-12-28T15:19:24.1646977+08:00 julia --startup-file=no --project=. test/phase6s.jl
+radius=23.2 segments=34
+radius=46.4 segments=48
+radius=92.8 segments=68
+radius=185.6 segments=96
+radius=17.6 segments=30
+radius=35.2 segments=42
+radius=70.4 segments=59
+radius=140.8 segments=84
+max circular sagitta=0.09996666556151013
+Makie.EllipticalArc segments=78 worst=0.09919100963195286
+Makie.CurveTo segments=104 worst=0.02948504509861005
+Makie.CurveTo segments=103 worst=0.06430621161213075
+Test Summary:                            | Pass  Total  Time
+6S physical error, endpoints and budgets | 3267   3267  0.9s
+Test Summary:                                 | Pass  Total   Time
+6S commands, layers, legend replay and errors |   54     54  13.7s
+Test Summary:                              | Pass  Total  Time
+6S fixed, encoded and constructed geometry |   18     18  0.6s
+Test Summary:                             | Pass  Total  Time
+6S B2 bar samples, zero, offset and order |   18     18  1.9s
+Test Summary:                           | Pass  Total  Time
+6S B1 projections, seam, sign and sweep | 3651   3651  2.1s
+Test Summary:                   | Pass  Total  Time
+6S B7 dials and legend geometry |   55     55  2.6s
+2026-12-28T15:19:52.2412904+08:00 test/phase6s.jl exit 0

@@ -1,0 +1,59 @@
+2026-12-28T15:06:49.6983405+08:00 julia --startup-file=no --project=. test/phase6s_mix.jl --before
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-mix-before.png
+GL [1, 3] pixels=["110", "110"] expected=["110", "100"] ids=[[1, 2]]
+Test Summary:                           | Pass  Total  Time
+6S GL single-layer marker compatibility |    3      3  9.5s
+2026-12-28T15:07:04.8336016+08:00 test/phase6s_mix.jl --before exit 0
+2026-12-28T15:09:54.7103655+08:00 julia --startup-file=no --project=. test/phase6s_mix.jl
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-mix-fixed.png
+GL [1, 3] pixels=["110", "100"] expected=["110", "100"] ids=[[1], [2]]
+GL [1, 1] pixels=["110", "110"] expected=["110", "110"] ids=[[1, 2]]
+GL [1, 2] pixels=["110", "111"] expected=["110", "111"] ids=[[1], [2]]
+GL [1, 3] pixels=["110", "100"] expected=["110", "100"] ids=[[1], [2]]
+GL [2, 1] pixels=["111", "110"] expected=["111", "110"] ids=[[1], [2]]
+GL [2, 2] pixels=["111", "111"] expected=["111", "111"] ids=[[1, 2]]
+GL [2, 3] pixels=["111", "100"] expected=["111", "100"] ids=[[1], [2]]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-mix-reversed.png
+GL [3, 1] pixels=["100", "110"] expected=["100", "110"] ids=[[1], [2]]
+GL [3, 2] pixels=["100", "111"] expected=["100", "111"] ids=[[1], [2]]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+GL [4, 4] pixels=["000", "000"] expected=["000", "000"] ids=Vector{Int64}[]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+GL [4, 4] pixels=["000", "000"] expected=["000", "000"] ids=[Int64[]]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+
+6S GL single-layer marker compatibility: Error During Test at E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:94
+  Got exception outside of a @test
+  MethodError: no method matching resize!(::Figure, ::Tuple{Int64, Int64})
+  The function `resize!` exists, but no method is defined for this combination of argument types.
+  Closest candidates are:
+    resize!(::Figure, !Matched::Integer, !Matched::Integer)
+     @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\figures.jl:224
+    resize!(!Matched::Makie.Aggregation.Canvas, ::Tuple{Int64, Int64})
+     @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\basic_recipes\datashader.jl:122
+    resize!(!Matched::Makie.Aggregation.Canvas, ::Tuple{Int64, Int64}, !Matched::Any)
+     @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\basic_recipes\datashader.jl:122
+    ...
+  Stacktrace:
+   [1] (::var"#mixed6s##2#mixed6s##3"{Bool, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:83
+   [2] screen6s(run::var"#mixed6s##2#mixed6s##3"{Bool, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Axis, Figure}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [3] mixed6s(before::Bool)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:33
+   [4] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:94
+   [5] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [6] include(mod::Module, _path::String)
+     @ Base .\Base.jl:309
+   [7] exec_options(opts::Base.JLOptions)
+     @ Base .\client.jl:344
+   [8] _start()
+     @ Base .\client.jl:577
+Test Summary:                           | Pass  Error  Total   Time
+6S GL single-layer marker compatibility |  204      1    205  10.5s
+RNG of the outermost testset: Random.Xoshiro(0x93dc4cfef4aa0c9c, 0xde386baef2486c71, 0x3c7845772a87f456, 0xdc6457cb376f3017, 0x639d51ee2435683e)
+ERROR: LoadError: Some tests did not pass: 204 passed, 0 failed, 1 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:93
+2026-12-28T15:10:12.9763129+08:00 test/phase6s_mix.jl exit 1

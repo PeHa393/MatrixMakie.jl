@@ -1,0 +1,12 @@
+2026-12-28T16:52:05.4325057+08:00 pid=30932 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. -e using MatrixMakie, GLMakie, Test; f,a,p=matrixplot([1 2];glyph=Bubble()); s=GLMakie.Screen(visible=false,scalefactor=1); try display(s,f); for m in (0,1,2,3,4); if m==1; Makie.update!(p;encode=(strokewidth=c->c.value,)); elseif m==2; updatedata!(p,[3 3]); elseif m>=3; Makie.update!(p;mask=m==3 ? Where(c->false) : nothing);end; Makie.colorbuffer(s); events(a).mouseposition[]=Tuple(cellcenter(p,1,2;space=:figure)); r=pickcell(p); w=only(p.plots).strokewidth[]; @show m w; @assert w==(0f0,Float32[1,2],3f0,0f0,3f0)[m+1]; @assert m==3 ? isnothing(r) : r.cell.j==2 && r.layer===p; end; finally GLMakie.destroy!(s);end
+m = 0
+w = 0.0f0
+m = 1
+w = Float32[1.0, 2.0]
+m = 2
+w = 3.0f0
+m = 3
+w = 0.0f0
+m = 4
+w = 3.0f0
+2026-12-28T16:52:28.5986779+08:00 exit 0

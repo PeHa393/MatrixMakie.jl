@@ -1,0 +1,94 @@
+2026-12-28T15:06:07.4996244+08:00 julia --startup-file=no --project=. --compiled-modules=existing test/phase6s_baseline.jl
+┌ Warning: Assignment to `b` in soft scope is ambiguous because a global variable by the same name exists: `b` will be treated as a new local. Disambiguate by using `local b` to suppress this warning or `global b` to assign to the existing global variable.
+└ @ E:\Julia_project\MatrixMakie\test\phase6s_baseline.jl:31
+old viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) circle=16 vertices=1436 faces=1194
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-old.png
+dense viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) circle=48 vertices=3738 faces=3496
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-dense.png
+old-wide viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) circle=14 vertices=1284 faces=1042
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-old-wide.png
+dense-wide viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) circle=42 vertices=3296 faces=3054
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-dense-wide.png
+2026-12-28T15:06:25.3663155+08:00 --compiled-modules=existing test/phase6s_baseline.jl exit 0
+2026-12-28T15:28:16.0884574+08:00 julia --startup-file=no --project=. test/phase6s_cost.jl updates
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(GLMakie) = v"0.13.17"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+finite k=1 total=1 added=0 choice=marker pick=2 original=2
+finite k=1 total=1 added=0 choice=marker pick=2 original=2
+finite k=2 total=2 added=1 choice=marker pick=2 original=2
+finite k=3 total=3 added=1 choice=marker pick=2 original=2
+finite k=4 total=3 added=0 choice=budget pick=10 original=2
+finite k=5 total=3 added=0 choice=budget pick=10 original=2
+finite k=6 total=3 added=0 choice=budget pick=10 original=2
+finite k=7 total=3 added=0 choice=budget pick=10 original=2
+finite k=8 total=3 added=0 choice=budget pick=10 original=2
+finite k=8 total=3 added=0 choice=budget pick=10 original=2
+finite k=7 total=3 added=0 choice=budget pick=10 original=2
+finite k=6 total=3 added=0 choice=budget pick=10 original=2
+finite k=5 total=3 added=0 choice=budget pick=10 original=2
+finite k=4 total=3 added=0 choice=budget pick=10 original=2
+finite k=3 total=3 added=0 choice=budget pick=10 original=2
+finite k=2 total=3 added=0 choice=budget pick=10 original=2
+finite k=1 total=3 added=0 choice=budget pick=10 original=2
+24 k=1 shapes=24 new=24 atlas_delta=0 choice=variable pick=69
+24 k=2 shapes=48 new=24 atlas_delta=0 choice=variable pick=70
+24 k=3 shapes=72 new=24 atlas_delta=0 choice=variable pick=70
+24 k=4 shapes=96 new=24 atlas_delta=0 choice=variable pick=70
+24 k=1 shapes=96 new=0 atlas_delta=0 choice=variable pick=69
+24 k=2 shapes=96 new=0 atlas_delta=0 choice=variable pick=70
+24 k=5 shapes=120 new=24 atlas_delta=0 choice=variable pick=71
+24 k=6 shapes=144 new=24 atlas_delta=0 choice=variable pick=71
+24 k=7 shapes=168 new=24 atlas_delta=0 choice=variable pick=72
+24 k=8 shapes=192 new=24 atlas_delta=0 choice=variable pick=72
+24 k=8 shapes=192 new=0 atlas_delta=0 choice=variable pick=72
+24 k=7 shapes=192 new=0 atlas_delta=0 choice=variable pick=72
+24 k=6 shapes=192 new=0 atlas_delta=0 choice=variable pick=71
+24 k=5 shapes=192 new=0 atlas_delta=0 choice=variable pick=71
+24 k=4 shapes=192 new=0 atlas_delta=0 choice=variable pick=70
+24 k=3 shapes=192 new=0 atlas_delta=0 choice=variable pick=70
+24 k=2 shapes=192 new=0 atlas_delta=0 choice=variable pick=70
+24 k=1 shapes=192 new=0 atlas_delta=0 choice=variable pick=69
+zoom=1 ms=14.7975 bytes=470896 error=0.09937702689925842 vertices=183 new_encodings=0 atlas_delta=0 pick=12
+zoom=2 ms=2.8571 bytes=823434 error=0.07767916576860756 vertices=235 new_encodings=0 atlas_delta=0 pick=12
+zoom=4 ms=1.8420999999999998 bytes=899533 error=0.09944140576111238 vertices=307 new_encodings=0 atlas_delta=0 pick=12
+zoom=8 ms=1.8098 bytes=955512 error=0.08840296127385727 vertices=409 new_encodings=0 atlas_delta=0 pick=12
+zoom=1 ms=1.7531999999999999 bytes=822529 error=0.09937702689925842 vertices=183 new_encodings=0 atlas_delta=0 pick=12
+Test Summary:    | Pass  Total   Time
+6S costs updates |  104    104  10.6s
+2026-12-28T15:28:32.9343508+08:00 test/phase6s_cost.jl updates exit 0
+2026-12-28T15:28:32.9393744+08:00 julia --startup-file=no --project=. test/phase6s_baseline.jl --detail
+old viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) circle=16 vertices=1436 faces=1194
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-old.png
+dense viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) circle=48 vertices=3738 faces=3496
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-dense.png
+old-wide viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) circle=14 vertices=1284 faces=1042
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-old-wide.png
+dense-wide viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) circle=42 vertices=3296 faces=3054
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-dense-wide.png
+Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_baseline.jl:35
+  Expression: ((b.batches[1]).bounds[1]).widths ≈ Vec2d(34.8, 16.8)
+   Evaluated: [34.79999923706055, 16.799999237060547] ≈ [34.8, 16.8]
+ERROR: LoadError: There was an error during testing
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6s_baseline.jl:19
+2026-12-28T15:28:49.2382799+08:00 test/phase6s_baseline.jl --detail exit 1
+2026-12-28T15:29:02.5974761+08:00 julia --startup-file=no --project=. test/phase6s_baseline.jl --detail
+old viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) circle=16 vertices=1436 faces=1194
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-old.png
+dense viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) circle=48 vertices=3738 faces=3496
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-dense.png
+old-wide viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) circle=14 vertices=1284 faces=1042
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-old-wide.png
+dense-wide viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) circle=42 vertices=3296 faces=3054
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-dense-wide.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-b1-detail.png
+diagonal vs Circle (58, 60, 1) max red outside 1 px boundary=0.0
+diagonal vs Circle (58, 60, 2) max red outside 1 px boundary=0.0
+diagonal vs Circle (58, 60, 4) max red outside 1 px boundary=0.0
+diagonal vs Circle (84, 44, 1) max red outside 1 px boundary=0.0
+diagonal vs Circle (84, 44, 2) max red outside 1 px boundary=0.0
+diagonal vs Circle (84, 44, 4) max red outside 1 px boundary=0.0
+2026-12-28T15:29:24.6252648+08:00 test/phase6s_baseline.jl --detail exit 0

@@ -1,0 +1,29 @@
+2026-12-28T16:05:38.1914923+08:00 pid=32856 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. --compiled-modules=existing test/phase7.jl
+Test Summary:                                    | Pass  Total  Time
+7.3a Visible intervals versus exhaustive overlap | 4304   4304  1.8s
+Test Summary:                            | Pass  Total   Time
+7.2a Nonzero candidates in display order |   70     70  11.2s
+Test Summary:                          | Pass  Total  Time
+7.2b Sparse global and grouped extrema |  152    152  4.4s
+Test Summary:                                                | Pass  Total  Time
+7.2c Storage changes, independent bindings and empty domains |   26     26  6.9s
+b (rows = 1:5, cols = 3:7, slots = 0, candidates = 25, calls = 10, hits = 15, resident = 35)
+a (rows = 1:5, cols = 1:5, slots = 0, candidates = 25, calls = 0, hits = 25, resident = 35)
+
+7.3b Cold pan, cache invalidation and fallback: Test Failed at E:\Julia_project\MatrixMakie\test\phase7.jl:177
+  Expression: length(p.index_map[]) == 25 && (p.channels[]).work.calls == 0
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase7.jl:139
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\phase7.jl:177 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+Test Summary:                                  | Pass  Fail  Total  Time
+7.3b Cold pan, cache invalidation and fallback |   15     1     16  9.2s
+RNG of the outermost testset: Random.Xoshiro(0x3514528eac880270, 0xccd99ac7c55aaf7a, 0x8e892268ce8795d1, 0xad7783032de21406, 0x22936408466c8a1d)
+ERROR: LoadError: Some tests did not pass: 15 passed, 1 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase7.jl:1
+2026-12-28T16:06:17.7572088+08:00 exit 1

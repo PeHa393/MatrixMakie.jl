@@ -1,0 +1,46 @@
+2026-12-28T16:14:53.3449849+08:00 pid=20456 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_cost.jl 1
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 15671914496
+templates=1 cells=27 admitted=1 atlas_delta=1 choice=marker scale=1.0
+(n = 1, m = 1, step = 0, choice = :marker, delta = 0, admitted = 1, child = 0x0bbef0e20f00667d, ms = 236.6229, bytes = 14673659, err = 0.09548195210949117, col = 2, switches = 0)
+(n = 1, m = 1, step = 1, choice = :marker, delta = 0, admitted = 1, child = 0x0bbef0e20f00667d, ms = 1.5738, bytes = 81968, err = 0.09548195210949117, col = 3, switches = 0)
+(n = 1, m = 1, step = 2, choice = :marker, delta = 0, admitted = 1, child = 0x0bbef0e20f00667d, ms = 1.4551, bytes = 81968, err = 0.09548195210949117, col = 4, switches = 0)
+(n = 1, m = 1, step = 3, choice = :marker, delta = 0, admitted = 1, child = 0x0bbef0e20f00667d, ms = 1.0797999999999999, bytes = 81968, err = 0.09548195210949117, col = 5, switches = 0)
+(n = 1, m = 1, step = 4, choice = :marker, delta = 0, admitted = 1, child = 0x0bbef0e20f00667d, ms = 1.0219999999999998, bytes = 83616, err = 0.09548195210949117, col = 6, switches = 0)
+(n = 1, m = 1, step = 5, choice = :marker, delta = 0, admitted = 1, child = 0x0bbef0e20f00667d, ms = 0.9905999999999999, bytes = 85264, err = 0.09548195210949117, col = 7, switches = 0)
+(n = 1, m = 1, step = 6, choice = :marker, delta = 1, admitted = 2, child = 0x0bbef0e20f00667d, ms = 207.05960000000002, bytes = 24462215, err = 0.0962173320396964, col = 7, switches = 0)
+(n = 1, m = 1, step = 7, choice = :marker, delta = 1, admitted = 3, child = 0x0bbef0e20f00667d, ms = 31.4908, bytes = 6490405, err = 0.09695552709573363, col = 7, switches = 0)
+(n = 1, m = 1, step = 8, choice = :marker, delta = 1, admitted = 4, child = 0x0bbef0e20f00667d, ms = 66.76360000000001, bytes = 6490533, err = 0.09769653718766591, col = 7, switches = 0)
+(n = 1, m = 1, step = 9, choice = :marker, delta = 1, admitted = 5, child = 0x0bbef0e20f00667d, ms = 30.915499999999998, bytes = 6489381, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 1, m = 1, step = 10, choice = :marker, delta = 1, admitted = 6, child = 0x0bbef0e20f00667d, ms = 30.7839, bytes = 6489381, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 1, m = 1, step = 11, choice = :marker, delta = 1, admitted = 7, child = 0x0bbef0e20f00667d, ms = 31.086699999999997, bytes = 6489461, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 1, m = 1, step = 12, choice = :marker, delta = 1, admitted = 8, child = 0x0bbef0e20f00667d, ms = 31.363500000000002, bytes = 6410389, err = 0.08156908735292134, col = 7, switches = 0)
+(n = 1, m = 1, step = 13, choice = :marker, delta = 1, admitted = 9, child = 0x0bbef0e20f00667d, ms = 31.2244, bytes = 6410405, err = 0.08218087430002541, col = 7, switches = 0)
+(n = 1, m = 1, step = 14, choice = :marker, delta = 1, admitted = 10, child = 0x0bbef0e20f00667d, ms = 30.4387, bytes = 6410437, err = 0.08279494288440858, col = 7, switches = 0)
+shared atlas admitted=10 delta=0
+templates=1 cells=162 admitted=10 atlas_delta=0 choice=marker scale=1.0
+(n = 1, m = 6, step = 0, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 6.0365, bytes = 4434756, err = 0.09548195210949117, col = 2, switches = 0)
+(n = 1, m = 6, step = 1, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 1.1981, bytes = 81968, err = 0.09548195210949117, col = 3, switches = 0)
+(n = 1, m = 6, step = 2, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 1.3831, bytes = 81968, err = 0.09548195210949117, col = 4, switches = 0)
+(n = 1, m = 6, step = 3, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 1.2381, bytes = 81968, err = 0.09548195210949117, col = 5, switches = 0)
+(n = 1, m = 6, step = 4, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 1.2505000000000002, bytes = 83616, err = 0.09548195210949117, col = 6, switches = 0)
+(n = 1, m = 6, step = 5, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 1.1579, bytes = 85264, err = 0.09548195210949117, col = 7, switches = 0)
+(n = 1, m = 6, step = 6, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 10.5694, bytes = 4891363, err = 0.0962173320396964, col = 7, switches = 0)
+(n = 1, m = 6, step = 7, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 5.2603, bytes = 4486350, err = 0.09695552709573363, col = 7, switches = 0)
+(n = 1, m = 6, step = 8, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 5.296, bytes = 4486286, err = 0.09769653718766591, col = 7, switches = 0)
+(n = 1, m = 6, step = 9, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 5.321000000000001, bytes = 4486574, err = 0.09844036222519748, col = 7, switches = 0)
+(n = 1, m = 6, step = 10, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 6.651800000000001, bytes = 4486126, err = 0.0991870021176986, col = 7, switches = 0)
+(n = 1, m = 6, step = 11, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 5.5721, bytes = 4486350, err = 0.09993645677418783, col = 7, switches = 0)
+(n = 1, m = 6, step = 12, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 5.330900000000001, bytes = 4486366, err = 0.08156908735292134, col = 7, switches = 0)
+(n = 1, m = 6, step = 13, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 5.0868, bytes = 4486270, err = 0.08218087430002541, col = 7, switches = 0)
+(n = 1, m = 6, step = 14, choice = :marker, delta = 0, admitted = 10, child = 0xe9f197334ad2e6cc, ms = 5.1573, bytes = 4486254, err = 0.08279494288440858, col = 7, switches = 0)
+Test Summary:            | Pass  Total   Time
+7.5 Template calibration |  140    140  13.1s
+2026-12-28T16:15:13.0030776+08:00 exit 0

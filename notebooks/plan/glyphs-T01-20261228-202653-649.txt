@@ -1,0 +1,4 @@
+2026-12-28T20:26:53.6537630+08:00 PID=38828 E:\Julia_project\MatrixMakie
+Test Summary:                                | Pass  Total  Time
+Built-in constructors, defaults and channels |   56     56  0.9s
+2026-12-28T20:27:13.2371357+08:00 exit 0

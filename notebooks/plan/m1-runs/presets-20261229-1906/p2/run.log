@@ -1,0 +1,196 @@
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-0e78-c05bde4086a6 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+labels(key) = ["25", "75", "125", "175"]
+labels(fixed) = ["25", "30", "35", "40", "45", "50", "55", "60", "65", "70", "75", "80", "85", "90", "95", "100"]
+labels(control) = ["25", "50", "75", "100"]
+Test Summary:                              | Pass  Total   Time
+M1 fixed values and prepared input domains |   11     11  15.1s
+Test Summary:                                   | Pass  Total  Time
+M1 recommended ticks, grouped and shared scales |    9      9  4.3s
+mode = :all
+visible(k) = ["25%", "30%", "35%", "40%", "45%", "50%", "55%", "60%", "65%", "70%", "75%", "80%", "85%", "90%", "95%", "100%"]
+mode = :ends
+visible(k) = ["25%", "100%"]
+mode = 3
+visible(k) = ["25%", "40%", "55%", "70%", "85%", "100%"]
+mode = :none
+visible(k) = String[]
+mode = 4
+visible(k) = ["25%", "45%", "65%", "85%"]
+mode = 1
+visible(k) = ["25%", "30%", "35%", "40%", "45%", "50%", "55%", "60%", "65%", "70%", "75%", "80%", "85%", "90%", "95%", "100%"]
+length(before[1]) = 5
+before[2:3] = (4, 3)
+length((snapshot(p))[1]) = 5
+(snapshot(p))[2:3] = (4, 3)
+Test Summary:                     | Pass  Total  Time
+M1 label selection and validation |   38     38  4.8s
+vp.(keys) = GeometryBasics.HyperRectangle{2, Int64}[GeometryBasics.HyperRectangle{2, Int64}([218, 406], [112, 32]), GeometryBasics.HyperRectangle{2, Int64}([348, 406], [112, 32]), GeometryBasics.HyperRectangle{2, Int64}([498, 406], [164, 32]), GeometryBasics.HyperRectangle{2, Int64}([680, 406], [155, 32]), GeometryBasics.HyperRectangle{2, Int64}([258, 94], [32, 175]), GeometryBasics.HyperRectangle{2, Int64}([388, 94], [32, 175]), GeometryBasics.HyperRectangle{2, Int64}([564, 125], [32, 112]), GeometryBasics.HyperRectangle{2, Int64}([741, 125], [32, 112])]
+Test Summary:                                   | Pass  Total   Time
+M1 horizontal and vertical labels on every side |   86     86  16.6s
+Warning: detected a stack overflow; program state may be corrupted, so further execution might be unreliable.
+
+M1 colorbar endpoint ownership and reverse mapping: Error During Test at E:\Julia_project\MatrixMakie\test\legend_presets.jl:223
+  Got exception outside of a @test
+  StackOverflowError:
+  Stacktrace:
+   ┌     [1] (::Observables.MapCallback)(value::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:444
+   ├     [2] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├     [3] setindex!
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123 [inlined]
+   ├     [4] (::MatrixMakie.var"#colorbar_endpoints!##6#colorbar_endpoints!##7"{Int64, Observables.Observable{Vector{String}}, GridLayoutBase.LayoutObservables{GridLayoutBase.GridLayout}})(boxes::Vector{GeometryBasics.HyperRectangle{3, Float64}}, pad::Float32, vertical::Bool, flip::Bool)
+   │       @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:210
+   ├     [5] (::Observables.OnAny)(value::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:428
+   ├     [6] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├     [7] (::ComputePipeline.var"#ComputeGraph##0#ComputeGraph##1"{ComputePipeline.ComputeGraph})(changeset::Set{Symbol})
+   │       @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:361
+   ├     [8] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├     [9] foreach(f::typeof(notify), itr::Vector{Observables.Observable})
+   │       @ Base .\abstractarray.jl:3212
+   ├    [10] #34
+   │       @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:511 [inlined]
+   ├    [11] lock(f::ComputePipeline.var"#34#35"{ComputePipeline.ComputeGraph, Symbol}, l::ReentrantLock)
+   │       @ Base .\lock.jl:335
+   ├    [12] setproperty!
+   │       @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:509 [inlined]
+   ├    [13] (::ComputePipeline.var"#add_input!##0#add_input!##1"{ComputePipeline.ComputeGraph, Symbol})(new_val::Vector{GeometryBasics.Point{2, Float32}})
+   │       @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:821
+   ├    [14] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├    [15] setindex!(observable::Observables.Observable, val::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+   ├    [16] (::Observables.MapCallback)(value::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:444
+   ├    [17] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├    [18] setindex!(observable::Observables.Observable, val::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+   ├    [19] update_computedbbox!(computedbbox::Observables.Observable{GeometryBasics.HyperRectangle{2, Float32}}, suggestedbbox::GeometryBasics.HyperRectangle{2, Float32}, alignment::Tuple{Float32, Float32}, reporteddimensions::GridLayoutBase.Dimensions, alignmode::GridLayoutBase.Inside, protrusions::GridLayoutBase.RectSides{Float32}, sizeattrs::Observables.Observable{Tuple{Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}, Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}}}, autosizeobservable::Observables.Observable{Tuple{Union{Nothing, Float32}, Union{Nothing, Float32}}})
+   │       @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\layoutobservables.jl:356
+   ├    [20] (::GridLayoutBase.var"#make_computedbbox!##0#make_computedbbox!##1"{Observables.Observable{GridLayoutBase.Dimensions}, Observables.Observable{Tuple{Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}, Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}}}, Observables.Observable{Tuple{Union{Nothing, Float32}, Union{Nothing, Float32}}}, Observables.Observable{Any}, Observables.Observable{GridLayoutBase.RectSides{Float32}}, Observables.Observable{GeometryBasics.HyperRectangle{2, Float32}}})(sbbox::GeometryBasics.HyperRectangle{2, Float32}, ali::Tuple{Float32, Float32})
+   │       @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\layoutobservables.jl:218
+   ├    [21] (::Observables.OnAny)(value::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:428
+   ├    [22] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├    [23] setindex!(observable::Observables.Observable, val::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+   ├    [24] align_to_bbox!(gl::GridLayoutBase.GridLayout, suggestedbbox::GeometryBasics.HyperRectangle{2, Float32})
+   │       @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:1102
+   ├    [25] (::GridLayoutBase.var"#15#16"{GridLayoutBase.GridLayout})(bbox::GeometryBasics.HyperRectangle{2, Float32})
+   │       @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:158
+   ├    [26] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├    [27] update!(gl::GridLayoutBase.GridLayout)
+   │       @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:193
+   ├    [28] update!
+   │       @ E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:1531 [inlined]
+   ├    [29] (::GridLayoutBase.var"#connect_layoutobservables!##0#connect_layoutobservables!##1"{GridLayoutBase.GridContent{GridLayoutBase.GridLayout}, Makie.Colorbar})(c::GridLayoutBase.Dimensions)
+   │       @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:261
+   ├    [30] notify
+   │       @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+   ├    [31] setindex!(observable::Observables.Observable, val::Any)
+   │       @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+   ╰──────── repeated 1307 times
+     [40518] (::Observables.MapCallback)(value::Any)
+           @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:444
+     [40519] notify
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [40520] setindex!
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123 [inlined]
+     [40521] (::MatrixMakie.var"#colorbar_endpoints!##6#colorbar_endpoints!##7"{Int64, Observables.Observable{Vector{String}}, GridLayoutBase.LayoutObservables{GridLayoutBase.GridLayout}})(boxes::Vector{GeometryBasics.HyperRectangle{3, Float64}}, pad::Float32, vertical::Bool, flip::Bool)
+           @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:210
+     [40522] (::Observables.OnAny)(value::Any)
+           @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:428
+     [40523] notify
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [40524] (::ComputePipeline.var"#ComputeGraph##0#ComputeGraph##1"{ComputePipeline.ComputeGraph})(changeset::Set{Symbol})
+           @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:361
+     [40525] notify
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [40526] foreach(f::typeof(notify), itr::Vector{Observables.Observable})
+           @ Base .\abstractarray.jl:3212
+     [40527] #34
+           @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:511 [inlined]
+     [40528] lock(f::ComputePipeline.var"#34#35"{ComputePipeline.ComputeGraph, Symbol}, l::ReentrantLock)
+           @ Base .\lock.jl:335
+     [40529] setproperty!
+           @ E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:509 [inlined]
+     [40530] (::ComputePipeline.var"#add_input!##0#add_input!##1"{ComputePipeline.ComputeGraph, Symbol})(new_val::Vector{GeometryBasics.Point{2, Float32}})
+           @ ComputePipeline E:\Julia\packages\packages\ComputePipeline\ObKcG\src\ComputePipeline.jl:821
+     [40531] notify
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [40532] setindex!(observable::Observables.Observable, val::Any)
+           @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+     [40533] (::Observables.MapCallback)(value::Any)
+           @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:444
+     [40534] notify
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [40535] setindex!(observable::Observables.Observable, val::Any)
+           @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+     [40536] update_computedbbox!(computedbbox::Observables.Observable{GeometryBasics.HyperRectangle{2, Float32}}, suggestedbbox::GeometryBasics.HyperRectangle{2, Float32}, alignment::Tuple{Float32, Float32}, reporteddimensions::GridLayoutBase.Dimensions, alignmode::GridLayoutBase.Inside, protrusions::GridLayoutBase.RectSides{Float32}, sizeattrs::Observables.Observable{Tuple{Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}, Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}}}, autosizeobservable::Observables.Observable{Tuple{Union{Nothing, Float32}, Union{Nothing, Float32}}})
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\layoutobservables.jl:356
+     [40537] (::GridLayoutBase.var"#make_computedbbox!##0#make_computedbbox!##1"{Observables.Observable{GridLayoutBase.Dimensions}, Observables.Observable{Tuple{Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}, Union{Nothing, Float32, GridLayoutBase.Auto, GridLayoutBase.Fixed, GridLayoutBase.Relative}}}, Observables.Observable{Tuple{Union{Nothing, Float32}, Union{Nothing, Float32}}}, Observables.Observable{Any}, Observables.Observable{GridLayoutBase.RectSides{Float32}}, Observables.Observable{GeometryBasics.HyperRectangle{2, Float32}}})(sbbox::GeometryBasics.HyperRectangle{2, Float32}, ali::Tuple{Float32, Float32})
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\layoutobservables.jl:218
+     [40538] (::Observables.OnAny)(value::Any)
+           @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:428
+     [40539] notify
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [40540] setindex!(observable::Observables.Observable, val::Any)
+           @ Observables E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:123
+     [40541] align_to_bbox!(gl::GridLayoutBase.GridLayout, suggestedbbox::GeometryBasics.HyperRectangle{2, Float32})
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:1102
+     [40542] (::GridLayoutBase.var"#15#16"{GridLayoutBase.GridLayout})(bbox::GeometryBasics.HyperRectangle{2, Float32})
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:158
+     [40543] notify
+           @ E:\Julia\packages\packages\Observables\kMHCW\src\Observables.jl:213 [inlined]
+     [40544] update!(gl::GridLayoutBase.GridLayout)
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:193
+     [40545] add_to_gridlayout!(g::GridLayoutBase.GridLayout, gc::GridLayoutBase.GridContent{GridLayoutBase.GridLayout})
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:293
+     [40546] add_content!(g::GridLayoutBase.GridLayout, content::Makie.Colorbar, rows::UnitRange{Int64}, cols::UnitRange{Int64}, side::GridLayoutBase.Inner)
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:1557
+     [40547] setindex!(g::GridLayoutBase.GridLayout, content::Makie.Colorbar, rows::UnitRange{Int64}, cols::UnitRange{Int64}, side::GridLayoutBase.Inner)
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:1451
+     [40548] setindex!(gp::GridLayoutBase.GridPosition, element::Makie.Colorbar)
+           @ GridLayoutBase E:\Julia\packages\packages\GridLayoutBase\K7sJt\src\gridlayout.jl:1590
+     [40549] _block(::Type{Makie.Colorbar}, ::GridLayoutBase.GridPosition; kwargs::@Kwargs{limits::Tuple{Float64, Float64}, vertical::Bool, ticks::Tuple{Vector{Float64}, Vector{String}}, colormap::Symbol, lowclip::Symbol, highclip::Symbol, label::String, ticklabelsvisible::Bool, flipaxis::Bool})
+           @ Makie E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:260
+     [40550] _block
+           @ E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:251 [inlined]
+     [40551] #_#1676
+           @ E:\Julia\packages\packages\Makie\XC3jV\src\makielayout\blocks.jl:242 [inlined]
+     [40552] matrixlegend(position::GridLayoutBase.GridPosition, p::Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}; source::Nothing, channel::Nothing, title::String, cellsize::Int64, group::Nothing, values::Nothing, labels::Nothing, label::Nothing, cells::Nothing, samples::Nothing, index::Nothing, fixed::Nothing, layout::Nothing, size::Nothing, nsamples::Int64, kwargs::@Kwargs{vertical::Bool, labelposition::Symbol, labelmode::Symbol})
+           @ MatrixMakie E:\Julia_project\MatrixMakie\src\legend.jl:286
+     [40553] matrixlegend
+           @ E:\Julia_project\MatrixMakie\src\legend.jl:222 [inlined]
+     [40554] #matrixlegend#279
+           @ E:\Julia_project\MatrixMakie\src\legend.jl:324 [inlined]
+     [40555] macro expansion
+           @ E:\Julia_project\MatrixMakie\test\legend_presets.jl:241 [inlined]
+     [40556] macro expansion
+           @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+     [40557] top-level scope
+           @ E:\Julia_project\MatrixMakie\test\legend_presets.jl:224
+     [40558] include(mod::Module, _path::String)
+           @ Base .\Base.jl:309
+     [40559] exec_options(opts::Base.JLOptions)
+           @ Base .\client.jl:344
+     [40560] _start()
+           @ Base .\client.jl:577
+Test Summary:                                      | Pass  Error  Total  Time
+M1 colorbar endpoint ownership and reverse mapping |   10      1     11  3.0s
+RNG of the outermost testset: Random.Xoshiro(0x3d188c444db9df9d, 0x74fbde1618be8b12, 0xbb0c52351245449d, 0x3cd4bac8f2fd521f, 0xed1add0e983d16bd)
+ERROR: LoadError: Some tests did not pass: 10 passed, 0 failed, 1 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\legend_presets.jl:1

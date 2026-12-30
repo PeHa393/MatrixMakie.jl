@@ -1,0 +1,14 @@
+2026-12-28T16:21:52.9569227+08:00 pid=29540 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. --compiled-modules=existing test/phase7.jl
+Test Summary:                                    | Pass  Total  Time
+7.3a Visible intervals versus exhaustive overlap | 4312   4312  1.9s
+Test Summary:                            | Pass  Total   Time
+7.2a Nonzero candidates in display order |   78     78  14.6s
+Test Summary:                          | Pass  Total  Time
+7.2b Sparse global and grouped extrema |  152    152  5.2s
+Test Summary:                                                | Pass  Total  Time
+7.2c Storage changes, independent bindings and empty domains |   27     27  8.5s
+b (rows = 1:5, cols = 3:7, slots = 0, candidates = 25, calls = 10, hits = 15, resident = 35)
+a (rows = 1:5, cols = 1:5, slots = 0, candidates = 25, calls = 0, hits = 25, resident = 35)
+Test Summary:                                  | Pass  Total   Time
+7.3b Cold pan, cache invalidation and fallback |   24     24  11.8s
+2026-12-28T16:22:43.5190574+08:00 exit 0

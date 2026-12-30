@@ -1,0 +1,18 @@
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-7902-4d6c8e2e6d79 is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                          | Pass  Total   Time
+M1 independent inputs and old dispatch |   34     34  15.2s
+Test Summary:                          | Pass  Total  Time
+M1 column placement and logical pixels |   10     10  6.8s
+Test Summary:     | Pass  Total  Time
+M1 custom layouts |   48     48  4.5s
+Test Summary:                           | Pass  Total  Time
+M1 declarations, ownership and rollback |   30     30  4.8s
+Test Summary:                              | Pass  Total  Time
+M1 layout refresh, real cells and teardown |   28     28  4.0s

@@ -1,0 +1,6 @@
+/build/
+/node_modules/
+/Manifest*.toml
+/src/generated/
+/src/en/generated/
+/src/public/logo.png

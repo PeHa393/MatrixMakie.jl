@@ -1,0 +1,267 @@
+@font-face {
+  font-family: 'Allo';
+  src: url('./fonts/AlloVariable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Keep Latin text in Allo/Inter even when the full Sarasa font is installed. */
+@font-face {
+  font-family: 'Sarasa Gothic SC';
+  src: local('Sarasa Gothic SC'), url('./fonts/SarasaGothicSC-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3000-303F, U+3400-9FFF, U+FF01-FF60, U+FFE0-FFEE, U+20000-323AF;
+}
+
+@font-face {
+  font-family: 'Sarasa Gothic SC';
+  src: local('Sarasa Gothic SC Bold'), url('./fonts/SarasaGothicSC-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+3000-303F, U+3400-9FFF, U+FF01-FF60, U+FFE0-FFEE, U+20000-323AF;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-Italic.woff2') format('woff2');
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrainsMono NFM';
+  src: url('./fonts/JetBrainsMonoNerdFontMono-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  --font-zh: 'Sarasa Gothic SC', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC';
+  --vp-font-family-base: 'Allo', 'Inter', var(--font-zh), system-ui, sans-serif;
+  --vp-font-family-mono: 'Space Mono', 'JetBrainsMono NFM', var(--font-zh), monospace;
+  --vp-c-brand-1: #c92e63;
+  --vp-c-brand-2: #494fca;
+  --vp-c-brand-3: #595fe7;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(115deg, #2788bc 7%, #84599d 34%, #dc3366 58%, #ed7042 81%, #e4b329);
+}
+.dark {
+  --vp-c-brand-1: #ff94b5;
+  --vp-home-hero-name-background: linear-gradient(115deg, #62c6ff, #c097ef 35%, #ff709b 60%, #ffce5c);
+}
+
+.VPHome .image-bg { display: none; }
+.VPHome .VPHero.has-image { padding-bottom: 96px; }
+.VPHome .VPHero .image-src {
+  height: clamp(104px, 14vw, 144px);
+  filter: drop-shadow(0 5px 6px rgb(23 32 53 / 20%));
+}
+@media (min-width: 960px) {
+  .VPHome .VPHero .image-container { transform: translateX(-24px); }
+}
+@media (min-width: 640px) and (max-width: 959px) {
+  .VPHome .VPHero .container { flex-direction: row-reverse; }
+  .VPHome .VPHero .main { flex: 0 0 64%; }
+  .VPHome .VPHero .image { flex: 1; margin: 0; }
+  .VPHome .VPHero .image-container { width: 100%; height: 100%; }
+}
+@media (max-width: 959px) {
+  .VPHome .VPHero.has-image .container { text-align: left; }
+  .VPHome .VPHero.has-image :is(.name, .tagline) { margin: 0; }
+  .VPHome .VPHero .actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 320px;
+  }
+  .VPHome .VPHero .VPButton.medium { width: 100%; padding: 0 8px; }
+}
+
+/* Keep the language menu in the top bar on smaller screens too. */
+.VPNavBar .VPNavBarTranslations { display: flex; align-items: center; }
+.VPNavBarExtra .translations { display: none; }
+@media (min-width: 768px) and (max-width: 959px) {
+  .VPNavBar :is(.VPNavBarMenu, .VPNavBarExtra) { display: none; }
+  .VPNavBar .VPNavBarHamburger { display: flex; }
+  .VPNav .VPNavScreen { display: block; }
+}
+@media (min-width: 960px) and (max-width: 1119px) {
+  .VPNavBar .VPNavBarSearch { padding-left: 12px; }
+  .VPNavBar .DocSearch-Button :is(.DocSearch-Button-Placeholder, .DocSearch-Button-Keys) { display: none; }
+  .VPNavBar .DocSearch-Button .DocSearch-Search-Icon { margin-right: 0; }
+  .VPNavBar .VPNavBarMenuLink, .VPNavBar .VPNavBarMenuGroup > .button { padding: 0 7px; }
+}
+@media (max-width: 374px) {
+  .VPNavBar .content-body { column-gap: 0; }
+  .VPNavBar .menu + .translations::before { display: none; }
+  .VPNavBar .translations .button { padding: 0 6px; }
+}
+
+.VPSidebar { scroll-padding-block: var(--vp-nav-height) 24px; }
+.vp-doc img { border-radius: 8px; }
+.start-plots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 20px;
+  text-align: center;
+}
+.start-plots img { margin-bottom: 8px; }
+.glyph-plots img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; }
+.legend-detail { overflow-x: auto; }
+.legend-detail img { min-width: 600px; }
+.legend-detail figcaption { display: none; }
+@media (max-width: 655px) {
+  .legend-detail figcaption {
+    display: block;
+    position: sticky;
+    left: 0;
+    color: var(--vp-c-text-2);
+    font-size: 14px;
+  }
+}
+.home-example {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.06fr;
+  gap: 24px 3%;
+  margin-bottom: 90px;
+}
+.home-intro {
+  display: grid;
+  gap: 16px;
+}
+.home-intro section {
+  display: grid;
+  align-content: center;
+  padding: 18px 24px;
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+.vp-doc .home-example h2 {
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  font-size: 21px;
+}
+.vp-doc .home-example p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 26px;
+  color: var(--vp-c-text-2);
+}
+.install-option {
+  position: relative;
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+}
+.install-option + .install-option { margin-top: 8px; }
+.vp-doc .install-option summary {
+  margin: 0;
+  padding: 9px 70px 9px 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.install-option summary::marker { color: var(--vp-c-text-2); }
+.install-option small { margin-left: 6px; font-weight: 400; color: var(--vp-c-text-2); }
+.install-option > a { position: absolute; top: 9px; right: 12px; font-size: 14px; }
+.vp-doc .install-option div[class*='language-'] { margin: 0; background: transparent; }
+.vp-doc .install-option pre.vp-code { padding: 6px 52px 10px 12px; }
+.vp-doc .install-option pre code {
+  width: 100%;
+  padding: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.vp-doc .install-option button.copy { top: 4px; right: 6px; opacity: 1; }
+.install-option .lang { display: none; }
+.home-install:lang(zh) { --vp-code-copy-copied-text-content: '已复制'; }
+.vp-doc .home-example > a {
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+}
+.home-example img { width: 100%; height: auto; }
+.home-example > a span { display: block; margin-top: 8px; }
+@media (min-width: 1120px) {
+  /* Let the cards set the row height, with the caption below the plot. */
+  .home-example img {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%;
+    width: auto;
+    max-width: calc(100% + 56px);
+    object-fit: contain;
+  }
+  .home-example > a span { position: absolute; top: 100%; width: 100%; }
+}
+.home-example > a span::after { content: ' →'; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 24px;
+}
+.vp-doc .gallery > a {
+  display: flex;
+  flex-direction: column;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+}
+.gallery span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 0 6px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.gallery small {
+  flex: 1;
+  padding: 4px 6px 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: white;
+}
+.gallery span::after { content: '→'; color: var(--vp-c-brand-1); }
+.vp-doc .gallery > a:is(:hover, :focus-visible) { color: var(--vp-c-brand-1); }
+@media (max-width: 1119px) {
+  .home-example { grid-template-columns: minmax(0, 1fr); }
+  .home-example > a { width: min(100%, 440px); justify-self: center; }
+}
+@media (max-width: 959px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 639px) {
+  .install-option small { display: block; margin-left: 0; }
+  .VPHome .VPHero.has-image { padding-bottom: 72px; }
+  .gallery { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,49 @@
+2026-12-28T16:32:32.5109837+08:00 python -B test/phase6s_vectors.py
+b1 curved fill/stroke SVG 121 0 PDF 121 0 images 0
+b1-wide curved fill/stroke SVG 121 0 PDF 121 0 images 0
+b7 curved fill/stroke SVG 126 126 PDF 126 126 images 0
+b7-legend60 curved fill/stroke SVG 126 126 PDF 126 126 images 0
+fill curved fill/stroke SVG 2 0 PDF 2 0 images 0
+arc curved fill/stroke SVG 0 1 PDF 0 1 images 0
+path-override curved fill/stroke SVG 0 2 PDF 0 2 images 0
+polygon-vs-arc curved fill/stroke SVG 0 1 PDF 0 1 images 0
+roundtrip-before curved fill/stroke SVG 3 3 PDF 3 3 images 0
+roundtrip-updated curved fill/stroke SVG 3 3 PDF 3 3 images 0
+cross-cell curved fill/stroke SVG 0 1 PDF 0 1 images 0
+overlap curved fill/stroke SVG 1 1 PDF 1 1 images 0
+phase6s-arc-14316989144700.pdf drawings unchanged
+phase6s-arc-17309389903400.pdf drawings unchanged
+phase6s-b1-14308786342900.pdf drawings unchanged
+phase6s-b1-17300130414900.pdf drawings unchanged
+phase6s-b1-wide-14309264635900.pdf drawings unchanged
+phase6s-b1-wide-17300632542500.pdf drawings unchanged
+phase6s-b7-14313788626300.pdf drawings unchanged
+phase6s-b7-17305861282500.pdf drawings unchanged
+phase6s-b7-legend60-14314692908300.pdf drawings unchanged
+phase6s-b7-legend60-17306953245500.pdf drawings unchanged
+phase6s-cross-cell-15921779194200.pdf drawings unchanged
+phase6s-cross-cell-15922020955500.pdf drawings unchanged
+phase6s-cross-cell-17131015920000.pdf drawings unchanged
+phase6s-cross-cell-17131297407100.pdf drawings unchanged
+phase6s-fill-14316634407000.pdf drawings unchanged
+phase6s-fill-17308983039400.pdf drawings unchanged
+phase6s-overlap-15921945071200.pdf drawings unchanged
+phase6s-overlap-15922034290500.pdf drawings unchanged
+phase6s-overlap-17131215620300.pdf drawings unchanged
+phase6s-overlap-17131313902400.pdf drawings unchanged
+phase6s-path-override-14172374135000.pdf drawings unchanged
+phase6s-path-override-14316510021600.pdf drawings unchanged
+phase6s-path-override-17146528739200.pdf drawings unchanged
+phase6s-path-override-17308850169600.pdf drawings unchanged
+phase6s-polygon-vs-arc-14316111884300.pdf drawings unchanged
+phase6s-polygon-vs-arc-17308318572800.pdf drawings unchanged
+phase6s-roundtrip-before-14147399666400.pdf drawings unchanged
+phase6s-roundtrip-before-15918706614400.pdf drawings unchanged
+phase6s-roundtrip-before-17127116028500.pdf drawings unchanged
+phase6s-roundtrip-updated-14147987965400.pdf drawings unchanged
+phase6s-roundtrip-updated-15919292748800.pdf drawings unchanged
+phase6s-roundtrip-updated-17127992193000.pdf drawings unchanged
+b2 rectangles 121 changed 10434 of 2595392 max channel 7 away from edges 0
+c2-wide rectangles 121 changed 6768 of 1601280 max channel 8 away from edges 0
+c2-tall rectangles 121 changed 4870 of 1846720 max channel 7 away from edges 0
+2026-12-28T16:32:35.1628916+08:00 exit 0

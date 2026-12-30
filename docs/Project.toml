@@ -1,0 +1,15 @@
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+DocumenterVitepress = "4710194d-e776-4893-9690-8d956a29c365"
+Literate = "98b081ad-f1c9-55d3-8b20-4c87d4299306"
+MatrixMakie = "a4e66856-0b46-48f6-9c9c-aae01ce4e96a"
+
+[sources]
+MatrixMakie = {path = ".."}
+
+[compat]
+Documenter = "1"
+DocumenterVitepress = "0.3"
+Literate = "2"
+julia = "1.13"

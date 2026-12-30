@@ -1,0 +1,31 @@
+Source and attribution
+Taiwan Wild Bird Federation, Lin MM, Chen WJ, Lin DL, Ko CJ, Lin RS, Ding TS (2018).
+Taiwan Wild Bird Federation Bird Records Database. v1.6.
+Taiwan Endemic Species Research Institute. Dataset/Samplingevent.
+https://ipt.taibif.tw/resource?r=cwbfbrd&v=1.6
+Publisher and rights holder: Taiwan Biodiversity Research Institute.
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Archive: https://ipt.taibif.tw/archive.do?r=cwbfbrd&v=1.6
+SHA-256: d6538ce8197f025067b4f822c908f8652a6988b765bb14a9105275c8635f9a07
+
+The three TSV tables and tutorial figures are derived from the original survey files.
+To regenerate the tables from the extracted v1.6 archive, run from the repository root
+julia --project=. examples/data/birds/prepare.jl path/to/extracted_archive
+
+Changes made
+- Only 2005–2007 events marked “All observations reported” are retained.
+- sites.tsv groups by calendar year and reported locality label after trimming
+  whitespace, trailing commas and trailing NULL. The labels are not unique
+  station identifiers. The four totals count complete checklists per season.
+- species.tsv groups source rows marked "species" by scientificName as published.
+  The label uses the first word of each vernacular name. Conflicting labels are
+  combined with /. No taxonomic corrections were applied.
+- counts.tsv counts each species at most once per eventID. The i and j keys
+  reference species.tsv and sites.tsv. Only nonzero annual entries are listed.
+- Spring, summer, autumn and winter cover Mar–May, Jun–Aug, Sep–Nov and
+  Jan–Feb plus Dec of the same calendar year, respectively.
+- The detail plot selects seven 2006 labels with at least six checklists in
+  every season. Petal area represents the fraction of complete checklists for
+  that locality and season that report the given species. No records does not
+  establish absence. A season without checklists has no reporting rate.

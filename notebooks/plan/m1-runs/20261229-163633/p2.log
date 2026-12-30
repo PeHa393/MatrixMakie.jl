@@ -1,0 +1,38 @@
+julia --check-bounds=yes --project=. test/legend_layouts.jl
+┌ Warning: Module MatrixMakie with build ID ffffffff-ffff-ffff-325b-1a4ef6f0ea1b is missing from the cache.
+│ This may mean MatrixMakie [a4e66856-0b46-48f6-9c9c-aae01ce4e96a] does not support precompilation but is imported by a module that does.
+└ @ Base loading.jl:2814
+
+  1 dependency had output during precompilation:
+┌ MatrixMakieCairoExt
+│  [Output was shown above]
+└  
+Test Summary:                          | Pass  Total   Time
+M1 independent inputs and old dispatch |   33     33  15.3s
+┌ Warning: Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}} is not supported by cairo right now
+└ @ CairoMakie E:\Julia\packages\packages\CairoMakie\CYmAe\src\plot-primitives.jl:196
+┌ Warning: Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}} is not supported by cairo right now
+└ @ CairoMakie E:\Julia\packages\packages\CairoMakie\CYmAe\src\plot-primitives.jl:196
+┌ Warning: Makie.Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}} is not supported by cairo right now
+└ @ CairoMakie E:\Julia\packages\packages\CairoMakie\CYmAe\src\plot-primitives.jl:196
+Test Summary:                          | Pass  Total  Time
+M1 column placement and logical pixels |   10     10  7.2s
+
+M1 custom layouts: Test Failed at E:\Julia_project\MatrixMakie\test\legend_layouts.jl:134
+  Expression: last.(seen) == [(angle = θ, color = "#075672") for θ = directions]
+   Evaluated: [(color = "#075672", angle = 1.5707963267948966), (color = "#075672", angle = 0.0), (color = "#075672", angle = -1.5707963267948966), (color = "#075672", angle = 3.141592653589793)] == [(angle = 1.5707963267948966, color = "#075672"), (angle = 0.0, color = "#075672"), (angle = -1.5707963267948966, color = "#075672"), (angle = 3.141592653589793, color = "#075672")]
+  Stacktrace:
+   [1] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\legend_layouts.jl:114
+   [2] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\legend_layouts.jl:134 [inlined]
+   [4] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+Test Summary:     | Pass  Fail  Total  Time
+M1 custom layouts |   42     1     43  5.9s
+RNG of the outermost testset: Random.Xoshiro(0xf49ca14cb69e20d8, 0x378a262ab60dfdbc, 0x86e881bf9aa30bce, 0x3bfe26978e563314, 0xe1b8aaafc252ba9e)
+ERROR: LoadError: Some tests did not pass: 42 passed, 1 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\legend_layouts.jl:1
+EXIT=1

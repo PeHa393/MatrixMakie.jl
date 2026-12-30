@@ -1,0 +1,61 @@
+2026-12-28T15:56:38.2006031+08:00 pid=21584 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. --check-bounds=yes test/runtests.jl
+ERROR: LoadError: IOError: open("E:\\Julia\\packages\\compiled\\v1.13\\MatrixMakie\\Xy1gr_5CaMA.ji.pidfile", 1282, 292): permission denied (EACCES)
+Stacktrace:
+  [1] _uv_error(prefix::String, c::Int32)
+    @ Base .\libuv.jl:114
+  [2] uv_error
+    @ .\libuv.jl:113 [inlined]
+  [3] open(path::String, flags::UInt16, mode::UInt16)
+    @ Base.Filesystem .\filesystem.jl:190
+  [4] tryopen_exclusive(path::String, mode::UInt16)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:219
+  [5] open_exclusive(path::String; mode::UInt16, poll_interval::Int64, wait::Bool, stale_age::Int64, refresh::Float64)
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:246
+  [6] open_exclusive
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:239 [inlined]
+  [7] mkpidlock(at::String, pid::Int32; stale_age::Int64, refresh::Float64, kwopts::@Kwargs{wait::Bool})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:70
+  [8] mkpidlock
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:65 [inlined]
+  [9] mkpidlock(f::Base.var"#__require_prelocked##0#__require_prelocked##1"{Base.PkgId, String, Dict{String, Int64}, Base.RefValue{Bool}}, at::String, pid::Int32; kwopts::@Kwargs{stale_age::Int64, wait::Bool})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:95
+ [10] #mkpidlock#7
+    @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:92 [inlined]
+ [11] trymkpidlock(::Function, ::Vararg{Any}; kwargs::@Kwargs{stale_age::Int64})
+    @ FileWatching.Pidfile E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\FileWatching\src\pidfile.jl:118
+ [12] #invokelatest_gr#232
+    @ .\reflection.jl:1350 [inlined]
+ [13] invokelatest_gr
+    @ .\reflection.jl:1342 [inlined]
+ [14] maybe_cachefile_lock(f::Base.var"#__require_prelocked##0#__require_prelocked##1"{Base.PkgId, String, Dict{String, Int64}, Base.RefValue{Bool}}, pkg::Base.PkgId, srcpath::String; stale_age::Int64)
+    @ Base .\loading.jl:4112
+ [15] maybe_cachefile_lock
+    @ .\loading.jl:4109 [inlined]
+ [16] __require_prelocked(pkg::Base.PkgId, env::String)
+    @ Base .\loading.jl:2832
+ [17] _require_prelocked(uuidkey::Base.PkgId, env::String)
+    @ Base .\loading.jl:2660
+ [18] macro expansion
+    @ .\loading.jl:2578 [inlined]
+ [19] macro expansion
+    @ .\lock.jl:376 [inlined]
+ [20] __require(into::Module, mod::Symbol)
+    @ Base .\loading.jl:2542
+ [21] require
+    @ .\loading.jl:2518 [inlined]
+ [22] eval_import_path
+    @ .\module.jl:40 [inlined]
+ [23] eval_import_path_all(at::Module, path::Expr, keyword::String)
+    @ Base .\module.jl:64
+ [24] _eval_using(to::Module, path::Expr)
+    @ Base .\module.jl:141
+ [25] top-level scope
+    @ E:\Julia_project\MatrixMakie\test\runtests.jl:1
+ [26] include(mod::Module, _path::String)
+    @ Base .\Base.jl:309
+ [27] exec_options(opts::Base.JLOptions)
+    @ Base .\client.jl:344
+ [28] _start()
+    @ Base .\client.jl:577
+in expression starting at E:\Julia_project\MatrixMakie\test\runtests.jl:1
+2026-12-28T15:56:39.3796104+08:00 exit 1

@@ -1,0 +1,51 @@
+2026-12-28T16:13:47.7642600+08:00 pid=14044 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_cost.jl measure
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 15081279488
+E:\Julia_project\MatrixMakie\notebooks\plan\phase7-e8-16641505083900.csv
+GL_RENDERER NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
+GL_VENDOR NVIDIA Corporation
+GL_VERSION 3.3.0 NVIDIA 610.62
+K=5 area=GeometryBasics.HyperRectangle{2, Int64}([125, 92], [1000, 500]) GL=1.0 free=14985052160 peak RSS=1096048640
+GL_RENDERER NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
+GL_VENDOR NVIDIA Corporation
+GL_VERSION 3.3.0 NVIDIA 610.62
+K=20 area=GeometryBasics.HyperRectangle{2, Int64}([125, 92], [1000, 500]) GL=1.0 free=15349325824 peak RSS=1118662656
+GL_RENDERER NVIDIA GeForce RTX 5080 Laptop GPU/PCIe/SSE2
+GL_VENDOR NVIDIA Corporation
+GL_VERSION 3.3.0 NVIDIA 610.62
+K=80 area=GeometryBasics.HyperRectangle{2, Int64}([125, 92], [1000, 500]) GL=1.0 free=15262216192 peak RSS=1222193152
+(5, :build) first_ms=5116.0668 median_ms=26.788200000000003 median_bytes=17476318
+(5, :replace) first_ms=701.9542 median_ms=4.911 median_bytes=5743774
+(5, :notify) first_ms=59.19 median_ms=4.5014 median_bytes=5744702
+(20, :build) first_ms=37.4522 median_ms=37.4834 median_bytes=46975573
+(20, :replace) first_ms=18.2277 median_ms=12.3456 median_bytes=18930090
+(20, :notify) first_ms=37.4662 median_ms=12.271 median_bytes=18930970
+(80, :build) first_ms=253.75920000000002 median_ms=140.78879999999998 median_bytes=165561436
+(80, :replace) first_ms=227.4851 median_ms=47.9041 median_bytes=71751110
+(80, :notify) first_ms=217.3706 median_ms=49.1028 median_bytes=71752086
+(80, :mid) first_ms=296.3202 median_ms=14.5852 median_bytes=17211007
+(80, :a) first_ms=13.4558 median_ms=4.42 median_bytes=907396
+(80, :pick_a) first_ms=88.8858 median_ms=0.2453 median_bytes=2320
+(80, :b) first_ms=3.4108 median_ms=2.7752 median_bytes=416097
+(80, :pick_b) first_ms=0.5524 median_ms=0.20029999999999998 median_bytes=2448
+(80, :empty) first_ms=2.7762 median_ms=2.4708 median_bytes=301616
+(80, :pick_empty) first_ms=28.082900000000002 median_ms=0.20049999999999998 median_bytes=672
+(80, :return_a) first_ms=4.591900000000001 median_ms=2.1953 median_bytes=302017
+(80, :pick_return_a) first_ms=0.2496 median_ms=0.1815 median_bytes=2320
+(80, :reset) first_ms=64.5107 median_ms=88.8012 median_bytes=103890223
+(80, :resize) first_ms=47.2515 median_ms=41.374 median_bytes=42832287
+(80, :palette) first_ms=32.8459 median_ms=5.5794 median_bytes=5783953
+(80, :readback) first_ms=1.4303000000000001 median_ms=1.2653 median_bytes=3056
+(80, :export_png) first_ms=3856.2925 median_ms=174.2259 median_bytes=20402117
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-e8-storage.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase7-e8-viewport.png
+Test Summary:  | Pass  Total   Time
+7.4 E8 samples |    3      3  28.9s
+2026-12-28T16:14:23.5355493+08:00 exit 0

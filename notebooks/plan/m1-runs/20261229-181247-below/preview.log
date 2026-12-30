@@ -1,0 +1,20 @@
+
+> docs:dev
+> vitepress dev build/.documenter --host 127.0.0.1 --port 5173 --strictPort
+
+
+  vitepress v1.6.4
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h to show help
+20:21:43 [vitepress] build\.documenter\.vitepress\theme\index.ts deleted, restarting server...
+
+20:21:43 [vitepress] hmr update /.vitepress/theme/docstrings.css
+20:21:43 [vitepress] page reload .vitepress/theme/index.ts
+
+  vitepress v1.6.4
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h to show help
+20:25:49 [vitepress] build\.documenter\.vitepress\theme\index.ts created, restarting server...
+

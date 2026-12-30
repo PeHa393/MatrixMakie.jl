@@ -1,0 +1,29 @@
+2026-12-28T16:53:56.3414387+08:00 pid=32656 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_probe.jl
+SparseMatrixCSC{Int64, Int64} all domain=(0, 10) observations=6 zeros=3
+SparseMatrixCSC{Int64, Int64} stored domain=(0, 10) observations=4 zeros=1
+SparseMatrixCSC{Int64, Int64} nonzero domain=(2, 10) observations=3 zeros=0
+SparseMatrixCSC{Int64, Int64} all domain=(0, 10) observations=6 zeros=3
+SparseMatrixCSC{Int64, Int64} stored domain=(2, 10) observations=3 zeros=0
+SparseMatrixCSC{Int64, Int64} nonzero domain=(2, 10) observations=3 zeros=0
+Matrix{Int64} all domain=(0, 10) observations=6 zeros=3
+Matrix{Int64} stored domain=(0, 10) observations=6 zeros=3
+Matrix{Int64} nonzero domain=(2, 10) observations=3 zeros=0
+Test Summary:           | Pass  Total  Time
+7.1 CSC scope reference |   22     22  2.3s
+(eager = true, revision = 1, x = 1:5, preparations = 1, masks = 121, calls = 121, commands = 25, resident = 121)
+(eager = true, revision = 1, x = 3:7, preparations = 0, masks = 0, calls = 0, commands = 25, resident = 121)
+(eager = true, revision = 1, x = 1:5, preparations = 0, masks = 0, calls = 0, commands = 25, resident = 121)
+(eager = true, revision = 2, x = 1:5, preparations = 1, masks = 121, calls = 121, commands = 25, resident = 121)
+(eager = true, revision = 2, x = 3:7, preparations = 0, masks = 0, calls = 0, commands = 25, resident = 121)
+(eager = true, revision = 2, x = 1:5, preparations = 0, masks = 0, calls = 0, commands = 25, resident = 121)
+(eager = false, revision = 1, x = 1:5, preparations = 1, masks = 25, calls = 25, commands = 25, resident = 25)
+(eager = false, revision = 1, x = 3:7, preparations = 0, masks = 10, calls = 10, commands = 25, resident = 35)
+(eager = false, revision = 1, x = 1:5, preparations = 0, masks = 0, calls = 0, commands = 25, resident = 35)
+(eager = false, revision = 2, x = 1:5, preparations = 1, masks = 25, calls = 25, commands = 25, resident = 25)
+(eager = false, revision = 2, x = 3:7, preparations = 0, masks = 10, calls = 10, commands = 25, resident = 35)
+(eager = false, revision = 2, x = 1:5, preparations = 0, masks = 0, calls = 0, commands = 25, resident = 35)
+(left = 0.0, source_visible = true, apex = 220.0, commands = 1)
+(left = 1.05, source_visible = false, apex = 9.999999999999986, commands = 1)
+Test Summary:                 | Pass  Total  Time
+7.1 Q18 schedule and coverage |   28     28  0.6s
+2026-12-28T16:54:06.3106325+08:00 exit 0

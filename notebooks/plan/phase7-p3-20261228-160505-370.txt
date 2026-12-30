@@ -1,0 +1,10 @@
+2026-12-28T16:05:05.3719932+08:00 pid=34412 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7.jl
+Test Summary:                                    | Pass  Total  Time
+7.3a Visible intervals versus exhaustive overlap | 4304   4304  1.7s
+Test Summary:                            | Pass  Total   Time
+7.2a Nonzero candidates in display order |   70     70  10.8s
+Test Summary:                          | Pass  Total  Time
+7.2b Sparse global and grouped extrema |  152    152  4.0s
+Test Summary:                                                | Pass  Total  Time
+7.2c Storage changes, independent bindings and empty domains |   26     26  6.9s
+2026-12-28T16:05:44.5363900+08:00 exit 0

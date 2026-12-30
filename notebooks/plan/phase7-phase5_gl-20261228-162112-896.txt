@@ -1,0 +1,153 @@
+2026-12-28T16:21:12.8968582+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase5_gl.jl
+VERSION = v"1.13.5"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(Makie) = v"0.24.17"
+screen.px_per_unit[] = 1.5f0
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([16, 16], [588, 448])
+(1, 4) [114.0000029206276, 374.4000053405762] Scatter{Tuple{Vector{Point{2, Float32}}}} 1
+(5, 1) [506.00001460313797, 105.60000133514404] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} 3
+(1.5, 3) [163.0000043809414, 284.80000400543213] LineSegments{Tuple{Vector{Point{2, Float32}}}} 2
+(3.5, 3) [359.0000102221966, 284.80000400543213] LineSegments{Tuple{Vector{Point{2, Float32}}}} 4
+(2.85, 4) [295.2999989777801, 374.4000053405762] Makie.Text{Tuple{Vector{Point{2, Float32}}}} 1
+(3.15, 4) [324.7000185459855, 374.4000053405762] Makie.Text{Tuple{Vector{Point{2, Float32}}}} 2
+(5, 4) [506.00001460313797, 374.4000053405762] Makie.Text{Tuple{Vector{Point{2, Float32}}}} 3
+(0.5, 0.5) [65.0000014603138, 60.80000066757202] Heatmap{Tuple{Vector{Float64}, Vector{Float64}, Matrix{Float32}}} 1
+(0.5, 1.5) [65.0000014603138, 150.40000200271606] Heatmap{Tuple{Vector{Float64}, Vector{Float64}, Matrix{Float32}}} 4
+(1.5, 0.5) [163.0000043809414, 60.80000066757202] Heatmap{Tuple{Vector{Float64}, Vector{Float64}, Matrix{Float32}}} 2
+(1.5, 1.5) [163.0000043809414, 150.40000200271606] Heatmap{Tuple{Vector{Float64}, Vector{Float64}, Matrix{Float32}}} 5
+(2.5, 0.5) [261.000007301569, 60.80000066757202] Heatmap{Tuple{Vector{Float64}, Vector{Float64}, Matrix{Float32}}} 3
+(2.5, 1.5) [261.000007301569, 150.40000200271606] Heatmap{Tuple{Vector{Float64}, Vector{Float64}, Matrix{Float32}}} 6
+Test Summary:  | Pass  Total  Time
+5.4a native GL |   13     13  6.9s
+Test Summary:                       | Pass  Total   Time
+5.4b Native tiles and current masks |  107    107  10.0s
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-overlap.png
+Test Summary:                                      | Pass  Total  Time
+5.4b Cross-cell picks, occlusion and batch changes |   20     20  7.9s
+Test Summary:                 | Pass  Total  Time
+5.4b E7 on the full C4 layout |  971    971  1.6s
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e2-070.png
+E2 070 12 [172.0000021457672, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 1 -0.85
+E2 070 23 [220.0000035762787, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 2 -0.85
+E2 070 24 [220.0000035762787, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 3 0.9
+E2 070 34 [268.00000500679016, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 4 -0.78
+E2 070 35 [268.00000500679016, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 5 0.83
+E2 070 36 [268.00000500679016, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 6 0.79
+E2 070 46 [316.00000643730164, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 7 -0.7
+E2 070 47 [316.00000643730164, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 8 -0.71
+E2 070 56 [364.0000078678131, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 9 -0.87
+E2 070 57 [364.0000078678131, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 10 0.78
+E2 070 58 [364.0000078678131, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 11 0.89
+E2 070 60 [364.0000078678131, 359.0000092983246] star Scatter{Tuple{Vector{Point{2, Float64}}}} 12 -0.71
+E2 070 70 [412.0000092983246, 407.00001072883606] star Scatter{Tuple{Vector{Point{2, Float64}}}} 13 -0.71
+E2 070 79 [460.00001072883606, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 14 -0.81
+E2 070 80 [460.00001072883606, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 15 -0.71
+E2 070 81 [460.00001072883606, 407.00001072883606] star Scatter{Tuple{Vector{Point{2, Float64}}}} 16 -0.72
+E2 070 84 [460.00001072883606, 263.00000643730164] star Scatter{Tuple{Vector{Point{2, Float64}}}} 17 0.74
+E2 070 93 [508.00001215934753, 359.0000092983246] star Scatter{Tuple{Vector{Point{2, Float64}}}} 18 0.71
+E2 070 104 [556.000013589859, 359.0000092983246] star Scatter{Tuple{Vector{Point{2, Float64}}}} 19 0.7
+E2 070 108 [556.000013589859, 167.0000035762787] star Scatter{Tuple{Vector{Point{2, Float64}}}} 20 0.79
+E2 070 114 [604.0000150203705, 407.00001072883606] star Scatter{Tuple{Vector{Point{2, Float64}}}} 21 0.75
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e2-080.png
+E2 080 12 [172.0000021457672, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 1 -0.85
+E2 080 23 [220.0000035762787, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 2 -0.85
+E2 080 24 [220.0000035762787, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 3 0.9
+E2 080 34 [268.00000500679016, 551.0000150203705] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 34 -0.78
+E2 080 35 [268.00000500679016, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 4 0.83
+E2 080 36 [268.00000500679016, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 36 0.79
+E2 080 46 [316.00000643730164, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 46 -0.7
+E2 080 47 [316.00000643730164, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 47 -0.71
+E2 080 56 [364.0000078678131, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 5 -0.87
+E2 080 57 [364.0000078678131, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 57 0.78
+E2 080 58 [364.0000078678131, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 6 0.89
+E2 080 60 [364.0000078678131, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 60 -0.71
+E2 080 70 [412.0000092983246, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 70 -0.71
+E2 080 79 [460.00001072883606, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 7 -0.81
+E2 080 80 [460.00001072883606, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 80 -0.71
+E2 080 81 [460.00001072883606, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 81 -0.72
+E2 080 84 [460.00001072883606, 263.00000643730164] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 84 0.74
+E2 080 93 [508.00001215934753, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 93 0.71
+E2 080 104 [556.000013589859, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 104 0.7
+E2 080 108 [556.000013589859, 167.0000035762787] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 108 0.79
+E2 080 114 [604.0000150203705, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 114 0.75
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e2-hidden.png
+E2 hidden 12 [172.0000021457672, 551.0000150203705] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 12 -0.85
+E2 hidden 23 [220.0000035762787, 551.0000150203705] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 23 -0.85
+E2 hidden 24 [220.0000035762787, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 24 0.9
+E2 hidden 34 [268.00000500679016, 551.0000150203705] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 34 -0.78
+E2 hidden 35 [268.00000500679016, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 35 0.83
+E2 hidden 36 [268.00000500679016, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 36 0.79
+E2 hidden 46 [316.00000643730164, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 46 -0.7
+E2 hidden 47 [316.00000643730164, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 47 -0.71
+E2 hidden 56 [364.0000078678131, 551.0000150203705] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 56 -0.87
+E2 hidden 57 [364.0000078678131, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 57 0.78
+E2 hidden 58 [364.0000078678131, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 58 0.89
+E2 hidden 60 [364.0000078678131, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 60 -0.71
+E2 hidden 70 [412.0000092983246, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 70 -0.71
+E2 hidden 79 [460.00001072883606, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 79 -0.81
+E2 hidden 80 [460.00001072883606, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 80 -0.71
+E2 hidden 81 [460.00001072883606, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 81 -0.72
+E2 hidden 84 [460.00001072883606, 263.00000643730164] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 84 0.74
+E2 hidden 93 [508.00001215934753, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 93 0.71
+E2 hidden 104 [556.000013589859, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 104 0.7
+E2 hidden 108 [556.000013589859, 167.0000035762787] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 108 0.79
+E2 hidden 114 [604.0000150203705, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 114 0.75
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e2-restored.png
+E2 restored 12 [172.0000021457672, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 1 -0.85
+E2 restored 23 [220.0000035762787, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 2 -0.85
+E2 restored 24 [220.0000035762787, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 3 0.9
+E2 restored 34 [268.00000500679016, 551.0000150203705] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 34 -0.78
+E2 restored 35 [268.00000500679016, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 4 0.83
+E2 restored 36 [268.00000500679016, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 36 0.79
+E2 restored 46 [316.00000643730164, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 46 -0.7
+E2 restored 47 [316.00000643730164, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 47 -0.71
+E2 restored 56 [364.0000078678131, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 5 -0.87
+E2 restored 57 [364.0000078678131, 503.000013589859] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 57 0.78
+E2 restored 58 [364.0000078678131, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 6 0.89
+E2 restored 60 [364.0000078678131, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 60 -0.71
+E2 restored 70 [412.0000092983246, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 70 -0.71
+E2 restored 79 [460.00001072883606, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 7 -0.81
+E2 restored 80 [460.00001072883606, 455.00001215934753] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 80 -0.71
+E2 restored 81 [460.00001072883606, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 81 -0.72
+E2 restored 84 [460.00001072883606, 263.00000643730164] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 84 0.74
+E2 restored 93 [508.00001215934753, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 93 0.71
+E2 restored 104 [556.000013589859, 359.0000092983246] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 104 0.7
+E2 restored 108 [556.000013589859, 167.0000035762787] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 108 0.79
+E2 restored 114 [604.0000150203705, 407.00001072883606] bubble Scatter{Tuple{Vector{Point{2, Float64}}}} 114 0.75
+E2 reset 12 [172.0000021457672, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 1 -0.85
+E2 reset 23 [220.0000035762787, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 2 -0.85
+E2 reset 24 [220.0000035762787, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 3 0.9
+E2 reset 34 [268.00000500679016, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 4 -0.78
+E2 reset 35 [268.00000500679016, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 5 0.83
+E2 reset 36 [268.00000500679016, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 6 0.79
+E2 reset 46 [316.00000643730164, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 7 -0.7
+E2 reset 47 [316.00000643730164, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 8 -0.71
+E2 reset 56 [364.0000078678131, 551.0000150203705] star Scatter{Tuple{Vector{Point{2, Float64}}}} 9 -0.87
+E2 reset 57 [364.0000078678131, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 10 0.78
+E2 reset 58 [364.0000078678131, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 11 0.89
+E2 reset 60 [364.0000078678131, 359.0000092983246] star Scatter{Tuple{Vector{Point{2, Float64}}}} 12 -0.71
+E2 reset 70 [412.0000092983246, 407.00001072883606] star Scatter{Tuple{Vector{Point{2, Float64}}}} 13 -0.71
+E2 reset 79 [460.00001072883606, 503.000013589859] star Scatter{Tuple{Vector{Point{2, Float64}}}} 14 -0.81
+E2 reset 80 [460.00001072883606, 455.00001215934753] star Scatter{Tuple{Vector{Point{2, Float64}}}} 15 -0.71
+E2 reset 81 [460.00001072883606, 407.00001072883606] star Scatter{Tuple{Vector{Point{2, Float64}}}} 16 -0.72
+E2 reset 84 [460.00001072883606, 263.00000643730164] star Scatter{Tuple{Vector{Point{2, Float64}}}} 17 0.74
+E2 reset 93 [508.00001215934753, 359.0000092983246] star Scatter{Tuple{Vector{Point{2, Float64}}}} 18 0.71
+E2 reset 104 [556.000013589859, 359.0000092983246] star Scatter{Tuple{Vector{Point{2, Float64}}}} 19 0.7
+E2 reset 108 [556.000013589859, 167.0000035762787] star Scatter{Tuple{Vector{Point{2, Float64}}}} 20 0.79
+E2 reset 114 [604.0000150203705, 407.00001072883606] star Scatter{Tuple{Vector{Point{2, Float64}}}} 21 0.75
+Test Summary:                                | Pass  Total  Time
+5.4c E2 stationary pointer and all 21 probes |  544    544  5.8s
+Test Summary:                                     | Pass  Total  Time
+5.4b Live ordering, metadata and across-gap picks |    8      8  3.5s
+E5 zoom=false bubble [120.54545724391937, 676.8182007074356] 98 Scatter{Tuple{Vector{Point{2, Float64}}}} 1
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e5-bubble.png
+E5 zoom=false blank [146.5018216538429, 676.8182007074356] 98 Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} 4
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e5-blank.png
+E5 zoom=false text [44.0, 613.0] 108 Makie.Text{Tuple{Vector{Point{2, Float64}}}} 1
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-e5-text-6305282412700.png
+E5 zoom=true bubble [196.00000494718552, 651.6666749119759] 98 Scatter{Tuple{Vector{Point{2, Float64}}}} 1
+E5 zoom=true blank [243.58667303204538, 651.6666749119759] 98 Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} 4
+E5 zoom=true text [69.0, 537.0] 108 Makie.Text{Tuple{Vector{Point{2, Float64}}}} 1
+Test Summary:                        | Pass  Total  Time
+5.4d E5 bubble, blank and mirror ink |   34     34  2.7s
+2026-12-28T16:21:58.7452543+08:00 exit 0

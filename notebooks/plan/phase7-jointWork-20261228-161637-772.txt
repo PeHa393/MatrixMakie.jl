@@ -1,0 +1,78 @@
+2026-12-28T16:16:37.7720914+08:00 pid=30024 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase7_cost.jl work
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(SparseArrays) = v"1.13.0"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+Int(Sys.total_memory()) = 33752997888
+Int(Sys.free_memory()) = 15672598528
+E:\Julia_project\MatrixMakie\notebooks\plan\phase7-e8-segments-16810645183900.csv
+(k = 5, scope = :all, shared = false, slots = 6000, implicit = 1, visits = 6001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 5, scope = :all, shared = true, slots = 6000, implicit = 1, visits = 6001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 5, scope = :stored, shared = false, slots = 6000, implicit = 0, visits = 6000, zeros = 1000, multiplicity = 6000, d = (0, 10))
+(k = 5, scope = :stored, shared = true, slots = 6000, implicit = 0, visits = 6000, zeros = 1000, multiplicity = 6000, d = (0, 10))
+(k = 5, scope = :nonzero, shared = false, slots = 6000, implicit = 0, visits = 5000, zeros = 0, multiplicity = 5000, d = (2, 10))
+(k = 5, scope = :nonzero, shared = true, slots = 6000, implicit = 0, visits = 5000, zeros = 0, multiplicity = 5000, d = (2, 10))
+(k = 20, scope = :all, shared = false, slots = 21000, implicit = 1, visits = 21001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 20, scope = :all, shared = true, slots = 21000, implicit = 1, visits = 21001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 20, scope = :stored, shared = false, slots = 21000, implicit = 0, visits = 21000, zeros = 1000, multiplicity = 21000, d = (0, 10))
+(k = 20, scope = :stored, shared = true, slots = 21000, implicit = 0, visits = 21000, zeros = 1000, multiplicity = 21000, d = (0, 10))
+(k = 20, scope = :nonzero, shared = false, slots = 21000, implicit = 0, visits = 20000, zeros = 0, multiplicity = 20000, d = (2, 10))
+(k = 20, scope = :nonzero, shared = true, slots = 21000, implicit = 0, visits = 20000, zeros = 0, multiplicity = 20000, d = (2, 10))
+(k = 80, scope = :all, shared = false, slots = 81000, implicit = 1, visits = 81001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 80, scope = :all, shared = true, slots = 81000, implicit = 1, visits = 81001, zeros = 1001, multiplicity = 200000000, d = (0, 10))
+(k = 80, scope = :stored, shared = false, slots = 81000, implicit = 0, visits = 81000, zeros = 1000, multiplicity = 81000, d = (0, 10))
+(k = 80, scope = :stored, shared = true, slots = 81000, implicit = 0, visits = 81000, zeros = 1000, multiplicity = 81000, d = (0, 10))
+(k = 80, scope = :nonzero, shared = false, slots = 81000, implicit = 0, visits = 80000, zeros = 0, multiplicity = 80000, d = (2, 10))
+(k = 80, scope = :nonzero, shared = true, slots = 81000, implicit = 0, visits = 80000, zeros = 0, multiplicity = 80000, d = (2, 10))
+(joint = false, dest = :mid, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [2000.0, 10000.0]), work = (rows = 1:10000, cols = 1:2006, slots = 8148, candidates = 8048, calls = 0, hits = 8048, resident = 80000), n = 8048), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [2000.0, 10000.0]), work = (rows = 1:10000, cols = 1:2006, slots = 8148, candidates = 8048, calls = 0, hits = 8048, resident = 80000), n = 8048), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9000.0], [2000.0, 1000.0]), work = (rows = 1:1006, cols = 1:2006, slots = 729, candidates = 720, calls = 0, hits = 720, resident = 80000), n = 720), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9000.0], [2000.0, 1000.0]), work = (rows = 1:1006, cols = 1:2006, slots = 729, candidates = 720, calls = 0, hits = 720, resident = 80000), n = 720)])
+(joint = false, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9000.0], [20.0, 1000.0]), work = (rows = 1:1006, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = false, dest = :b, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([740.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 741:760, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0), (limits = GeometryBasics.HyperRectangle{2, Float64}([740.0, 9980.0], [20.0, 10.0]), work = (rows = 11:20, cols = 741:760, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = false, dest = :empty, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([20.0, 9980.0], [20.0, 10.0]), work = (rows = 11:20, cols = 21:40, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0), (limits = GeometryBasics.HyperRectangle{2, Float64}([20.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 21:40, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0)])
+(joint = false, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = false, dest = :full, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20000.0, 10.0]), work = (rows = 1:10, cols = 1:20000, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20000.0, 10.0]), work = (rows = 1:10, cols = 1:20000, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [20000.0, 10000.0]), work = (rows = 1:10000, cols = 1:20000, slots = 81000, candidates = 80000, calls = 0, hits = 80000, resident = 80000), n = 80000), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [20000.0, 10000.0]), work = (rows = 1:10000, cols = 1:20000, slots = 81000, candidates = 80000, calls = 0, hits = 80000, resident = 80000), n = 80000)])
+(joint = true, dest = :mid, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9000.0], [2000.0, 1000.0]), work = (rows = 1:1006, cols = 1:2006, slots = 729, candidates = 720, calls = 0, hits = 720, resident = 80000), n = 720)])
+(joint = true, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80), (limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+
+7.4 E8 work: Test Failed at E:\Julia_project\MatrixMakie\test\phase7_cost.jl:66
+  Expression: length(frames) == 1
+   Evaluated: 4 == 1
+  Stacktrace:
+    [1] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+    [2] (::var"#publications7##0#publications7##1"{Axis, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}})(screen::GLMakie.Screen{GLFW.Window})
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_cost.jl:66
+    [3] screen6s(run::var"#publications7##0#publications7##1"{Axis, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}}, f::Figure)
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+    [4] publications7(f::Figure, a::Axis, p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}})
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_cost.jl:49
+    [5] (::var"#work7##0#work7##1")(io::IOStream)
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_cost.jl:126
+    [6] #open#324
+      @ .\io.jl:429 [inlined]
+    [7] open
+      @ .\io.jl:426 [inlined]
+    [8] work7()
+      @ Main E:\Julia_project\MatrixMakie\test\phase7_cost.jl:75
+    [9] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\phase7_cost.jl:173
+   [10] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [11] include(mod::Module, _path::String)
+      @ Base .\Base.jl:309
+   [12] exec_options(opts::Base.JLOptions)
+      @ Base .\client.jl:344
+   [13] _start()
+      @ Base .\client.jl:577
+(joint = true, dest = :b, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([740.0, 9980.0], [20.0, 10.0]), work = (rows = 11:20, cols = 741:760, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = true, dest = :empty, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([20.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 21:40, slots = 0, candidates = 0, calls = 0, hits = 0, resident = 80000), n = 0)])
+(joint = true, dest = :a, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 9990.0], [20.0, 10.0]), work = (rows = 1:10, cols = 1:20, slots = 81, candidates = 80, calls = 0, hits = 80, resident = 80000), n = 80)])
+(joint = true, dest = :full, frames = NamedTuple[(limits = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [20000.0, 10000.0]), work = (rows = 1:10000, cols = 1:20000, slots = 81000, candidates = 80000, calls = 0, hits = 80000, resident = 80000), n = 80000)])
+Test Summary: | Pass  Fail  Total   Time
+7.4 E8 work   |   90     1     91  13.8s
+RNG of the outermost testset: Random.Xoshiro(0x2d8b9da7f308f017, 0x6e9d612541f7c9ca, 0x40cac2d4a67adfa9, 0xb091bd273d986ead, 0x9155bb51a881b27d)
+ERROR: LoadError: Some tests did not pass: 90 passed, 1 failed, 0 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase7_cost.jl:172
+2026-12-28T16:16:58.1086899+08:00 exit 1

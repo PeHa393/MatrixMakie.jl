@@ -1,0 +1,16 @@
+2026-12-28T20:39:21.6535910+08:00 PID=15836 E:\Julia_project\MatrixMakie
+Traceback (most recent call last):
+  File "E:\Julia_project\MatrixMakie\test\builtin_glyphs_vectors.py", line 148, in <module>
+    normal,control=[check("directions"+suffix,[values]*6,(909,514),chart) for suffix in ("","-solid")]
+                    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Julia_project\MatrixMakie\test\builtin_glyphs_vectors.py", line 69, in check
+    raw,glyphs,xs,ys = read(name,size)
+                       ~~~~^^^^^^^^^^^
+  File "E:\Julia_project\MatrixMakie\test\builtin_glyphs_vectors.py", line 58, in read
+    close((page.rect.width,page.rect.height), tuple(n*unit for n in size))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Julia_project\MatrixMakie\test\builtin_glyphs_vectors.py", line 31, in close
+    assert dist(a, b) < .01, (a, b)
+           ^^^^^^^^^^^^^^^^
+AssertionError: ((682.0, 386.0), (681.75, 385.5))
+2026-12-28T20:39:23.6220560+08:00 exit 1

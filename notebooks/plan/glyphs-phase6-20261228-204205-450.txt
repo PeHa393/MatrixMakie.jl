@@ -1,0 +1,148 @@
+2026-12-28T20:42:05.4532081+08:00 PID=37760 E:\Julia_project\MatrixMakie
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+scale = 1.5f0
+a.scene.viewport[] = GeometryBasics.HyperRectangle{2, Int64}([0, 0], [660, 440])
+a.finallimits[] = GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [6.0, 4.0])
+pkgversion(GLMakie) = v"0.13.17"
+size(f.scene) = (660, 440)
+native [110.00000327825546, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #2 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [220.00000655651093, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #3 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [440.00001311302185, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #6 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [550.0000163912773, 357.5] Lines{Tuple{Vector{Point{2, Float64}}}} #7 target=Lines{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [330.0000098347664, 330.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Nothing visible=true
+native [132.00000393390656, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [88.00000262260438, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #4 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [297.0000088512898, 88.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [253.00000753998754, 132.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #8 target=Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} visible=true
+native [440.00001311302185, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #3 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [605.000018030405, 110.0] Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #7 target=Poly{Tuple{Vector{Vector{Point{2, Float64}}}}} visible=true
+native [330.0000098347664, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+native [353.00001052021975, 247.5] Scatter{Tuple{Vector{Point{2, Float64}}}} #1 target=Scatter{Tuple{Vector{Point{2, Float64}}}} visible=true
+Test Summary:                        | Pass  Total  Time
+6.1c Native paths, fills and strokes |   26     26  6.3s
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([68, 44], [1600, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [770.0000107288361, 268.0000100135803] linesegments #188 pointer=(4, 5) owner=(4, 5, 1)
+  [752.0000107288361, 273.0000100135803] linesegments #190 pointer=(4, 5) owner=(4, 5, 1)
+  [824.0000107288361, 273.0000100135803] linesegments #192 pointer=(4, 5) owner=(4, 5, 1)
+  [788.0000107288361, 268.0000100135803] scatter #32 pointer=(4, 5) owner=(4, 5, 1)
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([68, 44], [1600, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-d2-pick-9541362513000.png
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([68, 44], [1600, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([468, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [819.000005364418, 268.0000100135803] linesegments #188 pointer=(4, 5) owner=(4, 5, 1)
+  [810.000005364418, 273.0000100135803] linesegments #190 pointer=(4, 5) owner=(4, 5, 1)
+  [846.000005364418, 273.0000100135803] linesegments #192 pointer=(4, 5) owner=(4, 5, 1)
+  [828.000005364418, 268.0000100135803] scatter #32 pointer=(4, 5) owner=(4, 5, 1)
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([468, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [899.0000065565109, 268.0000100135803] linesegments #230 pointer=(4, 5) owner=(4, 5, 1)
+  [890.0000065565109, 273.0000100135803] linesegments #232 pointer=(4, 5) owner=(4, 5, 1)
+  [926.0000065565109, 273.0000100135803] linesegments #234 pointer=(4, 5) owner=(4, 5, 1)
+  [908.0000065565109, 268.0000100135803] scatter #39 pointer=(4, 5) owner=(4, 5, 1)
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([468, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [819.000005364418, 268.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+  [810.000005364418, 273.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+  [846.000005364418, 273.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+  [828.000005364418, 268.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+  [482.2857148817607, 460.00001859664917] scatter #1 pointer=(1, 1) owner=(1, 1, -9)
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([468, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [819.000005364418, 268.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+  [810.000005364418, 273.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+  [846.000005364418, 273.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+  [828.000005364418, 268.0000100135803] mesh #4 pointer=(4, 5) owner=nothing
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([468, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [819.000005364418, 268.0000100135803] linesegments #188 pointer=(4, 5) owner=(4, 5, 1)
+  [810.000005364418, 273.0000100135803] linesegments #190 pointer=(4, 5) owner=(4, 5, 1)
+  [846.000005364418, 273.0000100135803] linesegments #192 pointer=(4, 5) owner=(4, 5, 1)
+  [828.000005364418, 268.0000100135803] scatter #32 pointer=(4, 5) owner=(4, 5, 1)
+Rejected DimensionMismatch
+Rejected BoundsError
+frame scale=1.0 size=(1850, 610) viewport=GeometryBasics.HyperRectangle{2, Int64}([468, 44], [800, 448]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [10.0, 7.0])
+  [819.000005364418, 268.0000100135803] linesegments #188 pointer=(4, 5) owner=(4, 5, 1)
+  [810.000005364418, 273.0000100135803] linesegments #190 pointer=(4, 5) owner=(4, 5, 1)
+  [846.000005364418, 273.0000100135803] linesegments #192 pointer=(4, 5) owner=(4, 5, 1)
+  [828.000005364418, 268.0000100135803] scatter #32 pointer=(4, 5) owner=(4, 5, 1)
+Test Summary:                               | Pass  Total   Time
+6.4d GL D2/E7 stems, both caps and estimate |   99     99  11.0s
+frame scale=1.0 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [361.00000804662704, 152.00000268220901] mesh #712 pointer=(10, 5) owner=(10, 5, 0.7)
+  [343.00000804662704, 129.00000268220901] mesh #720 pointer=(10, 5) owner=(10, 5, 0.7)
+  [337.00000804662704, 153.00000268220901] mesh #3 pointer=(10, 5) owner=nothing
+  [361.00000804662704, 632.0000169873238] mesh #614 pointer=(2, 5) owner=(2, 5, -0.7)
+  [343.00000804662704, 609.0000169873238] mesh #622 pointer=(2, 5) owner=(2, 5, -0.7)
+  [337.00000804662704, 633.0000169873238] mesh #4 pointer=(2, 5) owner=nothing
+  [109.00000089406967, 695.0000187754631] mesh #17 pointer=(1, 1) owner=(1, 1, 1.0)
+frame scale=1.0 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [109.00000089406967, 695.0000187754631] mesh #4 pointer=(1, 1) owner=nothing
+frame scale=1.0 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [109.00000089406967, 695.0000187754631] mesh #17 pointer=(1, 1) owner=(1, 1, 1.0)
+frame scale=1.0 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [357.00000804662704, 151.00000268220901] scatter #54 pointer=(10, 5) owner=(10, 5, 0.7)
+  [357.00000804662704, 615.0000169873238] scatter #46 pointer=(2, 5) owner=(2, 5, -0.7)
+frame scale=1.0 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [349.00000804662704, 151.00000268220901] linesegments #108 pointer=(10, 5) owner=(10, 5, 0.7)
+  [349.00000804662704, 159.80000268220903] scatter #54 pointer=(10, 5) owner=(10, 5, 0.7)
+  [349.00000804662704, 615.0000169873238] linesegments #92 pointer=(2, 5) owner=(2, 5, -0.7)
+  [349.00000804662704, 606.2000169873238] scatter #46 pointer=(2, 5) owner=(2, 5, -0.7)
+frame scale=1.0 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-b3-pick-9546150566100.png
+frame scale=1.0 size=(780, 856) viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+frame scale=1.0 size=(925, 860) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 55], [660, 660]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [11.0, 11.0])
+  [378.00000804662704, 169.00000268220901] lines #2033 pointer=(10, 5) owner=(10, 5, 0.7)
+  [390.4740993852642, 151.35586967856267] linesegments #108 pointer=(10, 5) owner=(10, 5, 0.7)
+  [378.00000804662704, 649.0000169873238] lines #1729 pointer=(2, 5) owner=(2, 5, -0.7)
+  [365.5259167079899, 631.3558839836775] linesegments #92 pointer=(2, 5) owner=(2, 5, -0.7)
+Test Summary:           | Pass  Total  Time
+6.4d GL B1 B2 B3 and B7 |   62     62  5.4s
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+gap [308.0, 307.0] mesh #1 owner=(1,1) pointer=nothing
+D11 bounds (0.25, 2.15, 1.25, 1.75) indices=[[1, 1, 1, 1]]
+  [373.0, 307.0] mesh #3 pointer=(1, 2) owner=(1, 1, 1)
+  [428.0, 307.0] scatter #1 pointer=(1, 2) owner=(1, 2, 2)
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-cross-cell-9552583632700.png
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [373.0, 307.0] lines #2 pointer=(1, 2) owner=(1, 1, 1)
+  [428.0, 307.0] scatter #1 pointer=(1, 2) owner=(1, 2, 2)
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6-overlap-9552941079200.png
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [428.0, 307.0] lines #2 pointer=(1, 2) owner=(1, 1, 1)
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [428.0, 307.0] lines #2 pointer=(1, 2) owner=(1, 1, 1)
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [428.0, 307.0] linesegments #4 pointer=(1, 2) owner=nothing
+frame scale=1.0 size=(800, 440) viewport=GeometryBasics.HyperRectangle{2, Int64}([88, 82], [640, 300]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [3.2, 2.0])
+  [428.0, 307.0] scatter #3 pointer=(1, 2) owner=(1, 2, 2)
+Test Summary:                                        | Pass  Total  Time
+6.2b GL inter-cell coverage across a gap and rebuild |   27     27  4.3s
+frame scale=1.0 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1776.0, 1776.0])
+  [108.77477513253689, 598.6081214407459] scatter #1 pointer=(1, 1) owner=(1, 1, 15)
+frame scale=1.0 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1776.0, 1776.0])
+  [102.77477513253689, 600.6081214407459] text #1 pointer=(1, 1) owner=(1, 1, 15)
+  [101.77477513253689, 618.6081214407459] text #1 pointer=(1, 1) owner=(1, 1, 101)
+frame scale=1.0 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1785.0, 1785.0])
+  [103.76750774553511, 592.2941419786075] text #1 pointer=(1, 1) owner=(1, 1, 24)
+  [103.76750774553511, 618.2941419786075] text #1 pointer=(1, 1) owner=(1, 1, 101)
+frame scale=1.0 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1785.0, 1785.0])
+  [103.76750774553511, 592.2941419786075] text #1 pointer=(1, 1) owner=(1, 1, 26)
+frame scale=1.0 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1785.0, 1785.0])
+  [110.76750774553511, 597.2941419786075] scatter #1 pointer=(1, 1) owner=(1, 1, 26)
+frame scale=1.0 size=(1190, 750) viewport=GeometryBasics.HyperRectangle{2, Int64}([94, 48], [820, 580]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [1776.0, 1776.0])
+  [101.77477513253689, 618.6081214407459] text #1 pointer=(1, 1) owner=(1, 1, 102)
+frame scale=1.0 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 50], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [131.00000135600567, 535.0000073611736] lines #3 pointer=(1, 1) owner=(1, 1, :ok)
+  [186.000004068017, 544.0000073611736] heatmap #137 pointer=(1, 2) owner=(1, 2, :conditional)
+  [186.000004068017, 534.0000073611736] lines #38 pointer=(1, 2) owner=(1, 2, :conditional)
+  [238.00000678002834, 544.0000073611736] linesegments #20 pointer=(1, 3) owner=(1, 3, :incompatible)
+frame scale=1.0 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 50], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [134.00000135600567, 544.0000073611736] linesegments #4 pointer=(1, 15) owner=(1, 15, :incompatible)
+frame scale=1.0 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 50], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [134.00000135600567, 544.0000073611736] heatmap #136 pointer=(1, 15) owner=(1, 15, :incompatible)
+frame scale=1.0 size=(1100, 695) viewport=GeometryBasics.HyperRectangle{2, Int64}([108, 41], [780, 520]) limits=GeometryBasics.HyperRectangle{2, Float64}([0.0, 0.0], [15.0, 10.0])
+  [342.000012204051, 535.0000073611736] mesh #4 pointer=(1, 5) owner=nothing
+  [134.00000135600567, 535.0000073611736] scatter #1 pointer=(1, 1) owner=(1, 1, :promote)
+  [308.0000094920397, 535.0000073611736] scatter #25 pointer=(1, 4) owner=(1, 4, :unknown)
+Test Summary:        | Pass  Total   Time
+6.4d GL D1 E3 and D3 |   57     57  12.0s
+2026-12-28T20:42:51.2240878+08:00 exit 0

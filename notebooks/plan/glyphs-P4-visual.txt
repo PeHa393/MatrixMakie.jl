@@ -1,0 +1,13 @@
+Reference, matrix interior: (669, 1111) changed 322 of 743259 peak 7 mean 0.0004883896461395018
+Row 1 solid control changed pixels 0
+Row 2 solid control changed pixels 0
+Row 3 solid control changed pixels 0
+Row 4 solid control changed pixels 1414
+Row 5 solid control changed pixels 2288
+Row 6 solid control changed pixels 0
+Full disk interiors uniform
+zero bar and endpoint centers [115 115 115] [127 127 127]
+dash scan [255, 199, 115, 115, 162, 255, 255, 255, 255, 134, 115, 115, 115, 162, 255, 255, 255, 255, 134, 115, 115, 115, 162, 255, 222, 218, 218, 141, 115, 115, 115, 162, 255, 255, 255, 255, 134, 115, 115, 115, 162, 255, 255, 255, 255, 134, 115, 115, 115, 162, 255]
+zh/ API, links, alt text and images OK
+en/ API, links, alt text and images OK
+exit 0

@@ -1,0 +1,6 @@
+2026-12-28T16:23:35.9482788+08:00 pid=34252 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. examples/phase5_tree.jl
+  Activating project at `E:\Julia_project\MatrixMakie`
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-initial.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-weighted.png
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase5-c6-gapped.png
+2026-12-28T16:24:03.9836322+08:00 exit 0

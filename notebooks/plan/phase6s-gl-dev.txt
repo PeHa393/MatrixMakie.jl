@@ -1,0 +1,201 @@
+2026-12-28T15:19:12.4227514+08:00 julia --startup-file=no --project=. test/phase6s_gl.jl
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-mix-fixed.png
+GL [1, 3] pixels=["110", "100"] expected=["110", "100"] ids=[[1], [2]]
+GL [1, 1] pixels=["110", "110"] expected=["110", "110"] ids=[[1, 2]]
+GL [1, 2] pixels=["110", "111"] expected=["110", "111"] ids=[[1], [2]]
+GL [1, 3] pixels=["110", "100"] expected=["110", "100"] ids=[[1], [2]]
+GL [2, 1] pixels=["111", "110"] expected=["111", "110"] ids=[[1], [2]]
+GL [2, 2] pixels=["111", "111"] expected=["111", "111"] ids=[[1, 2]]
+GL [2, 3] pixels=["111", "100"] expected=["111", "100"] ids=[[1], [2]]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-mix-reversed.png
+GL [3, 1] pixels=["100", "110"] expected=["100", "110"] ids=[[1], [2]]
+GL [3, 2] pixels=["100", "111"] expected=["100", "111"] ids=[[1], [2]]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+GL [4, 4] pixels=["000", "000"] expected=["000", "000"] ids=Vector{Int64}[]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+GL [4, 4] pixels=["000", "000"] expected=["000", "000"] ids=[Int64[]]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-rebuild.png
+GL [1, 3, 2, 1, 3, 2] pixels=["110", "100", "111", "110", "100", "111"] expected=["110", "100", "111", "110", "100", "111"] ids=[[1, 4], [2, 5], [3, 6]]
+Test Summary:                           | Pass  Total   Time
+6S GL single-layer marker compatibility |  249    249  10.8s
+B1 auto variable scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1369 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1385 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1184 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1200 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+B1 flatten flatten scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1369 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1385 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1184 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1200 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+B1 path marker scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #46 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #46 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #1 position=(1, 1) original=(1, 1, 1.0)
+B1 auto variable scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1369 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1385 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1184 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1200 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(1, 1) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+Test Summary:                      | Pass  Total  Time
+6S GL B1 actual vertices and modes |  129    129  6.1s
+xy=[119.00000208616257, 405.80001814961435] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) native=scatter #1 position=(1, 1) original=(1, 1, 1.0)
+xy=[179.00000521540642, 374.60001627206805] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) native=scatter #13 position=(2, 2) original=(2, 2, 1.0)
+xy=[153.00000125169754, 641.0000302493572] viewport=GeometryBasics.HyperRectangle{2, Int64}([129, 53], [360, 600]) native=scatter #1 position=(1, 1) original=(1, 1, 1.0)
+xy=[189.00000312924385, 589.0000271201134] viewport=GeometryBasics.HyperRectangle{2, Int64}([129, 53], [360, 600]) native=scatter #13 position=(2, 2) original=(2, 2, 1.0)
+xy=[368.00000804662704, 169.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=lines #1070 position=(10, 5) original=(10, 5, 0.7)
+xy=[356.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[368.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[380.4740993852642, 151.35586967856267] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=linesegments #108 position=(10, 5) original=(10, 5, 0.7)
+xy=[368.00000804662704, 169.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=lines #1070 position=(10, 5) original=(10, 5, 0.7)
+xy=[356.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[368.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[380.4740993852642, 151.35586967856267] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=linesegments #108 position=(10, 5) original=(10, 5, 0.7)
+Test Summary:                         | Pass  Total  Time
+6S GL C2 projected bars and B7 stroke |   59     59  4.4s
+2026-12-28T15:19:46.1275244+08:00 test/phase6s_gl.jl exit 0
+2026-12-28T15:20:49.0174673+08:00 julia --startup-file=no --project=. test/phase6s_gl.jl
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-mix-fixed.png
+GL [1, 3] pixels=["110", "100"] expected=["110", "100"] ids=[[1], [2]]
+GL [1, 1] pixels=["110", "110"] expected=["110", "110"] ids=[[1, 2]]
+GL [1, 2] pixels=["110", "111"] expected=["110", "111"] ids=[[1], [2]]
+GL [1, 3] pixels=["110", "100"] expected=["110", "100"] ids=[[1], [2]]
+GL [2, 1] pixels=["111", "110"] expected=["111", "110"] ids=[[1], [2]]
+GL [2, 2] pixels=["111", "111"] expected=["111", "111"] ids=[[1, 2]]
+GL [2, 3] pixels=["111", "100"] expected=["111", "100"] ids=[[1], [2]]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-mix-reversed.png
+GL [3, 1] pixels=["100", "110"] expected=["100", "110"] ids=[[1], [2]]
+GL [3, 2] pixels=["100", "111"] expected=["100", "111"] ids=[[1], [2]]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+GL [4, 4] pixels=["000", "000"] expected=["000", "000"] ids=Vector{Int64}[]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+GL [4, 4] pixels=["000", "000"] expected=["000", "000"] ids=[Int64[]]
+GL [3, 3] pixels=["100", "100"] expected=["100", "100"] ids=[[1, 2]]
+E:\Julia_project\MatrixMakie\notebooks\plan\figure\phase6s-rebuild.png
+GL [1, 3, 2, 1, 3, 2] pixels=["110", "100", "111", "110", "100", "111"] expected=["110", "100", "111", "110", "100", "111"] ids=[[1, 4], [2, 5], [3, 6]]
+Test Summary:                           | Pass  Total   Time
+6S GL single-layer marker compatibility |  249    249  10.6s
+B1 auto variable scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1369 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1385 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1184 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1200 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+B1 flatten flatten scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1369 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1385 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1184 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1200 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+B1 path marker scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #46 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #46 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=scatter #1 position=(1, 1) original=(1, 1, 1.0)
+B1 auto variable scale=1.0
+xy=[361.00000804662704, 152.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1369 position=(10, 5) original=(10, 5, 0.7)
+xy=[343.00000804662704, 129.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1385 position=(10, 5) original=(10, 5, 0.7)
+xy=[337.00000804662704, 153.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[361.00000804662704, 632.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1184 position=(2, 5) original=(2, 5, -0.7)
+xy=[343.00000804662704, 609.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #1200 position=(2, 5) original=(2, 5, -0.7)
+xy=[337.00000804662704, 633.0000169873238] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(2, 5) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #4 position=(1, 1) original=nothing
+xy=[109.00000089406967, 695.0000187754631] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [660, 660]) native=mesh #31 position=(1, 1) original=(1, 1, 1.0)
+Test Summary:                      | Pass  Total  Time
+6S GL B1 actual vertices and modes |  129    129  5.9s
+xy=[119.00000208616257, 405.80001814961435] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) native=scatter #1 position=(1, 1) original=(1, 1, 1.0)
+xy=[179.00000521540642, 374.60001627206805] viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [600, 360]) native=scatter #13 position=(2, 2) original=(2, 2, 1.0)
+xy=[153.00000125169754, 641.0000302493572] viewport=GeometryBasics.HyperRectangle{2, Int64}([129, 53], [360, 600]) native=scatter #1 position=(1, 1) original=(1, 1, 1.0)
+xy=[189.00000312924385, 589.0000271201134] viewport=GeometryBasics.HyperRectangle{2, Int64}([129, 53], [360, 600]) native=scatter #13 position=(2, 2) original=(2, 2, 1.0)
+xy=[368.00000804662704, 169.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=lines #1070 position=(10, 5) original=(10, 5, 0.7)
+xy=[356.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[368.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[380.4740993852642, 151.35586967856267] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=linesegments #108 position=(10, 5) original=(10, 5, 0.7)
+xy=[368.00000804662704, 169.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=lines #1070 position=(10, 5) original=(10, 5, 0.7)
+xy=[356.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=mesh #3 position=(10, 5) original=nothing
+xy=[368.00000804662704, 145.00000268220901] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=scatter #54 position=(10, 5) original=(10, 5, 0.7)
+xy=[380.4740993852642, 151.35586967856267] viewport=GeometryBasics.HyperRectangle{2, Int64}([98, 55], [660, 660]) native=linesegments #108 position=(10, 5) original=(10, 5, 0.7)
+Test Summary:                         | Pass  Total  Time
+6S GL C2 projected bars and B7 stroke |   59     59  4.3s
+xy=[282.00000804662704, 102.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([0, 0], [540, 180]) native=mesh #54 position=(1, 2) original=(1, 2, 0.41)
+xy=[282.00000804662704, 102.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([0, 0], [540, 180]) native=mesh #65 position=(1, 2) original=(1, 2, 0.51)
+xy=[282.00000804662704, 102.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([0, 0], [540, 180]) native=mesh #54 position=(1, 2) original=(1, 2, 0.41)
+xy=[282.00000804662704, 102.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([0, 0], [540, 180]) native=mesh #42 position=(1, 2) original=(1, 2, 0.312345)
+xy=[282.00000804662704, 102.0] viewport=GeometryBasics.HyperRectangle{2, Int64}([0, 0], [540, 180]) native=mesh #4 position=(1, 2) original=nothing
+
+6S GL shared budget and stable fallback: Test Failed at E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:24
+  Expression: plot isa kind && !(isnothing(hit))
+  Stacktrace:
+   [1] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:758 [inlined]
+   [2] sample6s(p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, i::Int64, j::Int64, dx::Int64, dy::Int64, kind::Type; owner::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, position::Tuple{Int64, Int64})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:24
+   [3] sample6s
+     @ E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:10 [inlined]
+   [4] (::var"#65#66"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}})(screen::GLMakie.Screen{GLFW.Window})
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:106
+   [5] screen6s(run::var"#65#66"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}}, f::Figure)
+     @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+   [6] top-level scope
+     @ E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:88
+   [7] macro expansion
+     @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+   [8] macro expansion
+     @ E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:93 [inlined]
+
+6S GL shared budget and stable fallback: Error During Test at E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:87
+  Got exception outside of a @test
+  missing matrix pick
+  Stacktrace:
+    [1] error(s::String)
+      @ Base .\error.jl:44
+    [2] sample6s(p::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, i::Int64, j::Int64, dx::Int64, dy::Int64, kind::Type; owner::Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, position::Tuple{Int64, Int64})
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:25
+    [3] sample6s
+      @ E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:10 [inlined]
+    [4] (::var"#65#66"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}})(screen::GLMakie.Screen{GLFW.Window})
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:106
+    [5] screen6s(run::var"#65#66"{Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}, Plot{MatrixMakie.matrixplot, Tuple{MatrixMakie.MatrixContext, Symbol}}}, f::Figure)
+      @ Main E:\Julia_project\MatrixMakie\test\phase6s_mix.jl:22
+    [6] top-level scope
+      @ E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:88
+    [7] macro expansion
+      @ E:\Julia\juliaup\julia-1.13.5+0.x64.w64.mingw32\share\julia\stdlib\v1.13\Test\src\Test.jl:1967 [inlined]
+    [8] macro expansion
+      @ E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:93 [inlined]
+    [9] include(mod::Module, _path::String)
+      @ Base .\Base.jl:309
+   [10] exec_options(opts::Base.JLOptions)
+      @ Base .\client.jl:344
+   [11] _start()
+      @ Base .\client.jl:577
+Test Summary:                           | Pass  Fail  Error  Total  Time
+6S GL shared budget and stable fallback |   31     1      1     33  1.8s
+RNG of the outermost testset: Random.Xoshiro(0x848ffff596f10938, 0xd7f0f3868fce353f, 0x1bb60f4097c36fc0, 0xec8a570a633b581f, 0x0eb98814f3cc408e)
+ERROR: LoadError: Some tests did not pass: 31 passed, 1 failed, 1 errored, 0 broken.
+in expression starting at E:\Julia_project\MatrixMakie\test\phase6s_gl.jl:87
+2026-12-28T15:21:17.8343328+08:00 test/phase6s_gl.jl exit 1

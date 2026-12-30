@@ -1,0 +1,18 @@
+baseline 98 13188
+baseline split: root tests 93 12919 GL6 5 269
+bounds 99 20226
+pkg 99 20226
+deltas [('6.2c B1 B2 B3 two actual projections', 3627), ('6S physical error, endpoints and budgets', 3267), ('6S commands, layers, legend replay and errors', 56), ('6S fixed, encoded and constructed geometry', 18), ('6S B2 bar samples, zero, offset and order', 18), ('6S B1 projections, seam, sign and sweep', 3651), ('6S B7 dials and legend geometry', 55)]
+old versions [('6.2c B1 B2 B3 two actual projections', 3385)]
+equal True
+test/phase6s_gl.jl 6 879
+examples/phase6s_paths.jl --gl 0 0
+test/phase5_gl.jl 7 1697
+test/phase6_gl.jl 5 271
+test/phase6s_probe.jl 1 18
+Cairo 22 Counter({'0': 22})
+old cases png 93 reuse 90
+changed phase6-b2-14233508860300.png same as phase6s-b2.png True
+changed phase6-c2-wide-14264164842800.png same as phase6s-c2-wide.png True
+changed phase6-c2-tall-14264956414800.png same as phase6s-c2-tall.png True
+GLFW [('phase5_marginals.jl --gl', '0'), ('phase5_interaction.jl', '0'), ('phase6_interaction.jl', '0')]

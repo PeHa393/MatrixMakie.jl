@@ -1,0 +1,158 @@
+2026-12-28T16:17:17.9027112+08:00 pid=30024 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase6s_cost.jl
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(GLMakie) = v"0.13.17"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+variant=old projection=(638, 660)
+build_ms=5488.7154 bytes=949418946
+first display+readback ms=1221.2562 bytes=94066765 viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) GL unit=1.0 atlas incl text=2
+plots=1 vertices=1436 faces=1194 admitted=0
+local geometry first_ms=0.384 first_bytes=378876 ms=[0.318, 0.324, 0.3, 0.301, 0.305, 0.308, 0.3] median_ms=0.305 allocated=[378908, 379020, 378860, 378780, 378892, 378860, 378796]
+GL notify + synchronous readback first_ms=346.998 first_bytes=37335010 ms=[1.502, 1.836, 1.659, 4.292, 1.202, 1.15, 1.082] median_ms=1.502 allocated=[153566, 153614, 153630, 153614, 153566, 153582, 153566]
+GL replay atlas delta=0
+svg first_ms=4186.442 first_bytes=118139492 ms=[305.885, 245.063, 238.503, 236.603, 235.899, 241.328, 242.476] median_ms=241.328 allocated=[6475153, 1664247, 1664119, 1664263, 1664423, 1664567, 1664423]
+svg file_bytes=541892
+pdf first_ms=407.042 first_bytes=39784542 ms=[33.274, 6.948, 6.339, 6.378, 6.113, 6.097, 6.102] median_ms=6.339 allocated=[1725415, 73159, 73303, 73463, 73623, 73719, 73895]
+pdf file_bytes=205261
+png first_ms=527.199 first_bytes=127123605 ms=[77.141, 83.5, 59.908, 72.479, 59.672, 58.249, 61.852] median_ms=61.852 allocated=[21326663, 20870236, 20870284, 20870268, 20870300, 20870252, 20870220]
+png file_bytes=284255
+variant=old projection=(924, 484)
+build_ms=16.3615 bytes=7234675
+first display+readback ms=38.1571 bytes=8455524 viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) GL unit=1.0 atlas incl text=0
+plots=1 vertices=1284 faces=1042 admitted=0
+local geometry first_ms=0.407 first_bytes=344165 ms=[0.324, 0.315, 0.305, 0.299, 0.304, 0.303, 0.301] median_ms=0.304 allocated=[344149, 344165, 344069, 344165, 344181, 344085, 344165]
+GL notify + synchronous readback first_ms=6.375 first_bytes=556355 ms=[1.378, 1.232, 1.262, 1.208, 1.18, 1.226, 1.245] median_ms=1.232 allocated=[151118, 151134, 151166, 151198, 151166, 151102, 151150]
+GL replay atlas delta=0
+svg first_ms=197.615 first_bytes=1638334 ms=[188.739, 218.116, 187.498, 186.329, 187.804, 186.924, 187.618] median_ms=187.618 allocated=[1474743, 1475127, 1475031, 1475159, 1475287, 1475463, 1475319]
+svg file_bytes=459475
+pdf first_ms=6.701 first_bytes=70487 ms=[6.056, 5.766, 5.61, 5.54, 5.518, 5.948, 6.041] median_ms=5.766 allocated=[72791, 72951, 73047, 73191, 73351, 73479, 73655]
+pdf file_bytes=180729
+png first_ms=67.068 first_bytes=34186291 ms=[51.601, 51.218, 75.07, 195.926, 51.691, 51.812, 50.735] median_ms=51.691 allocated=[22821020, 22821036, 22821036, 22821708, 22821052, 22821036, 22821036]
+png file_bytes=239109
+Test Summary: | Pass  Total   Time
+6S costs old  |    6      6  20.0s
+old exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(GLMakie) = v"0.13.17"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+variant=dense projection=(638, 660)
+build_ms=5706.945 bytes=950846052
+first display+readback ms=1224.4247 bytes=94924267 viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) GL unit=1.0 atlas incl text=2
+plots=1 vertices=3738 faces=3496 admitted=0
+local geometry first_ms=41.24 first_bytes=1149937 ms=[0.848, 0.838, 0.88, 0.856, 0.865, 0.877, 0.88] median_ms=0.865 allocated=[1149249, 1149313, 1149409, 1149249, 1149409, 1149441, 1149297]
+GL notify + synchronous readback first_ms=344.06 first_bytes=37371362 ms=[1.594, 1.805, 1.443, 1.238, 1.176, 1.151, 1.132] median_ms=1.238 allocated=[190478, 190430, 190430, 190478, 190462, 190494, 190478]
+GL replay atlas delta=0
+svg first_ms=4237.245 first_bytes=118400772 ms=[317.678, 263.466, 295.273, 259.21, 271.639, 252.577, 259.332] median_ms=263.466 allocated=[6717217, 1906487, 1909383, 1906503, 1906631, 1906791, 1906711]
+svg file_bytes=561484
+pdf first_ms=417.844 first_bytes=39784350 ms=[44.166, 17.097, 16.715, 16.521, 16.336, 15.862, 16.119] median_ms=16.521 allocated=[1725559, 73159, 73319, 73447, 73623, 73751, 73911]
+pdf file_bytes=585044
+png first_ms=534.744 first_bytes=127121157 ms=[88.614, 88.866, 69.629, 67.662, 81.094, 67.72, 72.881] median_ms=72.881 allocated=[21326871, 20870332, 20870364, 20870380, 20870380, 20870364, 20870380]
+png file_bytes=288195
+variant=dense projection=(924, 484)
+build_ms=16.913 bytes=8033923
+first display+readback ms=38.8616 bytes=9202793 viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) GL unit=1.0 atlas incl text=0
+plots=1 vertices=3296 faces=3054 admitted=0
+local geometry first_ms=0.867 first_bytes=1011082 ms=[0.892, 0.776, 0.684, 0.701, 20.544, 0.847, 0.791] median_ms=0.791 allocated=[1010986, 1010858, 1010954, 1010874, 1011034, 1010858, 1011162]
+GL notify + synchronous readback first_ms=6.545 first_bytes=588627 ms=[1.471, 1.418, 1.262, 1.206, 1.447, 1.377, 1.338] median_ms=1.377 allocated=[183358, 183326, 183358, 183342, 183374, 183310, 183342]
+GL replay atlas delta=0
+svg first_ms=203.14 first_bytes=1674430 ms=[202.814, 202.416, 202.604, 202.162, 201.839, 206.646, 206.033] median_ms=202.604 allocated=[1494791, 1495255, 1495111, 1495271, 1495399, 1495559, 1495431]
+svg file_bytes=468123
+pdf first_ms=15.688 first_bytes=70471 ms=[14.981, 14.754, 14.868, 15.261, 14.894, 16.506, 16.07] median_ms=14.981 allocated=[72759, 72919, 73079, 73239, 73383, 73511, 73671]
+pdf file_bytes=512487
+png first_ms=74.153 first_bytes=34186323 ms=[55.998, 57.204, 90.122, 56.463, 211.63, 56.717, 56.763] median_ms=56.763 allocated=[22820988, 22821036, 22821084, 22821004, 22821788, 22821020, 22821020]
+png file_bytes=242903
+Test Summary:  | Pass  Total   Time
+6S costs dense |    6      6  21.0s
+dense exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(GLMakie) = v"0.13.17"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+variant=path projection=(638, 660)
+build_ms=5907.2579000000005 bytes=1010755166
+first display+readback ms=2152.3664 bytes=279814958 viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [638, 660]) GL unit=1.0 atlas incl text=2
+plots=1 vertices=2736 faces=2494 admitted=0
+local geometry first_ms=2.174 first_bytes=1942644 ms=[2.197, 2.277, 2.26, 2.158, 2.151, 2.072, 2.084] median_ms=2.158 allocated=[1942660, 1942644, 1942596, 1942676, 1942660, 1942660, 1942724]
+GL subdivision + triangulation first_ms=0.607 first_bytes=659982 ms=[0.512, 0.477, 0.488, 0.481, 0.5, 0.518, 0.56] median_ms=0.5 allocated=[660142, 659950, 660094, 660046, 660174, 660094, 660014]
+GL notify + synchronous readback first_ms=400.261 first_bytes=43171297 ms=[3.137, 2.575, 2.143, 2.224, 1.866, 1.778, 1.989] median_ms=2.143 allocated=[841676, 841484, 841468, 841564, 841580, 841596, 841564]
+GL replay atlas delta=0
+svg first_ms=3947.448 first_bytes=96436694 ms=[74.08, 6.42, 5.202, 5.195, 4.82, 5.271, 4.631] median_ms=5.202 allocated=[5600081, 788663, 788535, 788695, 788807, 788967, 788871]
+svg file_bytes=129130
+pdf first_ms=383.218 first_bytes=30891286 ms=[31.651, 4.999, 4.058, 3.836, 3.981, 3.976, 3.823] median_ms=3.981 allocated=[1940279, 288119, 288279, 288423, 288535, 288695, 288871]
+pdf file_bytes=17101
+png first_ms=575.578 first_bytes=125848584 ms=[88.458, 39.623, 38.927, 51.484, 36.845, 36.704, 47.987] median_ms=39.623 allocated=[21541799, 21085308, 21085276, 21085372, 21085292, 21085308, 21085372]
+png file_bytes=289702
+variant=path projection=(924, 484)
+build_ms=19.187099999999997 bytes=8791241
+first display+readback ms=48.6427 bytes=11001192 viewport=GeometryBasics.HyperRectangle{2, Int64}([79, 53], [924, 484]) GL unit=1.0 atlas incl text=0
+plots=1 vertices=2414 faces=2172 admitted=0
+local geometry first_ms=3.807 first_bytes=1942612 ms=[2.072, 2.325, 2.814, 2.523, 2.899, 2.355, 2.285] median_ms=2.355 allocated=[1942692, 1942628, 1942740, 1942628, 1942708, 1942628, 1942596]
+GL subdivision + triangulation first_ms=0.657 first_bytes=646256 ms=[0.551, 0.532, 0.54, 0.619, 0.606, 0.518, 0.656] median_ms=0.551 allocated=[646352, 646352, 646336, 646320, 646304, 646288, 646352]
+GL notify + synchronous readback first_ms=8.137 first_bytes=1227763 ms=[2.591, 2.675, 2.773, 2.572, 2.436, 2.338, 2.782] median_ms=2.591 allocated=[822526, 822702, 822590, 822782, 822686, 822782, 822638]
+GL replay atlas delta=0
+svg first_ms=6.399 first_bytes=1001015 ms=[5.458, 5.295, 5.118, 5.255, 5.8, 5.17, 4.716] median_ms=5.255 allocated=[850167, 850631, 850487, 850647, 850775, 850935, 850839]
+svg file_bytes=133858
+pdf first_ms=4.509 first_bytes=283511 ms=[4.249, 4.11, 4.512, 5.03, 4.752, 4.44, 4.431] median_ms=4.44 allocated=[285783, 285959, 286119, 286231, 286359, 286535, 286663]
+pdf file_bytes=17277
+png first_ms=66.66 first_bytes=34399299 ms=[55.046, 37.207, 36.058, 61.41, 190.54, 36.482, 37.139] median_ms=37.207 allocated=[23034060, 23034060, 23034092, 23034076, 23034748, 23034092, 23034060]
+png file_bytes=245209
+Test Summary: | Pass  Total   Time
+6S costs path |    6      6  18.4s
+path exit 0
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(CairoMakie) = v"0.15.17"
+pkgversion(GLMakie) = v"0.13.17"
+Sys.CPU_NAME = "arrowlake-s"
+Threads.nthreads() = 1
+finite k=1 total=1 added=0 choice=marker pick=2 original=2
+finite k=1 total=1 added=0 choice=marker pick=2 original=2
+finite k=2 total=2 added=1 choice=marker pick=2 original=2
+finite k=3 total=3 added=1 choice=marker pick=2 original=2
+finite k=4 total=3 added=0 choice=budget pick=10 original=2
+finite k=5 total=3 added=0 choice=budget pick=10 original=2
+finite k=6 total=3 added=0 choice=budget pick=10 original=2
+finite k=7 total=3 added=0 choice=budget pick=10 original=2
+finite k=8 total=3 added=0 choice=budget pick=10 original=2
+finite k=8 total=3 added=0 choice=budget pick=10 original=2
+finite k=7 total=3 added=0 choice=budget pick=10 original=2
+finite k=6 total=3 added=0 choice=budget pick=10 original=2
+finite k=5 total=3 added=0 choice=budget pick=10 original=2
+finite k=4 total=3 added=0 choice=budget pick=10 original=2
+finite k=3 total=3 added=0 choice=budget pick=10 original=2
+finite k=2 total=3 added=0 choice=budget pick=10 original=2
+finite k=1 total=3 added=0 choice=budget pick=10 original=2
+24 k=1 shapes=24 new=24 atlas_delta=0 choice=variable pick=69
+24 k=2 shapes=48 new=24 atlas_delta=0 choice=variable pick=70
+24 k=3 shapes=72 new=24 atlas_delta=0 choice=variable pick=70
+24 k=4 shapes=96 new=24 atlas_delta=0 choice=variable pick=70
+24 k=1 shapes=96 new=0 atlas_delta=0 choice=variable pick=69
+24 k=2 shapes=96 new=0 atlas_delta=0 choice=variable pick=70
+24 k=5 shapes=120 new=24 atlas_delta=0 choice=variable pick=71
+24 k=6 shapes=144 new=24 atlas_delta=0 choice=variable pick=71
+24 k=7 shapes=168 new=24 atlas_delta=0 choice=variable pick=72
+24 k=8 shapes=192 new=24 atlas_delta=0 choice=variable pick=72
+24 k=8 shapes=192 new=0 atlas_delta=0 choice=variable pick=72
+24 k=7 shapes=192 new=0 atlas_delta=0 choice=variable pick=72
+24 k=6 shapes=192 new=0 atlas_delta=0 choice=variable pick=71
+24 k=5 shapes=192 new=0 atlas_delta=0 choice=variable pick=71
+24 k=4 shapes=192 new=0 atlas_delta=0 choice=variable pick=70
+24 k=3 shapes=192 new=0 atlas_delta=0 choice=variable pick=70
+24 k=2 shapes=192 new=0 atlas_delta=0 choice=variable pick=70
+24 k=1 shapes=192 new=0 atlas_delta=0 choice=variable pick=69
+zoom=1 ms=14.8951 bytes=470896 error=0.09937702689925842 vertices=183 new_encodings=0 atlas_delta=0 pick=12
+zoom=2 ms=6.1279 bytes=829530 error=0.07767916576860756 vertices=235 new_encodings=0 atlas_delta=0 pick=12
+zoom=4 ms=2.1146 bytes=905661 error=0.09944140576111238 vertices=307 new_encodings=0 atlas_delta=0 pick=12
+zoom=8 ms=2.1350000000000002 bytes=961608 error=0.08840296127385727 vertices=409 new_encodings=0 atlas_delta=0 pick=12
+zoom=1 ms=1.9632 bytes=828561 error=0.09937702689925842 vertices=183 new_encodings=0 atlas_delta=0 pick=12
+Test Summary:    | Pass  Total   Time
+6S costs updates |  104    104  11.0s
+updates exit 0
+2026-12-28T16:18:54.0094729+08:00 exit 0

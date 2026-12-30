@@ -1,0 +1,24 @@
+2026-12-28T16:46:49.3404109+08:00 pid=34932 E:/Julia/juliaup/julia-1.13.5+0.x64.w64.mingw32/bin/julia.exe --startup-file=no --project=. test/phase6s_probe.jl
+VERSION = v"1.13.5"
+pkgversion(Makie) = v"0.24.17"
+pkgversion(GLMakie) = v"0.13.17"
+pkgversion(CairoMakie) = v"0.15.17"
+single (115, 115) Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #90
+single curves=3 images=0
+single (115, 115) Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #90
+array ErrorException No recipe for poly with args: Tuple{Vector{BezierPath}}
+points (115, 115) Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #1
+points curves=0 images=0
+points (115, 115) Mesh{Tuple{GeometryBasics.Mesh{2, Float64, GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}, (:position,), Tuple{Vector{Point{2, Float64}}}, Vector{GeometryBasics.NgonFace{3, GeometryBasics.OffsetInteger{-1, UInt32}}}}}} #1
+open (100, 150) Lines{Tuple{Vector{Point{2, Float64}}}} #31
+open curves=0 images=0
+open (100, 150) Lines{Tuple{Vector{Point{2, Float64}}}} #31
+direct marker k=1 delta=0
+direct marker k=2 delta=24
+direct marker k=3 delta=48
+direct marker k=4 delta=72
+direct marker k=1 delta=72
+direct marker k=2 delta=72
+Test Summary:      | Pass  Total   Time
+6S native backends |   18     18  16.6s
+2026-12-28T16:47:11.7827639+08:00 exit 0
