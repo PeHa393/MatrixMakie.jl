@@ -1,6 +1,29 @@
 # # 柱形与棒棒糖
 #en # Bars and lollipops
 #
+# ## 让柱顶和圆点对齐
+#en ## Align a bar and a dot
+#
+# 两个图元都从格心的零线出发。默认竖直绘制，`height=0.3` 向上走格高的 30%，`width` 按格宽换算，`dotsize` 按短边换算。改成负高度就会向下画。
+#en Both glyphs start at the baseline through the center. With the default vertical direction, `height=0.3` goes up 30% of the cell height. `width` uses cell width and `dotsize` uses the shorter side. Use a negative height to draw downward.
+
+using CairoMakie, MatrixMakie
+
+pair = Figure(size=(460, 190))
+left = Axis(pair[1, 1]; title="Bar", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+right = Axis(pair[1, 2]; title="Lollipop", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+hidedecorations!.((left, right))
+matrixplot!(left, [3;;]; glyph=Bar(), encode=(height=0.3, width=0.42, color=:teal))
+matrixplot!(right, [3;;]; glyph=Lollipop(), encode=(height=0.3, dotsize=0.16, color=:teal))
+pair
+save("bars_pair.png", pair); # hide
+
+# ![同一高度的柱顶与棒棒糖圆点中心对齐](bars_pair.png)
+#en ![The bar top aligns with the center of the dot](../../../../generated/guide/glyphs/bars_pair.png)
+#
+# [查看各图元接受的全部参数](encoding.md)。下面把常量换成逐格取值的规则。
+#en [See all parameters by glyph](encoding.md). Next, replace the constants with rules that read each cell.
+#
 # 8 个配送中心的月度收支以托盘计。入库多于出库时库存增加，记为正值。两者相等时为零。先画柱形看增减，再用棒棒糖突出端点。
 #en Track monthly pallet movements at 8 depots. Positive net flow means more pallets arrived than left. Equal counts give zero. Start with bars for gains and losses, then emphasize endpoints with lollipops.
 #
@@ -10,7 +33,7 @@
 # 模拟入库和出库记录。用最大绝对差作为两侧共同上限，保证 `0` 总是映射到格心。蓝色为净入库，橙色为净出库。
 #en Simulate inbound and outbound counts. Use the largest absolute difference for both limits to keep zero at the cell center. Blue indicates net inflow and orange net outflow.
 
-using CairoMakie, MatrixMakie, Random
+using Random
 
 rng = Xoshiro(614)
 months = split("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec")

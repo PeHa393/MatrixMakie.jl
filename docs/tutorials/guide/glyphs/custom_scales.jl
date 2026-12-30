@@ -1,33 +1,16 @@
-# # 自定义尺度
-#en # Custom scales
+# # 自定义尺度 · 从函数到经验排名
+#en # Custom scales and empirical ranks
 #
-# 比较 8 个服务在 12 个时段的响应延迟。几次突发慢请求会占满线性色板的大部分范围。想知道某个时段在全表中排得有多靠后，可以把毫秒数映射成经验累积分布值。
-#en Compare response times for 8 services across 12 time slots. A few spikes take up most of a linear color scale. To show how a time slot ranks among all observations, map milliseconds to the empirical cumulative distribution.
-#
-# ## 先看线性映射
-#en ## Start with a linear mapping
-#
-# 每格是一个时段请求延迟的第 95 百分位数，单位为毫秒。这里直接模拟这 96 个汇总值。接下来的排名针对这些格子，每格权重相同。
-#en Each cell represents the 95th percentile of request latencies in a time slot, in milliseconds. Simulate these 96 summaries directly. The ranks below give each cell equal weight.
+# 如果只想改变增长速度，给[内置连续尺度](scales.md)传一个函数就够了。下例把 0 到 6 的计数先平方，再换算到 0 到 1。计数 3 对应 `9 / 36 = 0.25`。
+#en To change how fast a value grows, pass a function to the [built-in continuous scale](scales.md). Here we square counts from 0 to 6 before rescaling to 0 through 1. The count 3 maps to `9 / 36 = 0.25`.
 
-using CairoMakie, MatrixMakie, Random
+using CairoMakie, MatrixMakie
 
-rng = Xoshiro(501)
-services = ["Search", "Cart", "Catalog", "Orders", "Login", "Media", "Billing", "Feed"]
-typical = [75, 45, 90, 125, 40, 160, 130, 100]
-latency = round.(Int, typical .* exp.(0.38 .* randn(rng, 8, 12)))
-latency[2, 8] = 1100
-latency[6, 9] = 1800
-D = MatrixData(latency; rownames=services, colnames=string.(8:19, ":00"))
-fig, ax, p = matrixplot(D; encode=(color=:value => Scale(domain=(0, 1800)),),
-    legend=(values=0:300:1800, title="P95 (ms)"),
-    colormap=:magma, axis=(xaxisposition=:top,),
-    figure=(size=(890, 465),), gridvisible=true, gridcolor=:gray90)
-fig
-save("linear.png", fig); # hide
+curve = Scale(x -> x^2; domain=(0, 6))
+@assert MatrixMakie.prepare(curve, [0, 3, 6])(3) == 0.25
 
-# ![两次延迟尖峰在深色矩阵中格外明亮，常规时段颜色相近](linear.png)
-#en ![Two bright spikes dominate the linear heatmap and routine readings have similar colors.](../../../../generated/guide/glyphs/linear.png)
+# 只换输入单位时用 `Source(:value, x -> x / 60)`。只想直接选颜色时用[单通道函数](encoding.md)。如果要回答“有多少读数小于或等于这一格”，就需要先看整批数据，再给单个读数算排名。
+#en Use `Source(:value, x -> x / 60)` to change input units, or a [channel function](encoding.md) to pick colors directly. To find the fraction of readings at or below a cell, first examine the full sample and then rank each reading.
 #
 # ## 准备尺度并映射一个观测
 #en ## Prepare the scale and map one observation
@@ -57,6 +40,50 @@ empty_rank = MatrixMakie.prepare(EmpiricalRank(), Float64[])
 
 # 配置用独立类型。直接写 `:value => f` 且 `f` 是普通函数时，包会使用 `Scale(f)`。只有需要依赖整批观测的规则，才需要像这里一样保存准备结果。
 #en Use a distinct configuration type. A plain function in `:value => f` is interpreted as `Scale(f)`. Store a prepared result like this when a rule depends on the entire sample.
+#
+# 四个读数里有三个不超过 60，所以两个 60 都对应 0.75。到这里已经能画图了。先显式指定 `colorrange`，下一步再让尺度向颜色条提供范围和刻度。
+#en Three of the four readings are at or below 60. Both occurrences of 60 map to 0.75. You can already plot the result by supplying `colorrange` explicitly. Later the scale will supply bounds and ticks for a colorbar.
+
+sample, _, ranked = matrixplot([40 60 60 180];
+    encode=(color=:value => EmpiricalRank(),), colorrange=(0, 1),
+    colormap=:magma, gridvisible=true, figure=(size=(490, 160),))
+@assert ranked.encoded[].colors ≈ [0.25, 0.75, 0.75, 1] # hide
+sample
+save("rank_sample.png", sample); # hide
+
+# ![四个读数 40、60、60、180，两个相同的中间值颜色相同](rank_sample.png)
+#en ![Four readings of 40, 60, 60 and 180. The two middle cells have the same color.](../../../../generated/guide/glyphs/rank_sample.png)
+#
+# ## 案例 · 响应延迟
+#en ## Response times
+#
+# 比较 8 个服务在 12 个时段的响应延迟。几次突发慢请求会占满线性色板的大部分范围。想知道某个时段在全表中排得有多靠后，可以把毫秒数映射成经验累积分布值。
+#en Compare response times for 8 services across 12 time slots. A few spikes take up most of a linear color scale. To show how a time slot ranks among all observations, map milliseconds to the empirical cumulative distribution.
+#
+# ## 先看线性映射
+#en ## Start with a linear mapping
+#
+# 每格是一个时段请求延迟的第 95 百分位数，单位为毫秒。这里直接模拟这 96 个汇总值。接下来的排名针对这些格子，每格权重相同。
+#en Each cell represents the 95th percentile of request latencies in a time slot, in milliseconds. Simulate these 96 summaries directly. The ranks below give each cell equal weight.
+
+using Random
+
+rng = Xoshiro(501)
+services = ["Search", "Cart", "Catalog", "Orders", "Login", "Media", "Billing", "Feed"]
+typical = [75, 45, 90, 125, 40, 160, 130, 100]
+latency = round.(Int, typical .* exp.(0.38 .* randn(rng, 8, 12)))
+latency[2, 8] = 1100
+latency[6, 9] = 1800
+D = MatrixData(latency; rownames=services, colnames=string.(8:19, ":00"))
+fig, ax, p = matrixplot(D; encode=(color=:value => Scale(domain=(0, 1800)),),
+    legend=(values=0:300:1800, title="P95 (ms)"),
+    colormap=:magma, axis=(xaxisposition=:top,),
+    figure=(size=(890, 465),), gridvisible=true, gridcolor=:gray90)
+fig
+save("linear.png", fig); # hide
+
+# ![两次延迟尖峰在深色矩阵中格外明亮，常规时段颜色相近](linear.png)
+#en ![Two bright spikes dominate the linear heatmap and routine readings have similar colors.](../../../../generated/guide/glyphs/linear.png)
 #
 # ## 描述输入域、输出范围和颜色条
 #en ## Describe bounds and colorbar ticks
@@ -117,6 +144,9 @@ save("rank_update.png", fig2); # hide
 
 # ![复测两处延迟后，颜色条最大毫秒刻度和矩阵颜色一起更新](rank_update.png)
 #en ![The largest tick and matrix colors update after retesting both spikes.](../../../../generated/guide/glyphs/rank_update.png)
+#
+# 回顾[如何在映射里使用尺度](encoding.md)，或继续了解[连续颜色条](../legends/colorbars.md)的刻度和标签。
+#en Review [using scales in a mapping](encoding.md) or explore ticks and labels on [continuous colorbars](../legends/colorbars.md).
 #
 # API 速查　[`MatrixMakie.prepare`](@ref) · [`MatrixMakie.domain`](@ref) · [`MatrixMakie.outputrange`](@ref) · [`MatrixMakie.get_ticks`](@ref) · [`MatrixMakie.get_ticklabels`](@ref)
 #en API reference　[`MatrixMakie.prepare`](@ref) · [`MatrixMakie.domain`](@ref) · [`MatrixMakie.outputrange`](@ref) · [`MatrixMakie.get_ticks`](@ref) · [`MatrixMakie.get_ticklabels`](@ref)

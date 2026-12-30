@@ -100,6 +100,14 @@
 /* Keep the language menu in the top bar on smaller screens too. */
 .VPNavBar .VPNavBarTranslations { display: flex; align-items: center; }
 .VPNavBarExtra .translations { display: none; }
+@media (max-width: 959px) {
+  /* Keep the language switcher within reach while reading a section. */
+  .Layout:has(.VPDoc) > .VPNav { position: sticky; }
+  .Layout:has(.VPDoc) > .VPLocalNav { top: var(--vp-nav-height); }
+  .VPLocalNav .VPLocalNavOutlineDropdown .items {
+    max-height: calc(100dvh - var(--vp-nav-height) - 86px);
+  }
+}
 @media (min-width: 768px) and (max-width: 959px) {
   .VPNavBar :is(.VPNavBarMenu, .VPNavBarExtra) { display: none; }
   .VPNavBar .VPNavBarHamburger { display: flex; }

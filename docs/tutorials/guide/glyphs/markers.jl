@@ -1,6 +1,29 @@
 # # 气泡与标记
 #en # Bubbles and markers
 #
+# ## 固定直径，再换形状
+#en ## Set a diameter and change the shape
+#
+# `Bubble()` 的 `size` 控制直径，`Marker` 还可以换形状和旋转。纯数值大小按格子短边的比例解释，旋转角用弧度。把 `:diamond` 换成[从 SVG 得到的路径](custom_glyphs.md)就能使用自己的轮廓。
+#en `size` controls the diameter of a `Bubble()`. A `Marker` also accepts a shape and rotation. Numeric sizes are fractions of the shorter cell side and angles are in radians. Replace `:diamond` with a [path imported from SVG](custom_glyphs.md) to draw your own outline.
+
+using CairoMakie, MatrixMakie
+
+pair = Figure(size=(460, 190))
+left = Axis(pair[1, 1]; title="Bubble", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+right = Axis(pair[1, 2]; title="Marker", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+hidedecorations!.((left, right))
+matrixplot!(left, [3;;]; glyph=Bubble(), encode=(size=0.6, color=:teal))
+matrixplot!(right, [3;;]; glyph=Marker(:diamond), encode=(size=0.6, color=:teal))
+pair
+save("markers_pair.png", pair); # hide
+
+# ![同样大小参数下的圆和菱形](markers_pair.png)
+#en ![A circle and a diamond with the same size setting](../../../../generated/guide/glyphs/markers_pair.png)
+#
+# [查看各图元接受的全部参数](encoding.md)。下面把常量换成逐格取值的规则。
+#en [See all parameters by glyph](encoding.md). Next, replace the constants with rules that read each cell.
+#
 # 同一批风速观测有两种读法。用气泡比较大风小时数，用三角标记表示气流去向和平均风速。两张图使用同一套站点和月份，便于对照。
 #en Read the same wind observations in two ways. Compare hours of strong wind with bubbles, then show the direction of travel and mean speed with triangles. Both views share the same stations and months.
 #
@@ -10,7 +33,7 @@
 # 模拟 8 个风站 12 个月的摘要。`hours` 是风速达到 10 m/s 的小时数，`speed` 是月平均风速，`bearing` 是气流吹向的方位角，从正北开始顺时针计量。
 #en Simulate summaries for 8 stations over 12 months. `hours` counts hours at or above 10 m/s. `speed` is mean speed in m/s. `bearing` is the direction the air moves **toward**, measured clockwise from north.
 
-using CairoMakie, MatrixMakie, Random
+using Random
 
 rng = Xoshiro(91)
 months = split("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec")

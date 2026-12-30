@@ -11,9 +11,14 @@ tutorials = [
         "从计数到气泡图" => "bubbles",
     ],
     ("API 解说" => "guide") => [
+        ("矩阵数据与上下文" => "guide/contexts") => [
+            "从矩阵到图层" => "guide/contexts/objects",
+            "单元格与行列元数据" => "guide/contexts/metadata",
+            "数据源与上下文" => "guide/contexts/sources",
+            "实例 · 行列元数据与稀疏矩阵" => "guide/axes/data",
+        ],
         ("布局、网格与坐标轴" => "guide/axes") => [
             "建图与叠层" => "guide/axes/layers",
-            "矩阵与行列元数据" => "guide/axes/data",
             "行列布局" => "guide/axes/layout",
             "坐标轴、刻度与网格" => "guide/axes/grid",
             "分块查询与条件式边框" => "guide/axes/blocks",
@@ -23,19 +28,21 @@ tutorials = [
             "更新、显隐与删除" => "guide/axes/updates",
             "鼠标定位与图元拾取" => "guide/axes/picking",
         ],
-        ("图元与映射" => "guide/glyphs") => [
-            "图元选型图鉴" => "builtin_glyphs",
-            "选择单元格" => "guide/glyphs/masks",
-            "从数据到图元参数" => "guide/glyphs/encoding",
-            "连续、分类与分箱尺度" => "guide/glyphs/scales",
+        ("图元与样式" => "guide/glyphs") => [
+            "图元 · 从 Makie 到 Pen" => "guide/glyphs/custom_glyphs",
             "局部坐标与尺寸" => "guide/glyphs/units",
-            "颜色、样式与缺失值" => "guide/glyphs/styles",
+            "图元选型图鉴" => "builtin_glyphs",
             "色块与文字" => "guide/glyphs/tiles",
             "气泡与标记" => "guide/glyphs/markers",
             "柱形与棒棒糖" => "guide/glyphs/bars",
             "扇形与仪表盘" => "guide/glyphs/sectors",
-            "自定义图元" => "guide/glyphs/custom_glyphs",
-            "自定义尺度" => "guide/glyphs/custom_scales",
+            "颜色、样式与缺失值" => "guide/glyphs/styles",
+        ],
+        ("掩膜、映射与尺度" => "guide/mappings") => [
+            "掩膜 · 选择哪些格子" => "guide/glyphs/masks",
+            "映射 · 读懂 encode" => "guide/glyphs/encoding",
+            "内置尺度 · 如何选和用" => "guide/glyphs/scales",
+            "自定义尺度 · 从函数到经验排名" => "guide/glyphs/custom_scales",
         ],
         ("图例与颜色条" => "guide/legends") => [
             "选择与放置图例" => "guide/legends/placement",

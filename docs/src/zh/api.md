@@ -2,6 +2,11 @@
 
 | 任务 | 接口与参数 | 教程与案例 |
 |---|---|---|
+| 组织与读取数据 | [`MatrixData`](@ref) · [`MatrixLayout`](@ref) · [`MatrixPlot`](@ref) · [`cellat`](@ref) | [图层与绑定](generated/guide/contexts/objects.md) · [单元格字段](generated/guide/contexts/metadata.md) · [数据源](generated/guide/contexts/sources.md) |
+| 画图元 | `glyph` · [`MatrixMakie.resolve`](@ref) · [`cs`](@ref) | [Makie、SVG 与 Pen](generated/guide/glyphs/custom_glyphs.md) · [图鉴](generated/builtin_glyphs.md) · [双弧表盘](generated/cases/custom/glyphs.md) |
+| 选格 | `mask` · [`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref) · [`Nonzero`](@ref) · [`Where`](@ref) | [掩膜](generated/guide/glyphs/masks.md) · [组合条件](generated/cases/custom/masks.md) |
+| 映射参数 | `encode` · [`Source`](@ref) | [语法与通道](generated/guide/glyphs/encoding.md) · [自定义映射](generated/cases/custom/mappings.md) |
+| 选尺度 | [`Scale`](@ref) · [`Levels`](@ref) · [`Bins`](@ref) · [`MatrixMakie.prepare`](@ref) | [内置尺度](generated/guide/glyphs/scales.md) · [自定义尺度](generated/guide/glyphs/custom_scales.md) |
 | 取块和定位 | [`rowblocks`](@ref) · [`colblocks`](@ref) · [`matrixblocks`](@ref) · [`blockanchor`](@ref) | [块索引](generated/guide/axes/blocks.md) · [用途分组](generated/cases/layout/blocks.md) · [子表重算](generated/cases/layout/annotations.md) |
 | 选框 | [`matrixplot`](@ref) · [`matrixgrid!`](@ref) (`blockvisible`, `blockmask`) · [`Where`](@ref) | [网格](generated/guide/axes/grid.md) · [块谓词](generated/guide/axes/blocks.md) · [单元格](generated/guide/glyphs/masks.md) |
 | 设置距离 | [`MatrixLayout`](@ref) (`rowgap`, `colgap`) · [`LevelGaps`](@ref) | [布局](generated/guide/axes/layout.md) · [分类间距](generated/guide/axes/gaps.md) · [树](generated/cases/layout/trees.md) |

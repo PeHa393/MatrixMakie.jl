@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { defineConfig } from 'vitepress'
 
 // DocumenterVitepress emits the two language groups in the order set by make.jl.
@@ -35,11 +37,30 @@ function navigation(locale) {
   return { nav, sidebar }
 }
 
+// Documenter writes the original, language-specific IDs into both Markdown files.
+function sections(file: string) {
+  const markdown = readFileSync(file, 'utf8')
+  return [...markdown.matchAll(/^(#{2,6}) .+ \{#([^}\r\n]+)\}$/gm)]
+    .map(([, level, id]) => ({ level, id }))
+}
+
 export default defineConfig({
   title: 'REPLACE_ME_DOCUMENTER_VITEPRESS',
   base: pages.base,
   outDir: 'REPLACE_ME_DOCUMENTER_VITEPRESS',
   head: [['link', { rel: 'icon', href: pages.base + 'logo.png' }]],
+  transformPageData(page, { siteConfig }) {
+    const path = page.relativePath.replace(/^zh\//, '')
+    if (!path.startsWith('generated/')) return
+    const en = sections(join(siteConfig.srcDir, path))
+    const zh = sections(join(siteConfig.srcDir, 'zh', path))
+    // Each Literate tutorial emits the same section hierarchy in both languages.
+    if (en.length !== zh.length || en.some((h, i) => h.level !== zh[i].level)) {
+      throw new Error(`Mismatched English and Chinese sections in ${path}`)
+    }
+    const [from, to] = page.relativePath === path ? [en, zh] : [zh, en]
+    page.frontmatter.sectionLinks = Object.fromEntries(from.map((h, i) => [h.id, to[i].id]))
+  },
   markdown: {
     config(md) {
       // Documenter resolves @ref to the original API page even inside the English copy.

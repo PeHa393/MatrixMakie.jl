@@ -1,13 +1,37 @@
 # # 色块与文字
 #en # Tiles and text
 #
+# ## 用一个色块托住数字
+#en ## Put a label on a tile
+#
+# `[3;;]` 是只有一个格子的矩阵。`Tile()` 铺满整格，`NumberGlyph()` 默认把文字放在格心。`fontsize` 按逻辑像素计，`text` 直接接收要显示的字符串。
+#en `[3;;]` is a one-cell matrix. `Tile()` fills the cell and `NumberGlyph()` centers the label by default. Set `fontsize` in logical pixels and pass the display string to `text`.
+
+using CairoMakie, MatrixMakie
+
+pair = Figure(size=(460, 190))
+left = Axis(pair[1, 1]; title="Tile", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+right = Axis(pair[1, 2]; title="Tile + NumberGlyph", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+hidedecorations!.((left, right))
+matrixplot!(left, [3;;]; glyph=Tile(), encode=(color=:teal,))
+right_plot = matrixplot!(right, [3;;]; glyph=Tile(), encode=(color=:teal,))
+matrixplot!(right_plot; glyph=NumberGlyph(), encode=(text="3", fontsize=30, color=:white))
+pair
+save("tiles_pair.png", pair); # hide
+
+# ![青色方格，右边一格加上白色数字 3](tiles_pair.png)
+#en ![Teal tiles with a white 3 added on the right](../../../../generated/guide/glyphs/tiles_pair.png)
+#
+# [查看各图元接受的全部参数](encoding.md)。下面把常量换成逐格取值的规则。
+#en [See all parameters by glyph](encoding.md). Next, replace the constants with rules that read each cell.
+#
 # 比较 8 个站点的月均温。先用默认热图看季节变化，再固定温度范围，叠加保留一位小数的温度。这里用模拟数据，列从一月排到十二月。
 #en Compare monthly mean temperatures at 8 stations. First inspect seasonality on a default heatmap, then fix the temperature range and overlay readings to one decimal place. The simulated data run from January to December.
 #
 # ## 默认热图
 #en ## Default heatmap
 
-using CairoMakie, MatrixMakie, Random, Printf
+using Random, Printf
 
 rng = Xoshiro(80)
 months = split("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec")

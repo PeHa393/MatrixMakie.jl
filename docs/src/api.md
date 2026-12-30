@@ -2,6 +2,11 @@
 
 | Task | API and arguments | Guides and examples |
 |---|---|---|
+| Organize and read data | [`MatrixData`](@ref) · [`MatrixLayout`](@ref) · [`MatrixPlot`](@ref) · [`cellat`](@ref) | [Layers and bindings](generated/guide/contexts/objects.md) · [Cell fields](generated/guide/contexts/metadata.md) · [Data sources](generated/guide/contexts/sources.md) |
+| Draw a glyph | `glyph` · [`MatrixMakie.resolve`](@ref) · [`cs`](@ref) | [Makie, SVG and Pen](generated/guide/glyphs/custom_glyphs.md) · [Gallery](generated/builtin_glyphs.md) · [Double arc](generated/cases/custom/glyphs.md) |
+| Select cells | `mask` · [`Upper`](@ref) · [`Lower`](@ref) · [`Diag`](@ref) · [`Nonzero`](@ref) · [`Where`](@ref) | [Masks](generated/guide/glyphs/masks.md) · [Combine conditions](generated/cases/custom/masks.md) |
+| Map parameters | `encode` · [`Source`](@ref) | [Syntax and channels](generated/guide/glyphs/encoding.md) · [Custom mappings](generated/cases/custom/mappings.md) |
+| Choose a scale | [`Scale`](@ref) · [`Levels`](@ref) · [`Bins`](@ref) · [`MatrixMakie.prepare`](@ref) | [Built-in scales](generated/guide/glyphs/scales.md) · [Custom scales](generated/guide/glyphs/custom_scales.md) |
 | Locate blocks | [`rowblocks`](@ref) · [`colblocks`](@ref) · [`matrixblocks`](@ref) · [`blockanchor`](@ref) | [Queries](generated/guide/axes/blocks.md) · [Families](generated/cases/layout/blocks.md) · [Subsets](generated/cases/layout/annotations.md) |
 | Choose outlines | [`matrixplot`](@ref) · [`matrixgrid!`](@ref) (`blockvisible`, `blockmask`) · [`Where`](@ref) | [Grids](generated/guide/axes/grid.md) · [Block predicates](generated/guide/axes/blocks.md) · [Cells](generated/guide/glyphs/masks.md) |
 | Set spacing | [`MatrixLayout`](@ref) (`rowgap`, `colgap`) · [`LevelGaps`](@ref) | [Layout](generated/guide/axes/layout.md) · [Categories](generated/guide/axes/gaps.md) · [Trees](generated/cases/layout/trees.md) |

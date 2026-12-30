@@ -60,6 +60,8 @@ Get-NetTCPConnection -LocalPort $port -State Listen -ErrorAction SilentlyContinu
 2. 已有页面直接编辑即可。新增页面时，在 [make.jl](make.jl) 的 `tutorials` 对应分组中登记 `"中文标题" => "相对路径（无扩展名）"`。分组写成 `("中文标题" => "分组页路径") => [子页面…]`。中文标题与脚本首行一致，英文标题取自脚本的英文一级标题。两种语言共用顺序、路径和示例代码。
 3. 重新运行 `julia --project=docs docs/make.jl`，再启动预览。示例只在中文页执行一次。英文页使用相对路径引用中文页生成的图片，例如 `start/first_heatmap.jl` 中用 `../../../generated/start/heatmap.png`，构建时由 `make.jl` 转为 `../../zh/generated/start/heatmap.png`。
 
+**双语小节定位**　同一篇教程的中英文小节应按相同顺序和层级成对编写，标题可以分别翻译。VitePress 构建时会将两版二级及以下标题的锚点一一配对。如果构建报 `Mismatched English and Chinese sections`，检查对应脚本中是否漏了标题或写错了 `#` 的数量。调整标题后，分别用页内目录和手动滚动进入小节，切换语言并切回，检查标题和网址中的锚点是否对应。
+
 例如，下面的代码适用于在 `tutorials/` 根目录新增且登记为 `"第一张热图" => "heatmap"` 的 `heatmap.jl`。
 
 ```julia

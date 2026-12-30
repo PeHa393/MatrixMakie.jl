@@ -1,5 +1,113 @@
-# # 从数据到图元参数
-#en # Mapping data to glyph parameters
+# # 映射 · 读懂 encode
+#en # Mappings with encode
+#
+# 从 `encode=(size=:value => Scale(),)` 读起。对 `Bubble()` 来说，这句话的意思是“读取主矩阵中的数，用连续尺度换算成气泡直径”。把它拆开看，再加一个颜色通道。
+#en Start with `encode=(size=:value => Scale(),)`. For a `Bubble()` this reads “take the number in the main matrix and use a continuous scale to set the diameter.” Read it from the outside in, then add a color channel.
+#
+# | 写法 | 左边 | 右边 |
+# |---|---|---|
+# | `encode=(…, )` | 绘图函数的关键字参数 | 一组带名字的规则，叫作命名元组。只有一项也要留逗号，如 `(color=:teal,)` |
+# | `size=…` | 图元的一个参数，称为通道 | 给该通道的值或取值规则。这里的 `=` 给字段指定值，判断相等用 `==` |
+# | `:value => Scale()` | 数据源。`:value` 是 [`Source(:value)`](../contexts/sources.md#三种-Source-写法) 的简写 | 尺度。Julia 的 `=>` 把两边组成一个 `Pair`，在这里表示数据源与尺度配对 |
+# | `c -> c.value` | 匿名函数的形参 `c`，在通道里接收[当前单元格](../contexts/metadata.md#从-c-读取数据) | 函数体，直接算出该格的参数值 |
+#en | Expression | Left | Right |
+#en |---|---|---|
+#en | `encode=(…, )` | A keyword of the plotting function | A named tuple of rules. Keep the comma for a single field, as in `(color=:teal,)` |
+#en | `size=…` | A glyph parameter, called a channel | Its value or a rule for computing it. Here `=` sets a field. Use `==` to test equality |
+#en | `:value => Scale()` | A source. Here `:value` stands for [`Source(:value)`](../contexts/sources.md#Three-ways-to-write-a-Source) | A scale. Julia's `=>` creates a `Pair` that couples the source to the scale |
+#en | `c -> c.value` | An anonymous function’s argument. In a channel, `c` receives the [current cell](../contexts/metadata.md#Read-data-from-c) | The body returns a value for this cell |
+#
+# 在 `=>` 右边可以[选用内置尺度](scales.md)，也可以[写自定义尺度](custom_scales.md)。下面用[快速上手](../../bubbles.md)的订单表，直径由计数的平方根决定，颜色由单元格函数决定。
+#en On the right of `=>`, [choose a built-in scale](scales.md) or [write a custom scale](custom_scales.md). Using the [quick start counts](../../bubbles.md), let the square root of the count determine diameter and a cell function choose the fill.
+
+using CairoMakie, MatrixMakie
+
+A = [2 0 6; 1 4 3]
+diameter = Scale(sqrt; domain=(0, 6), range=(0, 0.85))
+fig0, ax0, orders = matrixplot(A; glyph=Bubble(),
+    encode=(size=:value => diameter, color=c -> c.value >= 5 ? :orange : :teal),
+    gridvisible=true, gridcolor=:gray85, figure=(size=(510, 300),))
+@assert orders.encoded[].sizes[6] ≈ 0.85 * sqrt(3/6) # hide
+fig0
+save("order_channels.png", fig0); # hide
+
+# ![六笔订单对应最大的橙色气泡，三笔订单对应右下角的青色气泡。零订单的直径为零](order_channels.png)
+#en ![Six orders produce the largest orange bubble. Three orders give a teal bubble at bottom right. Zero orders give zero diameter.](../../../../generated/guide/glyphs/order_channels.png)
+#
+# 第 2 行第 3 列的计数是 3，直径占短边的 `0.85 × √(3/6) ≈ 0.601`。因为 3 小于 5，函数返回 `:teal`。把整条颜色规则换成 `color=:teal`，最大的气泡也会变青。这里的零值通过了掩膜，直径为零使它看起来是空的。
+#en Row 2, column 3 holds 3. Its diameter spans `0.85 × √(3/6) ≈ 0.601` of the short side. Since 3 is below 5, the function returns `:teal`. Replace the color rule with `color=:teal` to make the largest bubble teal too. The zero passes the mask but has zero diameter.
+#
+# ## 右边能写什么
+#en ## What goes on the right
+#
+# - **常量**　`color=:teal` 把符号当颜色使用。单独写 `:value` 也只是符号，读取矩阵要把它放在 `=>` 左边或写成 `c.value`。
+# - **单通道函数**　`size=c -> c.value / 8` 直接返回直径比例。若颜色函数直接返回数值，另设 [`colorrange`](styles.md)。
+# - **源与尺度**　`:value => sqrt` 展开是 `Source(:value) => Scale(sqrt)`。`Source(:value, f)` 先把原始单值传给 `f`，`Source(c -> …)` 可以组合多张矩阵和行列属性，`Scale(f)` 则对观测与输入域端点一起做变换。
+#en - **Constant**　`color=:teal` uses the symbol as a color. A bare `:value` is also just a symbol. To read the matrix, put it to the left of `=>` or use `c.value`.
+#en - **Channel function**　`size=c -> c.value / 8` returns the diameter fraction directly. A numeric color function also needs [`colorrange`](styles.md).
+#en - **Source and scale**　`:value => sqrt` expands to `Source(:value) => Scale(sqrt)`. `Source(:value, f)` feeds a raw value to `f`, while `Source(c -> …)` can combine matrices and metadata. `Scale(f)` transforms observations and domain endpoints together.
+#
+# 整组 `encode` 还接受一个返回命名元组的函数，或一个输出整组参数的“源与尺度”配对。下面的公交例演示这两种用法。更新 `encode` 时要把想保留的规则一起传入。
+#en For the whole `encode` argument you can also supply a function returning a named tuple or a source–scale pair that produces all fields together. The bus example below covers both forms. Include every rule you want to keep when updating `encode`.
+#
+# ## 左边能写哪些通道
+#en ## Available channels by glyph
+#
+# 每行列出一个内置图元允许的全部字段。比如 `Bubble()` 固定画圆，想改变形状就用 `Marker(:diamond)`。`glyph`、[`mask`](masks.md) 和 `colormap` 与 `encode` 同级，`domain` 和 `range` 写在 `Scale` 里。
+#en Each row lists all accepted fields for one built-in glyph. A `Bubble()` is circular. Choose `Marker(:diamond)` to change the shape. `glyph`, [`mask`](masks.md) and `colormap` sit alongside `encode`. Pass `domain` and `range` to `Scale`.
+#
+# | 图元 | `encode` 接受的通道名 |
+# |---|---|
+# | [`Tile`](tiles.md) | `color` |
+# | [`NumberGlyph`](tiles.md) | `text`、`fontsize`、`align`、`color` |
+# | [`Bubble`](markers.md) | `size`、`color`、`strokecolor`、`strokewidth` |
+# | [`Marker`](markers.md) | `size`、`color`、`strokecolor`、`strokewidth`、`marker`、`rotation` |
+# | [`Sector`](sectors.md) | `fraction`、`radius`、`startangle`、`clockwise`、`color`、`strokecolor`、`strokewidth` |
+# | [`Bar`](bars.md) | `direction`、`height`、`width`、`color`、`strokecolor`、`strokewidth`、`baselinecolor`、`baselinewidth`、`baselinelength`、`baselinestyle` |
+# | [`Lollipop`](bars.md) | `direction`、`height`、`dotsize`、`marker`、`color`、`linecolor`、`linewidth`、`strokecolor`、`strokewidth`、`baselinecolor`、`baselinewidth`、`baselinelength`、`baselinestyle` |
+# | [`Dial`](sectors.md) | `angle`、`radius`、`startangle`、`endangle`、`arccolor`、`arcwidth`、`needleratio`、`color`、`linewidth`、`dotsize` |
+#en | Glyph | Channels accepted by `encode` |
+#en |---|---|
+#en | [`Tile`](tiles.md) | `color` |
+#en | [`NumberGlyph`](tiles.md) | `text`, `fontsize`, `align`, `color` |
+#en | [`Bubble`](markers.md) | `size`, `color`, `strokecolor`, `strokewidth` |
+#en | [`Marker`](markers.md) | `size`, `color`, `strokecolor`, `strokewidth`, `marker`, `rotation` |
+#en | [`Sector`](sectors.md) | `fraction`, `radius`, `startangle`, `clockwise`, `color`, `strokecolor`, `strokewidth` |
+#en | [`Bar`](bars.md) | `direction`, `height`, `width`, `color`, `strokecolor`, `strokewidth`, `baselinecolor`, `baselinewidth`, `baselinelength`, `baselinestyle` |
+#en | [`Lollipop`](bars.md) | `direction`, `height`, `dotsize`, `marker`, `color`, `linecolor`, `linewidth`, `strokecolor`, `strokewidth`, `baselinecolor`, `baselinewidth`, `baselinelength`, `baselinestyle` |
+#en | [`Dial`](sectors.md) | `angle`, `radius`, `startangle`, `endangle`, `arccolor`, `arcwidth`, `needleratio`, `color`, `linewidth`, `dotsize` |
+#
+# 自定义图元使用函数分号后的关键字。例如[水滴 `stamp!`](custom_glyphs.md) 接受 `height`、`color` 和 `outline`。还可以用[一个函数算出三个角度](../../cases/custom/mappings.md)。
+#en Custom glyphs use the keywords after the semicolon in the function signature. The [`stamp!` drop](custom_glyphs.md) takes `height`, `color` and `outline`. You can also [compute three angles in one function](../../cases/custom/mappings.md).
+#
+# ## 掩膜与统计范围
+#en ## Masks and statistical scope
+#
+# 给气泡固定直径，只让计数控制填色。先隐藏零订单，再从统计样本中排除零。观察计数 3 的色板位置。
+#en Fix the diameter and map only the fill. Hide zero orders first, then exclude zeros from the statistical sample. Watch the palette position of the count 3.
+
+Makie.update!(orders; encode=(color=:value => Scale(),))
+@assert length(orders.encoded[].cells) == 6 && orders.encoded[].colors[end] ≈ 0.5 # hide
+Makie.update!(orders; mask=Nonzero(:value))
+@assert length(orders.encoded[].cells) == 5 && orders.encoded[].colors[end] ≈ 0.5 # hide
+nonzero_counts = Source(:value; scope=:nonzero)
+Makie.update!(orders; encode=(color=nonzero_counts => Scale(),))
+@assert length(orders.encoded[].cells) == 5 && orders.encoded[].colors[end] ≈ 0.4 # hide
+nothing # hide
+
+# | 操作 | 选中格数 | 自动输入域 | 3 的色板位置 |
+# |---|---:|---|---|
+# | 全表着色 | 6 | 0 到 6 | 0.5 |
+# | 只改 `mask` | 5 | 0 到 6 | 0.5 |
+# | 再改 `scope` | 5 | 1 到 6 | (3 − 1) / (6 − 1) = 0.4 |
+#en | Change | Cells | Automatic domain | Palette position of 3 |
+#en |---|---:|---|---|
+#en | Color all cells | 6 | 0 to 6 | 0.5 |
+#en | Change only `mask` | 5 | 0 to 6 | 0.5 |
+#en | Then change `scope` | 5 | 1 to 6 | (3 − 1) / (6 − 1) = 0.4 |
+#
+# ## 案例 · 班车人数与晚点时间
+#en ## Passenger counts and delays
 #
 # 同一班车可以同时看载客量和晚点时间。用面积表示人数，用颜色表示晚点分钟数，再标出接近满载的班次。每个视觉参数都是一个通道，`encode` 指定这些通道怎样取值。
 #en Show passenger counts and delays for the same departures. Map counts to area and minutes late to color, then flag departures near capacity. Each visual parameter is a channel. `encode` specifies where its value comes from.
@@ -10,7 +118,7 @@
 # 模拟 8 条线路各 12 个整点班次。`:value` 和 `:delay` 每格各有一个数，`capacity` 每条线路只有一个数。`c.value` 是 `c.data.value` 的简写。
 #en Simulate 12 hourly departures on each of 8 routes. `:value` and `:delay` have one entry per cell. `capacity` has one entry per route. `c.value` is shorthand for `c.data.value`.
 
-using CairoMakie, MatrixMakie, Random
+using Random
 
 rng = Xoshiro(32)
 capacity = [55, 80, 65, 90, 55, 70, 80, 65]

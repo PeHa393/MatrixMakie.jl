@@ -1,5 +1,76 @@
-# # 连续、分类与分箱尺度
-#en # Continuous, categorical and binned scales
+# # 内置尺度 · 如何选和用
+#en # Choosing a built-in scale
+#
+# 在[映射](encoding.md)里，`=>` 左边的[数据源](../contexts/sources.md#三种-Source-写法)给出观测，右边的尺度把观测换成图元能用的值。先问你希望读者比较两个数、辨认类别，还是判断是否达标。
+#en In a [mapping](encoding.md), the [source](../contexts/sources.md#Three-ways-to-write-a-Source) to the left of `=>` supplies an observation. The scale on the right turns it into a glyph parameter. Choose a scale based on what you want readers to compare.
+#
+# | 任务 | 写在 `encode` 里的规则 | 读一个值 |
+# |---|---|---|
+# | 连续换算 `Scale` | `color=:value => Scale(domain=(0, 6))` | 3 在色板中点 |
+# | 精确分类 `Levels` | `marker=:kind => Levels(:local => :circle, :hub => :diamond)` | 名为 `kind` 的矩阵中，`:hub` 对应菱形 |
+# | 阈值分档 `Bins` | `color=:value => Bins([5], [:teal, :orange])` | 4 是青色，5 已是橙色 |
+#en | Task | Rule inside `encode` | Read a value |
+#en |---|---|---|
+#en | Continuous · `Scale` | `color=:value => Scale(domain=(0, 6))` | 3 sits halfway along the palette |
+#en | Exact categories · `Levels` | `marker=:kind => Levels(:local => :circle, :hub => :diamond)` | A `:hub` in the matrix named `kind` gives a diamond |
+#en | Thresholds · `Bins` | `color=:value => Bins([5], [:teal, :orange])` | 4 is teal and 5 is already orange |
+#
+# 用同一张订单表试三种规则。`Levels` 内的每个 `=>` 把一个类别配给一个输出。`Bins` 和映射页的颜色函数给出同样的分界，等于阈值时进入右边一档。
+#en Try all three on the same order table. Each `=>` inside `Levels` pairs a category with its output. `Bins` uses the same boundary as the color function on the mappings page. An exact threshold enters the bin on its right.
+
+using CairoMakie, MatrixMakie
+
+A = [2 0 6; 1 4 3]
+kind_by_cell = [:local :hub :local; :hub :local :hub]
+diameter = Scale(domain=(0, 6), range=(0.2, 0.8))
+symbols = Levels(:local => :circle, :hub => :diamond)
+fills = Bins([5], [:teal, :orange])
+fig0, ax0, orders = matrixplot((value=A, kind=kind_by_cell); glyph=Marker(:circle),
+    encode=(size=:value => diameter, marker=:kind => symbols, color=:value => fills),
+    gridvisible=true, gridcolor=:gray85, figure=(size=(510, 300),))
+@assert fills(4) == :teal && fills(5) == :orange
+@assert symbols(:hub) == :diamond && orders.encoded[].params[6].size ≈ 0.5 # hide
+fig0
+save("three_scales.png", fig0); # hide
+
+# ![大小随计数连续变化，两类门店用圆和菱形表示，右上角的 6 单独进入橙色档](three_scales.png)
+#en ![Size varies continuously with count. Circles and diamonds identify store types. Only the 6 at top right is orange.](../../../../generated/guide/glyphs/three_scales.png)
+#
+# 右下角的 3 是菱形，大小位于 0.2 与 0.8 之间的正中，填色为青色。零订单也有 0.2 的大小，因为这里特意给 `range` 留了下限。想改用全表排名，见[自定义尺度](custom_scales.md)。
+#en The 3 at bottom right is a teal diamond halfway between sizes 0.2 and 0.8. A zero still has size 0.2 because we set a lower bound on `range`. For a rank across the full table, see [custom scales](custom_scales.md).
+#
+# ## Scale 的参数与默认值
+#en ## Scale arguments and defaults
+#
+# `Scale()` 展开后等价于下面的写法。第一个位置参数是变换函数。`sqrt` 和 `log10` 都可以放在这里。
+#en The following call spells out the defaults of `Scale()`. The first positional argument is a transform function such as `sqrt` or `log10`.
+
+linear = Scale(identity; domain=(nothing, nothing), range=(0, 1),
+               outside=:clamp, by=:global, share=nothing)
+@assert MatrixMakie.prepare(linear, A)(3) == 0.5
+
+# | 参数 | 怎么选 |
+# |---|---|
+# | `identity` | 默认保留输入，随后仍做线性换算。`Scale(sqrt)` 先对观测和输入域两端开平方 |
+# | `domain` | 输入单位。`nothing` 表示自动估计该端，`(0, nothing)` 固定下限，`(0, 6)` 固定两端 |
+# | `range` | 输出单位。默认 0 到 1，可以倒排。用于气泡时代表直径占短边的比例 |
+# | `outside` | 默认 `:clamp` 截断，也可 `:extend` 外推或 `:error` 报错 |
+# | `by` | 默认 `:global`。按行、列、布局分组或自定函数分别估计范围 |
+# | `share` | 默认各自估计。同一[矩阵上下文](../contexts/objects.md#三层共用什么)中用同名符号共享输入域 |
+#en | Argument | How to choose |
+#en |---|---|
+#en | `identity` | Leaves inputs unchanged before linear rescaling. `Scale(sqrt)` takes the square root of observations and both endpoints first |
+#en | `domain` | Input units. `nothing` infers an endpoint. `(0, nothing)` fixes the lower bound and `(0, 6)` fixes both |
+#en | `range` | Output units. Defaults to 0 through 1 and can be reversed. For bubble size it gives diameter as a fraction of the short side |
+#en | `outside` | Clamp by default, extrapolate with `:extend` or raise an error with `:error` |
+#en | `by` | Defaults to `:global`. Estimate bounds by row, column, layout group or a custom function |
+#en | `share` | Independent by default. A common symbol shares input bounds in the same [matrix context](../contexts/objects.md#What-the-three-layers-share) |
+#
+# [掩膜](masks.md)决定画哪些格子，自动输入域取决于[数据源的统计范围](encoding.md)。试想把上面的 0 隐藏起来，输入域仍然从 0 开始。
+#en A [mask](masks.md) selects the cells to draw. The automatic domain depends on the [source scope](encoding.md). Hiding the zero above still leaves the lower bound at zero.
+#
+# ## 案例 · 门店销量与目标
+#en ## Store sales and targets
 #
 # 同一份门店销量表，可以比较件数、判断是否达标，也可以只看各店自己的旺季。先确定读者需要比较什么，再选尺度。
 #en The same sales table can compare units sold, flag performance against targets or reveal each store’s peak season. Choose a scale for the comparison you need.
@@ -10,7 +81,7 @@
 # 模拟 8 家门店一年的目标和实际销量。小店与大店的基数相差近十倍。`domain` 用件数，`range` 用通道单位。直径和件数的平方根成正比，便于比较气泡面积。
 #en Simulate monthly targets and sales for 8 stores. Their baseline volumes differ by almost a factor of ten. `domain` is in units sold and `range` is in channel units. Scaling diameter with the square root of sales makes bubble area comparable.
 
-using CairoMakie, MatrixMakie, Random
+using Random
 
 rng = Xoshiro(410)
 months = split("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec")
@@ -49,23 +120,6 @@ save("sales.png", fig); # hide
 # 变换必须先能得到有限实数。即使选择截断，也要先处理负数的平方根、零的对数等无效输入。
 #en Transforms must produce finite real numbers. Handle invalid inputs such as negative square roots or logarithms of zero before scaling, even when clamping.
 #
-# ## 按行、列或组准备尺度
-#en ## Prepare scales per row, column or group
-#
-# 每家店各自确定上限。现在每行最大气泡的直径都占格子短边的 86%。适合找各店的销售高峰，跨行比较时要读作各自峰值的比例。
-#en Let each store set its own upper bound. Each row’s largest diameter now spans 86% of the short side. Compare peak months within stores. Across stores, equal areas indicate equal fractions of their respective peaks.
-
-within = Scale(sqrt; by=:row, domain=(0, nothing), range=(0, 0.86))
-Makie.update!(p; encode=(size=:value => within, color=:teal))
-fig
-save("within.png", fig); # hide
-
-# ![每家店单独归一化，较小门店的旺季变化也清晰可见](within.png)
-#en ![Per-store normalization makes seasonal peaks visible in smaller stores.](../../../../generated/guide/glyphs/within.png)
-#
-# `by=:global` 使用全表。`:row`、`:col` 按原始行列号分组。`:rowgroup`、`:colgroup` 要求布局有对应分组，按组名合并统计。例如这里可用 `:rowgroup` 分别比较小店和枢纽店。也可用 `by=c -> c.rowdata.kind` 自定分组键。掩膜不会缩小统计范围。
-#en `by=:global` uses the entire table. `:row` and `:col` group by original indices. `:rowgroup` and `:colgroup` require matching layout groups and pool equal group names. Here `:rowgroup` would compare stores within their format. A function such as `by=c -> c.rowdata.kind` supplies a custom key. Masks do not restrict statistics.
-#
 # ## 分类和分箱
 #en ## Categories and bins
 #
@@ -101,6 +155,23 @@ save("levels.png", fig2); # hide
 #
 # `Levels` 按定义顺序保存类别，类别必须唯一，未知类别会报错。`Bins` 的阈值必须是有限、严格递增的实数。`n` 个阈值需要 `n + 1` 个输出，恰好等于阈值时进入右边一档。
 #en `Levels` preserves definition order, requires unique keys and rejects unknown categories. `Bins` requires finite, strictly increasing real thresholds. Supply `n + 1` outputs for `n` thresholds. A value equal to a threshold enters the bin on its right.
+#
+# ## 按行、列或组准备尺度
+#en ## Prepare scales per row, column or group
+#
+# 每家店各自确定上限。现在每行最大气泡的直径都占格子短边的 86%。适合找各店的销售高峰，跨行比较时要读作各自峰值的比例。
+#en Let each store set its own upper bound. Each row’s largest diameter now spans 86% of the short side. Compare peak months within stores. Across stores, equal areas indicate equal fractions of their respective peaks.
+
+within = Scale(sqrt; by=:row, domain=(0, nothing), range=(0, 0.86))
+Makie.update!(p; encode=(size=:value => within, color=:teal))
+fig
+save("within.png", fig); # hide
+
+# ![每家店单独归一化，较小门店的旺季变化也清晰可见](within.png)
+#en ![Per-store normalization makes seasonal peaks visible in smaller stores.](../../../../generated/guide/glyphs/within.png)
+#
+# `by=:global` 使用全表。`:row`、`:col` 按原始行列号分组。`:rowgroup`、`:colgroup` 要求布局有对应分组，按组名合并统计。例如这里可用 `:rowgroup` 分别比较小店和枢纽店。也可用 `by=c -> c.rowdata.kind` 自定分组键。掩膜不会缩小统计范围。
+#en `by=:global` uses the entire table. `:row` and `:col` group by original indices. `:rowgroup` and `:colgroup` require matching layout groups and pool equal group names. Here `:rowgroup` would compare stores within their format. A function such as `by=c -> c.rowdata.kind` supplies a custom key. Masks do not restrict statistics.
 #
 # ## 跨通道、跨图层共享输入域
 #en ## Share domains across channels and layers

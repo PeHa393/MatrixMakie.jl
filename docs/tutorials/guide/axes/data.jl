@@ -1,8 +1,8 @@
-# # 矩阵与行列元数据
-#en # Matrices and row and column metadata
+# # 实例 · 行列元数据与稀疏矩阵
+#en # Example · Metadata and sparse matrices
 #
-# 每格有一份偏差和一个标记，每行有样本名和展示权重，每列有指标名和分组。`MatrixData` 把这些信息放在一起，按原始行列索引取数。
-#en Each cell has a deviation and a flag. Each row has a sample name and a display weight. Each column has a feature name and a group. `MatrixData` keeps them together and looks them up by original row and column.
+# 把[六格订单表](../contexts/metadata.md)的读法用到 8 个样本、10 个指标上。每格有一份偏差和一个标记，每行有样本名和展示权重，每列有指标名和分组。`MatrixData` 把这些信息放在一起，按原始行列索引取数。
+#en Apply the same lookups as in the [six-cell example](../contexts/metadata.md) to 8 samples and 10 features. Each cell has a deviation and a flag. Each row has a sample name and a display weight. Each column has a feature name and a group. `MatrixData` keeps them together and looks them up by original row and column.
 #
 # ## 单矩阵和命名矩阵组
 #en ## One matrix or several named matrices

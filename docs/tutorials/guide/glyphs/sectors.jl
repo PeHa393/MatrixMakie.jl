@@ -1,6 +1,29 @@
 # # 扇形与仪表盘
 #en # Sectors and dials
 #
+# ## 画半圆和竖直指针
+#en ## Draw a semicircle and an upright needle
+#
+# `fraction=0.5` 填满半个圆。`Dial` 的 `angle` 从正 x 轴逆时针量，单位是弧度，`π/2` 指向正上方。两种图元的纯数值半径都按格子短边换算。
+#en `fraction=0.5` fills half a disk. A dial measures `angle` counterclockwise from the positive x-axis in radians, so `π/2` points straight up. Both glyphs measure numeric radii against the short side.
+
+using CairoMakie, MatrixMakie
+
+pair = Figure(size=(460, 190))
+left = Axis(pair[1, 1]; title="Sector", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+right = Axis(pair[1, 2]; title="Dial", limits=(0, 1, 0, 1), aspect=AxisAspect(1))
+hidedecorations!.((left, right))
+matrixplot!(left, [3;;]; glyph=Sector(), encode=(fraction=0.5, radius=0.36, color=:teal))
+matrixplot!(right, [3;;]; glyph=Dial(), encode=(angle=π/2, radius=0.36, color=:teal))
+pair
+save("sectors_pair.png", pair); # hide
+
+# ![半个圆与指向正上方的仪表盘指针](sectors_pair.png)
+#en ![A half disk and an upright dial needle](../../../../generated/guide/glyphs/sectors_pair.png)
+#
+# [查看各图元接受的全部参数](encoding.md)。下面把常量换成逐格取值的规则。
+#en [See all parameters by glyph](encoding.md). Next, replace the constants with rules that read each cell.
+#
 # 比较 8 个共享单车站在 12 个时点的在架比例。扇形直接展示还有多少车，仪表盘则便于判断读数靠近空站还是满站。两图都固定 0 到 1 的尺度。
 #en Compare the fraction of occupied docks at 8 bike stations over 12 observations. Sectors show how many bikes remain relative to capacity. Dials emphasize whether a station is close to empty or full. Both use a fixed 0 to 1 scale.
 #
@@ -10,7 +33,7 @@
 # 模拟四个住宅区站点和四个办公区站点。早高峰时两组车流方向相反。第一站前四个时点刻意放入满站、半满、四分之一和空站，便于核对方向。
 #en Simulate four residential and four office stations with opposite morning flows. The first four readings at the first station are set to full, half full, one quarter and empty to check orientation.
 
-using CairoMakie, MatrixMakie, Random
+using Random
 
 rng = Xoshiro(18)
 cap = [32, 28, 40, 36, 24, 48, 32, 40]

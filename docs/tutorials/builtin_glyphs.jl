@@ -31,6 +31,9 @@
 #en | [`Lollipop()`](guide/glyphs/bars.md) | Endpoint relative to zero | `height`, `direction`, `marker`, `dotsize` |
 #en | [`Dial()`](guide/glyphs/sectors.md) | Bounded readings | `angle`, `radius`, `startangle`, `endangle` |
 #
+# 上表列出主要通道。需要描边、基线或方向等选项，见[完整通道表](guide/glyphs/encoding.md)。要组合自己的形状，见[图元与 Pen](guide/glyphs/custom_glyphs.md)。
+#en The table highlights the main channels. See the [full channel list](guide/glyphs/encoding.md) for outlines, baselines and direction, or [draw a custom glyph with Pen](guide/glyphs/custom_glyphs.md).
+#
 # ## 让每一行使用不同图元
 #en ## Choose a different glyph for each row
 #

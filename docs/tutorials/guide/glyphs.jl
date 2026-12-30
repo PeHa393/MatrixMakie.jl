@@ -1,42 +1,37 @@
-# # 图元与映射
-#en # Glyphs and mappings
+# # 图元与样式
+#en # Glyphs and styles
 #
-# 一格里画什么，由 `glyph` 决定。哪些格子参与绘制，看 `mask`。每个气泡有多大、每根柱子朝哪边、每个数字是什么颜色，都可以通过 `encode` 从数据中取值。
-#en Choose what to draw with `glyph` and which cells to draw with `mask`. Use `encode` to derive bubble sizes, bar directions and label colors from data.
+# 一个格子里画的一组点、线、面或文字叫作图元。下图的水滴从一条路径开始，先在普通坐标轴上预览，再放进一个格子，最后让六个格子共用这个形状。
+#en A glyph is the set of marks drawn in one cell. Start with a path on an ordinary axis, draw it in one cell, then reuse the shape across six cells.
 #
-# 从图鉴选一种表达方式，或点击成图查看对应代码。每篇可在[快速上手](../start/first_heatmap.md)的环境中独立运行。示例使用模拟数据，覆盖站点观测、班次运量、销售目标和服务延迟等场景。
-#en Start with the glyph guide or choose a plot below to see its code. Each page runs independently in the [getting started environment](../start/first_heatmap.md). Simulated examples cover station readings, passenger loads, sales targets and service latencies.
+# ![从左到右，单独的水滴、格内的水滴、按订单数改变高度的六个水滴](glyphs/stamps.png)
+#en ![A standalone drop, one drop in a cell and six drops sized by order count.](../../../generated/guide/glyphs/stamps.png)
+#
+# 想自己画，先看[从 Makie 到 Pen](glyphs/custom_glyphs.md)。想用现成的形状，从[八种内置图元](../builtin_glyphs.md)挑选。确定形状后，接着学[掩膜、映射与尺度](mappings.md)。每篇都能在[快速上手](../start/first_heatmap.md)的环境里独立运行。
+#en To draw your own, start with [Makie and Pen](glyphs/custom_glyphs.md). To use an existing shape, [choose a built-in glyph](../builtin_glyphs.md). Then explore [masks, mappings and scales](mappings.md). Each tutorial runs independently in the [getting started environment](../start/first_heatmap.md).
 #
 # ```@raw html
 # <div class="start-plots glyph-plots">
-#   <a href="../builtin_glyphs.html"><img src="../atlas.png" alt="同一列数值分别画成八种内置图元">图元选型图鉴</a>
-#   <a href="./glyphs/masks.html"><img src="./glyphs/masks.png" alt="传感器相关矩阵上三角标数值，下三角画气泡">选择单元格</a>
-#   <a href="./glyphs/encoding.html"><img src="./glyphs/occupancy.png" alt="气泡面积表示载客率，颜色表示晚点分钟数">从数据到图元参数</a>
-#   <a href="./glyphs/scales.html"><img src="./glyphs/shared.png" alt="门店的实际销量和目标圈共用尺度">连续、分类与分箱尺度</a>
+#   <a href="./glyphs/custom_glyphs.html"><img src="./glyphs/drops.png" alt="贝塞尔水滴显示中位降水量">图元 · 从 Makie 到 Pen</a>
 #   <a href="./glyphs/units.html"><img src="./glyphs/units.png" alt="产线进度轨道随班次宽度伸缩">局部坐标与尺寸</a>
-#   <a href="./glyphs/styles.html"><img src="./glyphs/styles.png" alt="气泡内外分别表示温差与有效观测天数">颜色、样式与缺失值</a>
+#   <a href="../builtin_glyphs.html"><img src="../atlas.png" alt="同一列数值分别画成八种内置图元">图元选型图鉴</a>
 #   <a href="./glyphs/tiles.html"><img src="./glyphs/tiles.png" alt="八站月均温叠加一位小数的标签">色块与文字</a>
 #   <a href="./glyphs/markers.html"><img src="./glyphs/wind.png" alt="三角方向表示气流去向，颜色表示风速">气泡与标记</a>
 #   <a href="./glyphs/bars.html"><img src="./glyphs/bars.png" alt="正负柱形表示仓库每月净入库量">柱形与棒棒糖</a>
 #   <a href="./glyphs/sectors.html"><img src="./glyphs/sectors.png" alt="扇形显示共享单车在架比例">扇形与仪表盘</a>
-#   <a href="./glyphs/custom_glyphs.html"><img src="./glyphs/drops.png" alt="贝塞尔水滴显示中位降水量">自定义图元</a>
-#   <a href="./glyphs/custom_scales.html"><img src="./glyphs/rank.png" alt="服务响应延迟按经验排名着色">自定义尺度</a>
+#   <a href="./glyphs/styles.html"><img src="./glyphs/styles.png" alt="气泡内外分别表示温差与有效观测天数">颜色、样式与缺失值</a>
 # </div>
 # ```
 #en ```@raw html
 #en <div class="start-plots glyph-plots">
-#en   <a href="../builtin_glyphs.html"><img src="../../../generated/atlas.png" alt="One series shown with all eight built-in glyphs">Choosing a glyph</a>
-#en   <a href="./glyphs/masks.html"><img src="../../../generated/guide/glyphs/masks.png" alt="Sensor correlations as numbers above and bubbles below the diagonal">Selecting cells</a>
-#en   <a href="./glyphs/encoding.html"><img src="../../../generated/guide/glyphs/occupancy.png" alt="Bus occupancy by area and delay by color">Mapping data to glyph parameters</a>
-#en   <a href="./glyphs/scales.html"><img src="../../../generated/guide/glyphs/shared.png" alt="Sales and target rings with a shared scale">Continuous, categorical and binned scales</a>
+#en   <a href="./glyphs/custom_glyphs.html"><img src="../../../generated/guide/glyphs/drops.png" alt="Bézier drops show median precipitation">Glyphs from Makie to Pen</a>
 #en   <a href="./glyphs/units.html"><img src="../../../generated/guide/glyphs/units.png" alt="Runtime tracks scale with shift length">Local coordinates and sizes</a>
-#en   <a href="./glyphs/styles.html"><img src="../../../generated/guide/glyphs/styles.png" alt="Temperature anomalies and coverage on separate palettes">Colors, styles and missing values</a>
+#en   <a href="../builtin_glyphs.html"><img src="../../../generated/atlas.png" alt="One series shown with all eight built-in glyphs">Choosing a glyph</a>
 #en   <a href="./glyphs/tiles.html"><img src="../../../generated/guide/glyphs/tiles.png" alt="Monthly temperatures labeled to one decimal place">Tiles and text</a>
 #en   <a href="./glyphs/markers.html"><img src="../../../generated/guide/glyphs/wind.png" alt="Oriented triangles show wind direction and speed">Bubbles and markers</a>
 #en   <a href="./glyphs/bars.html"><img src="../../../generated/guide/glyphs/bars.png" alt="Signed monthly pallet flows by depot">Bars and lollipops</a>
 #en   <a href="./glyphs/sectors.html"><img src="../../../generated/guide/glyphs/sectors.png" alt="Sectors show the fraction of occupied bike docks">Sectors and dials</a>
-#en   <a href="./glyphs/custom_glyphs.html"><img src="../../../generated/guide/glyphs/drops.png" alt="Bézier drops show median precipitation">Custom glyphs</a>
-#en   <a href="./glyphs/custom_scales.html"><img src="../../../generated/guide/glyphs/rank.png" alt="Service latencies colored by empirical rank">Custom scales</a>
+#en   <a href="./glyphs/styles.html"><img src="../../../generated/guide/glyphs/styles.png" alt="Temperature anomalies and coverage on separate palettes">Colors, styles and missing values</a>
 #en </div>
 #en ```
 #

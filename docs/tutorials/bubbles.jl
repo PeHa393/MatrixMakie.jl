@@ -24,8 +24,8 @@ D = MatrixData(A;
 # 每行和每列各有一个标签。例如，第二行第三列的 `A[2, 3]` 表示 South 在 Q3 收到的 3 笔订单。下面用这一格跟踪气泡是怎样画出来的。
 #en Supply one label per row and one per column. For example, the entry `A[2, 3]` tells us that South received 3 orders in Q3. We’ll follow this cell through each mapping.
 #
-# `MatrixData(A; ...)` 给这份矩阵取了默认名称 `:value`。后面看到的 `Source(:value)` 表示从这份矩阵读取当前格子的值。`rownames` 和 `colnames` 用作刻度标签。
-#en `MatrixData(A; ...)` gives the matrix the default name `:value`. When we write `Source(:value)`, we’re asking for the entry in this matrix at the current cell. `rownames` and `colnames` supply the tick labels.
+# [`MatrixData(A; ...)`](guide/contexts/metadata.md) 给这份矩阵取了默认名称 `:value`。后面看到的 [`Source(:value)`](guide/contexts/sources.md) 表示从这份矩阵读取当前格子的值。`rownames` 和 `colnames` 用作刻度标签。
+#en [`MatrixData(A; ...)`](guide/contexts/metadata.md) gives the matrix the default name `:value`. When we write [`Source(:value)`](guide/contexts/sources.md), we’re asking for the entry in this matrix at the current cell. `rownames` and `colnames` supply the tick labels.
 #
 # ## 分别创建画布和坐标轴
 #en ## Create the figure and axis
@@ -46,13 +46,16 @@ ax = Axis(fig[1, 1];
 # ## 用计数控制气泡面积
 #en ## Map counts to bubble area
 #
-# `Bubble()` 的 `size` 控制直径。要让面积与计数成正比，就要让直径与计数的平方根成正比。先单独写出这条映射规则。
-#en The `size` of a `Bubble()` controls its diameter. To make area proportional to count, we need a diameter proportional to the square root of the count. Let’s define this mapping separately.
+# [`Bubble()`](guide/glyphs/markers.md) 的 `size` 控制直径。要让面积与计数成正比，就要让直径与计数的平方根成正比。先单独写出这条映射规则。
+#en The `size` of a [`Bubble()`](guide/glyphs/markers.md) controls its diameter. To make area proportional to count, we need a diameter proportional to the square root of the count. Let’s define this mapping separately.
 
 count_source = Source(:value)
 diameter_scale = Scale(sqrt; domain=(0, 6), range=(0, 0.85))
 size_rule = count_source => diameter_scale;
 
+# 这条规则用到了[映射语法](guide/glyphs/encoding.md)和[连续尺度](guide/glyphs/scales.md)。
+#en This rule combines [mapping syntax](guide/glyphs/encoding.md) with a [continuous scale](guide/glyphs/scales.md).
+#
 # `=>` 左侧指定从哪里取值，右侧指定怎样换算。`domain=(0, 6)` 给出计数范围，`sqrt` 对计数和范围两端开平方，`range=(0, 0.85)` 把结果换算成直径占格子显示短边的比例。
 #en The left side of `=>` selects the data. The right side converts it to a visual value. `domain=(0, 6)` sets the count limits. `sqrt` transforms the count and both limits. `range=(0, 0.85)` gives the diameter as a fraction of the shorter side of the displayed cell.
 #
@@ -84,12 +87,12 @@ save("bubble_area.png", fig); # hide
 #
 # - 在已有的 `ax` 上，`matrixplot!` 默认保留原刻度设置。这里用 `matrixticks=true` 把地区名和季度名放在各行、各列的中心位置。
 # - `glyph=Bubble()` 在每个选中的格子中心画一个圆。
-# - `mask=Nonzero(:value)` 选择有限且非零的计数。North 的 Q2 为 0，保留格子，跳过气泡。
+# - [`mask=Nonzero(:value)`](guide/glyphs/masks.md) 选择有限且非零的计数。North 的 Q2 为 0，保留格子，跳过气泡。
 # - `encode.size` 使用刚才定义的直径规则。`encode.color` 直接指定了颜色 `:teal`，所以五个气泡都呈青绿色。
 # - `matrixgrid!` 单独打开网格。`gridcolor` 设置格线颜色，和气泡的填色互相独立。
 #en - On an existing axis, `matrixplot!` keeps the tick settings by default. Here `matrixticks=true` centers region and quarter labels on the rows and columns.
 #en - `glyph=Bubble()` draws a circle at the center of each selected cell.
-#en - `mask=Nonzero(:value)` selects finite, nonzero counts. North in Q2 has a count of 0, so the grid cell stays empty.
+#en - [`mask=Nonzero(:value)`](guide/glyphs/masks.md) selects finite, nonzero counts. North in Q2 has a count of 0, so the grid cell stays empty.
 #en - `encode.size` uses our diameter rule. `encode.color` specifies the color `:teal` directly, so all five bubbles are teal.
 #en - `matrixgrid!` turns on the grid. `gridcolor` controls grid lines independently of the bubble fill.
 #

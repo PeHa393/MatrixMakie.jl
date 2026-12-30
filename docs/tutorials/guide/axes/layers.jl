@@ -7,8 +7,8 @@
 # ## 新建图和坐标轴
 #en ## Create a figure and axis
 #
-# `matrixplot` 一次创建画布 `fig`、原生 Makie 坐标轴 `ax` 和一个 `MatrixPlot` 图层 `dots`。`figure` 和 `axis` 分别设置画布和坐标轴。这里按均值升序排好行列，负均值与非负均值之间留出间隙。
-#en `matrixplot` creates a figure `fig`, a native Makie axis `ax` and a `MatrixPlot` layer called `dots`. Use `figure` and `axis` to configure the figure and axis. Sort rows and columns by increasing mean, leaving gaps between negative and nonnegative means.
+# `matrixplot` 一次创建画布 `fig`、原生 Makie 坐标轴 `ax` 和一个 [`MatrixPlot` 图层](../contexts/objects.md) `dots`。`figure` 和 `axis` 分别设置画布和坐标轴。这里按均值升序排好行列，负均值与非负均值之间留出间隙。
+#en `matrixplot` creates a figure `fig`, a native Makie axis `ax` and a [`MatrixPlot` layer](../contexts/objects.md) called `dots`. Use `figure` and `axis` to configure the figure and axis. Sort rows and columns by increasing mean, leaving gaps between negative and nonnegative means.
 
 using CairoMakie, MatrixMakie, Random, Statistics
 
@@ -36,8 +36,8 @@ fig, ax, dots = matrixplot(D, bubbles; layout=L,
 # ## 在已有图层上叠加标记
 #en ## Add markers to an existing layer
 #
-# 把 `dots` 和配置一起传给 `matrixplot!`，`stars` 就和气泡共享数据和布局。`Where` 里的 `c.value` 是带符号的偏差。
-#en Pass `dots` and a configuration to `matrixplot!` so `stars` shares the bubble data and layout. In `Where`, `c.value` is the signed deviation.
+# 把 `dots` 和配置一起传给 `matrixplot!`，`stars` 就和气泡共享数据和布局。`Where` 里的 [`c.value`](../contexts/metadata.md#从-c-读取数据) 是带符号的偏差。
+#en Pass `dots` and a configuration to `matrixplot!` so `stars` shares the bubble data and layout. In `Where`, [`c.value`](../contexts/metadata.md#Read-data-from-c) is the signed deviation.
 
 high = Layer(Marker(:star5);
     mask=Where(c -> c.value >= 0.90),

@@ -4,13 +4,12 @@
 # 用 8 个样本（S1–S8）在 10 个指标（F1–F10）上的偏差画一张气泡图。红色表示负值，蓝色表示正值，偏离零越远，气泡越大。点选下图，查看怎样叠层、分块、对齐边图或从图上找回原始数据。
 #en Plot deviations for 8 samples (S1–S8) across 10 features (F1–F10). Red marks negative values and blue marks positive ones. Larger bubbles indicate greater deviations from zero. Choose a plot to explore layers, blocks, marginal plots or data lookup.
 #
-# 每篇都能在[快速上手](../start/first_heatmap.md)的环境里独立运行，鼠标拾取另需 GLMakie 桌面窗口。
-#en Each page runs independently in the [getting started environment](../start/first_heatmap.md). Mouse picking also needs a GLMakie desktop window.
+# 先看[怎样准备矩阵和行列字段](axes/data.md)。每篇都能在[快速上手](../start/first_heatmap.md)的环境里独立运行，鼠标拾取另需 GLMakie 桌面窗口。
+#en See [how to prepare the matrices and metadata](axes/data.md). Each page runs independently in the [getting started environment](../start/first_heatmap.md). Mouse picking also needs a GLMakie desktop window.
 #
 # ```@raw html
 # <div class="start-plots">
 #   <a href="./axes/layers.html"><img src="./axes/layers.png" alt="白星和菱形叠加在正负偏差较大的气泡上">建图与叠层</a>
-#   <a href="./axes/data.html"><img src="./axes/metadata.png" alt="加高的样本行和标有数值的气泡">矩阵与行列元数据</a>
 #   <a href="./axes/layout.html"><img src="./axes/layout.png" alt="按均值排序后的四个分块，S1 行加高，F10 列加宽">行列布局</a>
 #   <a href="./axes/grid.html"><img src="./axes/grid.png" alt="浅灰格线与四个深色块边框">坐标轴、刻度与网格</a>
 #   <a href="./axes/blocks.html"><img src="./axes/diagonal-blocks.png" alt="只框出两个对角块，保留跨组气泡">分块查询与条件式边框</a>
@@ -24,7 +23,6 @@
 #en ```@raw html
 #en <div class="start-plots">
 #en   <a href="./axes/layers.html"><img src="../../../generated/guide/axes/layers.png" alt="Stars and diamonds mark large positive and negative deviations">Creating plots and adding layers</a>
-#en   <a href="./axes/data.html"><img src="../../../generated/guide/axes/metadata.png" alt="A taller sample row and labeled bubbles">Matrices and row and column metadata</a>
 #en   <a href="./axes/layout.html"><img src="../../../generated/guide/axes/layout.png" alt="Four blocks ordered by mean with a taller S1 and wider F10">Row and column layout</a>
 #en   <a href="./axes/grid.html"><img src="../../../generated/guide/axes/grid.png" alt="Light cell borders and four dark block outlines">Axes, ticks and grids</a>
 #en   <a href="./axes/blocks.html"><img src="../../../generated/guide/axes/diagonal-blocks.png" alt="Two diagonal outlines with cross-group bubbles still visible">Block queries and conditional outlines</a>
