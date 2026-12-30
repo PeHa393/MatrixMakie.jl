@@ -3,4 +3,5 @@
 /Manifest*.toml
 /src/generated/
 /src/en/generated/
+/src/zh/generated/
 /src/public/logo.png

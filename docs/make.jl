@@ -92,13 +92,14 @@ function tutorial(entry, english)
 
     title, name = entry
     script = joinpath(@__DIR__, "tutorials", name * ".jl")
-    folder = english ? "en/generated" : "generated"
+    folder = english ? "generated" : "zh/generated"
     output = joinpath(@__DIR__, "src", folder, dirname(name))
     # 两种语言共用示例代码和中文页执行时生成的图片。
     if english
         # CommonMark 会移除 @ref，暂时转义以便交给 Documenter 解析。
         file = Literate.markdown(script, output; credit=false, edit_commit=devbranch, flavor=Literate.CommonMarkFlavor(),
             preprocess=s -> replace(s, r"^# .*\n?"m => "", r"^#en "m => "# ", r"# hide\r?$"m => "#hide",
+                                    "../generated/" => "zh/generated/",
                                     "](@ref)" => "](%40ref)"),
             postprocess=s -> replace(s, "](%40ref)" => "](@ref)"))
         heading = readline(file)
@@ -120,18 +121,18 @@ makedocs(;
     pagesonly=true,
     pages=[
         "简体中文" => [
-            "首页" => "index.md",
+            "首页" => "zh/index.md",
             [tutorial(section, false) for section in tutorials]...,
-            "API 速查" => "api.md",
+            "API 速查" => "zh/api.md",
         ],
         "English" => [
-            "Home" => "en/index.md",
+            "Home" => "index.md",
             [tutorial(section, true) for section in tutorials]...,
-            "API reference" => "en/api.md",
+            "API reference" => "api.md",
         ],
     ],
     format=DocumenterVitepress.MarkdownVitepress(;
-        repo="github.com/Peter/MatrixMakie.jl",
+        repo="github.com/PeHa393/MatrixMakie.jl",
         devbranch,
         build_vitepress=false,
         deploy_decision=Documenter.DeployDecision(; all_ok=false),

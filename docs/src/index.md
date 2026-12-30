@@ -3,22 +3,22 @@
 layout: home
 hero:
   name: MatrixMakie.jl
-  tagline: 用 Julia 和 Makie 绘制矩阵图
+  tagline: Matrix visualization with Julia and Makie
   image:
     src: /logo.png
     alt: MatrixMakie.jl
   actions:
     - theme: brand
-      text: 快速上手
+      text: Get started
       link: /generated/start
     - theme: alt
-      text: API 解说
+      text: API guide
       link: /generated/guide
     - theme: alt
-      text: 综合案例
+      text: Examples
       link: /generated/cases
     - theme: alt
-      text: API 速查
+      text: API reference
       link: /api
 ---
 ```
@@ -27,14 +27,14 @@ hero:
 <div class="home-example">
   <div class="home-intro">
     <section>
-      <h2>什么是 MatrixMakie？</h2>
-      <p>MatrixMakie 是基于 Makie 的 Julia 矩阵可视化包。传入一个矩阵就能画出热图，也可以组合形状、颜色和文字，在一个格子里展示多个数值。</p>
+      <h2>What is MatrixMakie?</h2>
+      <p>MatrixMakie is a Julia package for plotting matrices with Makie. Start with a heatmap, then use shapes, colors and labels to show several values in each cell.</p>
     </section>
     <section class="home-install">
-      <h2>安装方式</h2>
+      <h2>Installation</h2>
       <div class="install-option">
         <details>
-          <summary>Pkg.add <small>按包名安装 · 尚未开通</small></summary>
+          <summary>Pkg.add <small>By name · Not yet available</small></summary>
 
 ~~~julia
 using Pkg
@@ -42,11 +42,11 @@ Pkg.add(["MatrixMakie", "CairoMakie"])
 ~~~
 
 </details>
-        <a href="./generated/start/first_heatmap.html#通过-Pkg-安装（正式版发布后）" aria-label="Pkg 安装教程">教程 →</a>
+        <a href="./generated/start/first_heatmap.html#Install-with-Pkg-after-release" aria-label="Install with Pkg guide">Guide →</a>
       </div>
       <div class="install-option">
         <details>
-          <summary>从 GitHub 克隆 <small>Julia 1.13+ · 当前可用</small></summary>
+          <summary>Clone from GitHub <small>Julia 1.13+ · Available now</small></summary>
 
 ~~~sh
 git clone https://github.com/PeHa393/MatrixMakie.jl.git
@@ -56,45 +56,45 @@ julia --project=.
 ~~~
 
 </details>
-        <a href="./generated/start/first_heatmap.html#从源码构建" aria-label="源码构建教程">教程 →</a>
+        <a href="./generated/start/first_heatmap.html#Build-from-source" aria-label="Build from source guide">Guide →</a>
       </div>
     </section>
   </div>
-  <a href="./generated/cases/correlation/staircase.html#让弱相关也有形状">
-    <img src="./generated/cases/correlation/upper_ellipses.png" width="1600" height="1360" alt="汽车指标相关矩阵，上三角用红蓝椭圆表示相关系数，对角线为蓝色斜线">
-    <span>查看相关椭圆图教程</span>
+  <a href="./generated/cases/correlation/staircase.html#Keep-weak-correlations-visible">
+    <img src="./zh/generated/cases/correlation/upper_ellipses.png" width="1600" height="1360" alt="Red and blue ellipses show correlations between vehicle variables above a diagonal of blue lines">
+    <span>Plot correlation ellipses</span>
   </a>
 </div>
 <div class="gallery">
-  <a href="./generated/cases/large/sparse.html#用花瓣比较四季">
-    <span>程序化自定义图元</span>
-    <small>用四片花瓣表示一种鸟在四季的观测频率</small>
-    <img src="./generated/cases/large/seasons.png" alt="六种鸟与七个观测地点组成矩阵，花瓣方向表示季节，大小表示报告比例" loading="lazy">
+  <a href="./generated/cases/large/sparse.html#Compare-seasons-with-petals">
+    <span>Programmable glyphs</span>
+    <small>Draw four petals per cell, one for each season.</small>
+    <img src="./zh/generated/cases/large/seasons.png" alt="Flowers for six bird species at seven sites, with petal size showing seasonal reporting rates" loading="lazy">
   </a>
   <a href="./generated/cases/data/relations.html">
-    <span>多变量映射</span>
-    <small>用箭头粗细表示传输量，颜色表示速率</small>
-    <img src="./generated/cases/data/duplex.png" alt="每对节点有两支方向相反的箭头，分别表示读取和写回" loading="lazy">
+    <span>Multivariate encoding</span>
+    <small>Map volume to arrow width and speed to color.</small>
+    <img src="./zh/generated/cases/data/duplex.png" alt="Paired arrows show reads and writes between storage and compute nodes" loading="lazy">
   </a>
   <a href="./generated/cases/custom/legends.html">
-    <span>自定义图例</span>
-    <small>从矩阵中选取真实单元格作为图例</small>
-    <img src="./generated/cases/custom/comparisons.png" alt="右侧图例放大三个双弧表盘，分别列出枯水期、丰水期与合并后的相关系数" loading="lazy">
+    <span>Custom legends</span>
+    <small>Use real cells from the matrix as legend entries.</small>
+    <img src="./zh/generated/cases/custom/comparisons.png" alt="Three enlarged dials show dry-season, wet-season and pooled correlations beside the matrix" loading="lazy">
   </a>
-  <a href="./generated/cases/layout/trees.html#多级间距与对角框">
-    <span>灵活布局与对齐</span>
-    <small>按簇留出宽窄间距，让树叶、色带与对角框对齐</small>
-    <img src="./generated/cases/layout/tree-blocks.png" alt="两棵树与色带对齐三个对角框，宽缝分开父簇" loading="lazy">
+  <a href="./generated/cases/layout/trees.html#Hierarchical-gaps-and-diagonal-outlines">
+    <span>Flexible layouts &amp; alignment</span>
+    <small>Align leaves and strips with outlined clusters and unequal gaps.</small>
+    <img src="./zh/generated/cases/layout/tree-blocks.png" alt="Two trees and strips align with three outlined blocks. A wider gap separates parent groups." loading="lazy">
   </a>
   <a href="./generated/cases/correlation/significance.html">
-    <span>条件筛选与图层叠加</span>
-    <small>圈出强相关的格子，用星号标注显著性</small>
-    <img src="./generated/cases/correlation/significance.png" alt="上三角用橙色圈标出强相关，下三角按模拟 p 值显示不同数量的星号" loading="lazy">
+    <span>Masks &amp; layers</span>
+    <small>Circle strong correlations and mark significance with stars.</small>
+    <img src="./zh/generated/cases/correlation/significance.png" alt="Orange rings highlight strong correlations above the diagonal. Stars below show simulated p-value ranges." loading="lazy">
   </a>
   <a href="./generated/cases/interaction/picking.html">
-    <span>响应式交互</span>
-    <small>在 GLMakie 中点选气象站，查看全天风速曲线</small>
-    <img src="./generated/cases/interaction/station.png" alt="风场矩阵下方的平均风速和阵风曲线与所选站点的观测时刻对齐" loading="lazy">
+    <span>Reactive interactions</span>
+    <small>Pick a station in GLMakie to plot wind speeds over the day.</small>
+    <img src="./zh/generated/cases/interaction/station.png" alt="Mean wind and gust curves for the selected station share the time axis of the weather matrix" loading="lazy">
   </a>
 </div>
 ```

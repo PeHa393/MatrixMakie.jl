@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong>
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="https://peha393.github.io/MatrixMakie.jl/zh/">中文文档</a>
 </p>
 
 # MatrixMakie.jl

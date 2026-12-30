@@ -44,16 +44,22 @@ export default defineConfig({
     config(md) {
       // Documenter resolves @ref to the original API page even inside the English copy.
       md.core.ruler.before('normalize', 'api-anchors', state => {
-        if (state.env.relativePath === 'en/api.md') {
-          state.src = state.src.replaceAll('](/api#', '](#')
-        } else if (state.env.relativePath.startsWith('en/generated/')) {
-          state.src = state.src.replaceAll('](/api#', '](/en/api#')
+        if (state.env.relativePath === 'api.md') {
+          state.src = state.src.replaceAll('](/zh/api#', '](#')
+        } else if (state.env.relativePath.startsWith('generated/')) {
+          state.src = state.src.replaceAll('](/zh/api#', '](/api#')
         }
       })
     }
   },
   locales: {
     root: {
+      label: 'English',
+      lang: 'en',
+      description: 'Plot, layer and update matrices with Julia and Makie',
+      themeConfig: navigation(1)
+    },
+    zh: {
       label: '简体中文',
       lang: 'zh-CN',
       description: '用 Julia 和 Makie 绘制、叠加和更新矩阵图层',
@@ -66,14 +72,6 @@ export default defineConfig({
         returnToTopLabel: '返回顶部',
         darkModeSwitchLabel: '外观'
       }
-    },
-    en: {
-      label: 'English',
-      lang: 'en',
-      description: 'Plot, layer and update matrices with Julia and Makie',
-      themeConfig: {
-        ...navigation(1)
-      }
     }
   },
   themeConfig: {
@@ -82,7 +80,7 @@ export default defineConfig({
       provider: 'local',
       options: {
         locales: {
-          root: {
+          zh: {
             translations: {
               button: { buttonText: '搜索', buttonAriaLabel: '搜索文档' },
               modal: {
