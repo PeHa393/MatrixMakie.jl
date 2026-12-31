@@ -9,6 +9,7 @@ MatrixMakie = "a4e66856-0b46-48f6-9c9c-aae01ce4e96a"
 MatrixMakie = {path = ".."}
 
 [compat]
+CairoMakie = "0.15.17"
 Documenter = "1"
 DocumenterVitepress = "0.3"
 Literate = "2"
