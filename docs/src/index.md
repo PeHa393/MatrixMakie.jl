@@ -38,7 +38,8 @@ hero:
 
 ~~~julia
 using Pkg
-Pkg.add(["MatrixMakie", "CairoMakie"])
+Pkg.add("MatrixMakie")
+Pkg.add("CairoMakie")  # Backend for static examples
 ~~~
 
 </details>
@@ -51,8 +52,14 @@ Pkg.add(["MatrixMakie", "CairoMakie"])
 ~~~sh
 git clone https://github.com/PeHa393/MatrixMakie.jl.git
 cd MatrixMakie.jl
-julia --project=. -e "using Pkg; Pkg.instantiate()"
-julia --project=.
+julia --project=../matrix-demo
+~~~
+
+~~~julia
+# Run at the Julia prompt
+using Pkg
+Pkg.develop(path=".")
+Pkg.add("CairoMakie")
 ~~~
 
 </details>

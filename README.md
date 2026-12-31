@@ -9,6 +9,7 @@
 # MatrixMakie.jl
 
 [![Build Status](https://github.com/PeHa393/MatrixMakie.jl/actions/workflows/CI.yml/badge.svg?branch=master)](https://github.com/PeHa393/MatrixMakie.jl/actions/workflows/CI.yml?query=branch%3Amaster)
+[![Coverage](https://codecov.io/gh/PeHa393/MatrixMakie.jl/branch/master/graph/badge.svg)](https://codecov.io/gh/PeHa393/MatrixMakie.jl)
 
 MatrixMakie is a Julia package for visualizing square, rectangular, and sparse matrices with Makie. Start with `matrixplot(A)` for a heatmap. To show several variables in each cell, size a bubble by sample count, color it by the mean, and overlay the exact value as text.
 
@@ -17,7 +18,7 @@ MatrixMakie is a Julia package for visualizing square, rectangular, and sparse m
 
 ## Installation
 
-Use Julia 1.13 or a later 1.x release.
+Use Julia 1.13 or a later 1.x release. Choose a Makie backend separately. The quick start uses CairoMakie for static figures. For interactive desktop windows, run `Pkg.add("GLMakie")` in the same environment.
 
 ### Install by name with Pkg.add (not yet available)
 
@@ -25,21 +26,29 @@ Once MatrixMakie is registered in Julia’s General registry, run these commands
 
 ```julia
 using Pkg
-Pkg.add(["MatrixMakie", "CairoMakie"])
+Pkg.add("MatrixMakie")
+Pkg.add("CairoMakie")  # For the quick start
 ```
 
 ### Clone from GitHub (available now)
 
-Run these commands in a terminal to clone the development version and start Julia.
+Clone the development version and start Julia with a separate environment for the examples.
 
 ```sh
 git clone https://github.com/PeHa393/MatrixMakie.jl.git
 cd MatrixMakie.jl
-julia --project=. -e "using Pkg; Pkg.instantiate()"
-julia --project=.
+julia --project=../matrix-demo
 ```
 
-`Pkg.instantiate()` installs the project dependencies, including CairoMakie for static figures. For later sessions, run `julia --project=.` in the `MatrixMakie.jl` directory.
+At the Julia prompt, link the local checkout and install the backend.
+
+```julia
+using Pkg
+Pkg.develop(path=".")
+Pkg.add("CairoMakie")
+```
+
+For later sessions, run `julia --project=../matrix-demo` from the `MatrixMakie.jl` directory.
 
 ## Quick start
 

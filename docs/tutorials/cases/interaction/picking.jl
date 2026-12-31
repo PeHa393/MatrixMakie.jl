@@ -4,11 +4,11 @@
 # 风向箭头、阵风环和雨滴落在同一个格子里。鼠标移过时，读出整格观测。单击时，辨认点中了哪一层，并在下方画出该站的全天曲线。
 #en An arrow, a gust ring and a drop can share one cell. Hover to read the complete observation. Click to identify the layer under the pointer and plot that station’s day below the matrix.
 #
-# 本页可独立运行。按[快速上手](../../start/first_heatmap.md)准备仓库环境，从头运行各段即可用 CairoMakie 查看静态结果。要直接体验交互，在有桌面的机器上从仓库根目录运行下列命令，关闭窗口后脚本退出。
-#en This page runs independently. Use the [getting started environment](../../start/first_heatmap.md) and run the blocks in order for static CairoMakie results. For the interactive version, run the following command at the repository root on a desktop machine. Close the window to exit.
+# 按[快速上手](../../start/first_heatmap.md)准备示例环境，从头运行各段即可用 CairoMakie 查看静态结果。要体验交互，先在示例环境中运行一次 `using Pkg; Pkg.add("GLMakie")`，再在有桌面的机器上从仓库根目录运行下列命令。关闭窗口后脚本退出。
+#en Use the [getting started environment](../../start/first_heatmap.md) and run the blocks in order for static CairoMakie results. For desktop interaction, run `using Pkg; Pkg.add("GLMakie")` once in that environment, then run the following command from the repository root. Close the window to exit.
 #
 #md # ```sh
-#md # julia --project=. docs/tutorials/cases/interaction/picking.jl --gl
+#md # julia --project=../matrix-demo docs/tutorials/cases/interaction/picking.jl --gl
 #md # ```
 #
 # ## 从全天观测筛选强阵风
@@ -256,8 +256,8 @@ readout.text = report(nothing)
 # ## 在 GLMakie 窗口中操作
 #en ## Try the GLMakie window
 #
-# 使用页首的 `--gl` 命令时窗口会自动打开。在 REPL 中逐段运行时，执行下面三行。仓库根环境包含 GLMakie，文档构建环境只执行静态示例。
-#en The `--gl` command at the top opens the window automatically. If you ran the blocks in the REPL, run these three lines now. The repository environment includes GLMakie. The documentation build runs only the static examples.
+# 使用页首的 `--gl` 命令时窗口会自动打开。在 REPL 中逐段运行时，执行下面三行。
+#en The `--gl` command at the top opens the window automatically. If you ran the blocks in the REPL, run these three lines now.
 #
 #md # ```julia
 #md # import GLMakie

@@ -1,3 +1,5 @@
 /Manifest*.toml
+*.cov
+/lcov.info
 /notebooks
 /docs/img/LOGO.ai

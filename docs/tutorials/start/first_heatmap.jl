@@ -7,24 +7,36 @@
 # ## 从源码构建
 #en ## Build from source
 #
-# 在终端中从 GitHub 克隆开发版，进入仓库目录并启动 Julia。如果已经克隆了仓库，直接在仓库根目录运行最后两条命令。
-#en In a terminal, clone the development version from GitHub, enter the repository, and start Julia. If you already have a clone, run only the last two commands from the repository root.
+# 在终端中克隆开发版，用仓库旁的 `matrix-demo` 目录作为独立的 Julia 环境。如果已克隆仓库，在仓库根目录运行最后一条命令即可。
+#en Clone the repository and start Julia with a separate environment in the adjacent `matrix-demo` directory. If you already have a clone, run just the last command from the repository root.
 #
 # ```sh
 # git clone https://github.com/PeHa393/MatrixMakie.jl.git
 # cd MatrixMakie.jl
-# julia --project=. -e "using Pkg; Pkg.instantiate()"
-# julia --project=.
+# julia --project=../matrix-demo
 # ```
 #en ```sh
 #en git clone https://github.com/PeHa393/MatrixMakie.jl.git
 #en cd MatrixMakie.jl
-#en julia --project=. -e "using Pkg; Pkg.instantiate()"
-#en julia --project=.
+#en julia --project=../matrix-demo
 #en ```
 #
-# `Pkg.instantiate()` 会安装并预编译项目依赖，包括用于静态绘图的 CairoMakie。以后在同一目录运行 `julia --project=.` 即可。看到 `julia>` 提示符后，直接跳到「绘制第一张热图」。
-#en `Pkg.instantiate()` installs and precompiles the dependencies, including CairoMakie for static plots. On later visits, run `julia --project=.` in the same directory. At the `julia>` prompt, skip ahead to “Draw your first heatmap”.
+# 在 Julia 提示符下用 `Pkg.develop` 关联本地源码，再为示例环境安装 CairoMakie。这样可以保留包本身的依赖声明，按需选择绘图后端。
+#en At the Julia prompt, use `Pkg.develop` to link the checkout and install CairoMakie in the example environment. This lets you choose a backend without editing the package dependencies.
+#
+# ```julia
+# using Pkg
+# Pkg.develop(path=".")
+# Pkg.add("CairoMakie")
+# ```
+#en ```julia
+#en using Pkg
+#en Pkg.develop(path=".")
+#en Pkg.add("CairoMakie")
+#en ```
+#
+# 现在可以跳到「绘制第一张热图」。以后在仓库根目录运行 `julia --project=../matrix-demo` 即可。需要桌面交互时，在同一环境中运行 `Pkg.add("GLMakie")`。
+#en Skip ahead to “Draw your first heatmap”. For later sessions, run `julia --project=../matrix-demo` from the repository root. For desktop interaction, run `Pkg.add("GLMakie")` in the same environment.
 #
 # ## 通过 Pkg 安装（正式版发布后）
 #en ## Install with Pkg (after release)
@@ -34,11 +46,13 @@
 #
 # ```julia
 # using Pkg
-# Pkg.add(["MatrixMakie", "CairoMakie"])
+# Pkg.add("MatrixMakie")
+# Pkg.add("CairoMakie")  # 用于本教程
 # ```
 #en ```julia
 #en using Pkg
-#en Pkg.add(["MatrixMakie", "CairoMakie"])
+#en Pkg.add("MatrixMakie")
+#en Pkg.add("CairoMakie")  # For this tutorial
 #en ```
 #
 # ## 绘制第一张热图

@@ -47,8 +47,8 @@ gap = only(colgaps(dots)).center
 # ## 在 GLMakie 窗口中点击
 #en ## Click in a GLMakie window
 #
-# 在有图形桌面的机器上，从仓库根目录用 `julia --project=.` 启动 Julia。依次运行上面的代码和下面的代码。仓库环境包含 GLMakie。若使用自己的项目，需要在该项目中安装 GLMakie。激活后端后，左键单击窗口，结果打印到 Julia 终端。
-#en On a desktop, start Julia with `julia --project=.` at the repository root. Run the code above, then the block below. The repository environment includes GLMakie. If you use your own project, install GLMakie there. After activating the backend, left-click in the window to print results in Julia.
+# 在有图形桌面的机器上，打开[快速上手](../../start/first_heatmap.md)中的示例环境，首次使用时运行 `using Pkg; Pkg.add("GLMakie")`。依次运行上面的代码和下面的代码，左键单击窗口即可在 Julia 终端查看结果。
+#en On a desktop, open the [getting started environment](../../start/first_heatmap.md) and run `using Pkg; Pkg.add("GLMakie")` once. Run the code above, then the block below. Left-click in the window to print results in Julia.
 #
 #md # ```julia
 #md # import GLMakie

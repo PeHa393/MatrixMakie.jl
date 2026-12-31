@@ -54,6 +54,21 @@ Get-NetTCPConnection -LocalPort $port -State Listen -ErrorAction SilentlyContinu
 
 两份首页的 `home-example` 用相关椭圆图介绍基础功能，`gallery` 的六个链接依次放标题、简短说明和示例图。修改时同步更新中英文文案、替代文字和章节锚点。链接都从 `./generated/` 开始，两种语言共用教程图片，中文首页用 `./generated/`，英文首页用 `./zh/generated/`。
 
+## 运行仓库中的绘图脚本
+
+`examples/phase*.jl` 中的独立脚本会激活仓库根环境。根环境只提供 MatrixMakie 及其核心依赖。按[快速上手](tutorials/start/first_heatmap.jl)准备好 `../matrix-demo` 后，可以让 Julia 从该环境加载后端。运行桌面交互脚本前，先在示例环境中安装 GLMakie。
+
+```powershell
+julia --project=. -e 'using Pkg; Pkg.instantiate()'
+$previous = $env:JULIA_LOAD_PATH
+try {
+    $env:JULIA_LOAD_PATH = "@;$(Resolve-Path ../matrix-demo);@stdlib"
+    julia --project=. examples/phase1_bubbles.jl
+} finally {
+    $env:JULIA_LOAD_PATH = $previous
+}
+```
+
 ## 写一篇教程
 
 1. 在 [tutorials/](tutorials/) 找到对应的标题文件，参考 [bubbles.jl](tutorials/bubbles.jl) 补充正文。行首用 `# ` 写中文，用 `#en ` 写英文，单独一行 `#` 分隔段落。每篇教程都从导入包和创建数据开始。

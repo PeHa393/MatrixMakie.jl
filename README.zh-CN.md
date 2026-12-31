@@ -9,6 +9,7 @@
 # MatrixMakie.jl
 
 [![Build Status](https://github.com/PeHa393/MatrixMakie.jl/actions/workflows/CI.yml/badge.svg?branch=master)](https://github.com/PeHa393/MatrixMakie.jl/actions/workflows/CI.yml?query=branch%3Amaster)
+[![测试覆盖率](https://codecov.io/gh/PeHa393/MatrixMakie.jl/branch/master/graph/badge.svg)](https://codecov.io/gh/PeHa393/MatrixMakie.jl)
 
 MatrixMakie 是基于 Makie 的 Julia 矩阵可视化包，支持方阵、矩形矩阵和稀疏矩阵。调用 `matrixplot(A)` 就能画出热图。想在一格里展示多个变量，可以用气泡大小表示样本量，用颜色表示均值，再叠加文字标出具体数值。
 
@@ -17,7 +18,7 @@ MatrixMakie 是基于 Makie 的 Julia 矩阵可视化包，支持方阵、矩形
 
 ## 安装
 
-请使用 Julia 1.13 或更高的 1.x 版本。
+请使用 Julia 1.13 或更高的 1.x 版本。Makie 绘图后端需按需安装。快速入门使用 CairoMakie 绘制静态图片。需要桌面交互窗口时，在同一环境中运行 `Pkg.add("GLMakie")`。
 
 ### 通过 Pkg.add 按包名安装（尚未开通）
 
@@ -25,21 +26,29 @@ MatrixMakie 注册到 Julia 的 General 注册表后，即可在 Julia 中运行
 
 ```julia
 using Pkg
-Pkg.add(["MatrixMakie", "CairoMakie"])
+Pkg.add("MatrixMakie")
+Pkg.add("CairoMakie")  # 用于快速入门
 ```
 
 ### 从 GitHub 克隆（当前可用）
 
-在终端中运行以下命令，克隆开发版并启动 Julia。
+在终端中克隆开发版，并用独立的示例环境启动 Julia。
 
 ```sh
 git clone https://github.com/PeHa393/MatrixMakie.jl.git
 cd MatrixMakie.jl
-julia --project=. -e "using Pkg; Pkg.instantiate()"
-julia --project=.
+julia --project=../matrix-demo
 ```
 
-`Pkg.instantiate()` 会安装项目依赖，包括绘制静态图片的 CairoMakie。以后在 `MatrixMakie.jl` 目录中运行 `julia --project=.` 即可。
+在 Julia 提示符下关联本地源码并安装绘图后端。
+
+```julia
+using Pkg
+Pkg.develop(path=".")
+Pkg.add("CairoMakie")
+```
+
+以后在 `MatrixMakie.jl` 目录中运行 `julia --project=../matrix-demo` 即可。
 
 ## 快速上手
 
