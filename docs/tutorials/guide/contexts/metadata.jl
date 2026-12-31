@@ -32,13 +32,33 @@ D = MatrixData((value=A, returned=R);
 
 # - **每格**　`MatrixData(A)` 默认把 `A` 命名为 `value`。有多张矩阵时保留这个主名称，其余名称自定。这里 `returned` 也是一个数据层。多放一张矩阵不会自动多画一层图。
 # - **每行和每列**　`rowdata` 和 `coldata` 是由向量组成的命名元组。按输入顺序，行字段各有 2 项，列字段各有 3 项。单字段的 `cols` 也要留末尾逗号。
-# - **字段的用途**　`rownames=:region` 选地区名作行标签。字段 `target` 只保存目标。要用某个正值字段设置行高，可以设 `rowweights`。要按字段分块，在 `MatrixLayout` 里设 `rowgroups`。见[标签、权重和分组实例](../axes/data.md)。
 #en - **Per cell**　`MatrixData(A)` names `A` as `value`. Keep that name for the main matrix and choose names for the others. Adding a second data field, `returned`, still lets us draw a single plot layer.
 #en - **Per row and column**　`rowdata` and `coldata` are named tuples of vectors in input order. Row fields have 2 entries each and column fields have 3. Keep the trailing comma in the one-field tuple `cols`.
-#en - **Field roles**　`rownames=:region` uses region names as row labels. Here `target` just stores the targets. Use `rowweights` to choose a positive field for row heights, or `rowgroups` in `MatrixLayout` to form blocks. See the [example with labels, weights and groups](../axes/data.md).
 #
 # 只提供矩阵时也可以写 `MatrixData(value=A, returned=R)`。没有位置参数时，所有关键字都用作矩阵名。要附加行列元数据，就像上面那样把矩阵组放在分号前面。
 #en With matrices alone you can write `MatrixData(value=A, returned=R)`. Without a positional argument every keyword names a matrix. To add metadata, pass the named tuple of matrices before the semicolon as shown above.
+#
+# ## 行列元数据能用来做什么
+#en ## What can row and column metadata do?
+#
+# 字段名由你决定，每个向量都从 1 开始索引。存入字段和指定用途是两步。上例把 `region` 和 `quarter` 选作标签，`target` 留给后面的达成率计算。因此，虽然 North 和 South 的目标分别是 6 和 4，两行仍然等高。
+#en Choose your own field names and use one-based vectors. Storing a field and assigning it a role are separate steps. We chose `region` and `quarter` as labels and kept `target` for calculating progress. The rows are equally tall even though North and South have targets of 6 and 4.
+#
+# | 用途 | 行参数 | 列参数 | 省略时 |
+# |:---|:---|:---|:---|
+# | `MatrixData` 保存自定义字段，如目标、日期 | `rowdata` | `coldata` | 无自定义字段 |
+# | `MatrixData` 指定刻度标签 | `rownames` | `colnames` | 原始行列号 |
+# | `MatrixData` 指定行高、列宽的权重 | `rowweights` | `colweights` | 每项为 1 |
+# | `MatrixLayout` 指定分组 | `rowgroups` | `colgroups` | 不分组 |
+#en | Role | Rows | Columns | Default |
+#en |:---|:---|:---|:---|
+#en | Store custom fields such as targets or dates in `MatrixData` | `rowdata` | `coldata` | No custom fields |
+#en | Set tick labels in `MatrixData` | `rownames` | `colnames` | Original indices |
+#en | Set weights for row heights and column widths in `MatrixData` | `rowweights` | `colweights` | 1 for each entry |
+#en | Group rows or columns in `MatrixLayout` | `rowgroups` | `colgroups` | No grouping |
+#
+# 标签、权重和分组都可以直接传向量，也可以用符号引用同一轴的字段。比如 `rownames=rows.region` 和 `rownames=:region` 起初显示相同。用 `updatemeta!` 替换 `region` 向量后，只有符号引用会跟随新向量。共享矩阵上下文的图层共用这些字段，建图后可以替换已有字段，不能增删或改名。见[元数据更新](../axes/updates.md)。
+#en Labels, weights and groups accept a vector or a symbol naming a field on the same axis. For example, `rownames=rows.region` and `rownames=:region` initially show the same labels. When `updatemeta!` replaces the `region` vector, only the symbol follows the replacement. Layers in the same matrix context share these fields. You can replace existing fields after plotting, but cannot add, remove or rename them. See [metadata updates](../axes/updates.md).
 #
 # ## 交换两行，追踪同一格
 #en ## Follow a cell as the rows swap
@@ -118,6 +138,33 @@ propertynames(c)
 #en | `c.rowname` and `c.colname` | The chosen labels `"South"` and `"Q3"` |
 #en | `c.rowweight`, `c.colweight`, `c.rowgroup` and `c.colgroup` | Both weights default to 1. Both groups are `nothing` on an ungrouped layout |
 #en | `c.width` and `c.height` | Width and height in data coordinates, both 1. See [local units](../glyphs/units.md) for screen sizes |
+#
+# ## 用目标决定行高，按半年分列
+#en ## Size rows by target and group quarters by half-year
+#
+# 现在让 `target` 兼作行权重。权重必须是有限的正实数，North 的行高就是 South 的 `6 / 4 = 1.5` 倍。给列增加 `half` 字段，Q1 和 Q2 属于上半年，Q3 属于下半年。
+#en Now use `target` as the row weight too. Weights must be finite positive real numbers, so North is `6 / 4 = 1.5` times as tall as South. Add a column field called `half` to put Q1 and Q2 in the first half of the year and Q3 in the second.
+
+quarters = (quarter=cols.quarter, half=["H1", "H1", "H2"])
+weighted = MatrixData((value=A, returned=R);
+    rowdata=rows, coldata=quarters,
+    rownames=:region, colnames=:quarter, rowweights=:target)
+layout = MatrixLayout(weighted; rowperm=[2, 1], colgroups=:half, colgap=0.2)
+fig2, ax2, p2 = matrixplot(weighted; layout, matrixticks=true,
+    figure=(size=(520, 260),), gridvisible=true, gridcolor=:white, gridwidth=2)
+south = cellat(p2, cellcenter(p2, 2, 3; index=:original))
+(south.rowname, south.rowweight, south.colgroup)  # ("South", 4, "H2")
+@assert south.rowname == "South" && south.rowweight == south.rowdata.target == 4 # hide
+@assert south.colgroup == south.coldata.half == "H2" && south.value == 3 # hide
+@assert cellat(p2, cellcenter(p2, 1, 3; index=:original)).height == 1.5 * south.height # hide
+save("order_weights.png", fig2) # hide
+
+# ![上方 South 行高为 4，下方 North 行高为 6，Q2 与 Q3 之间留有间隙](order_weights.png)
+#en ![South has height 4 above North with height 6. A gap separates Q2 and Q3.](../../../../generated/guide/contexts/order_weights.png)
+#
+
+# 分组只把显示顺序中相邻且同组的列合成一块。这里 `colgap=0.2` 在 Q2 和 Q3 之间留出间隙。如果用 `colperm=[1, 3, 2]` 把 Q3 移到中间，三个连续块就依次为 H1、H2、H1。分组不会自动排序。见[行列布局](../axes/layout.md)。
+#en Grouping forms blocks from adjacent columns with the same group in display order. Here `colgap=0.2` leaves a gap between Q2 and Q3. Moving Q3 to the middle with `colperm=[1, 3, 2]` would give three blocks in order, H1, H2, H1. Grouping does not sort the columns. See [row and column layout](../axes/layout.md).
 #
 # ## 谁把 c 传给函数
 #en ## Who passes c to a function?
