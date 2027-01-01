@@ -82,10 +82,11 @@ R = [ 1.00  0.75 -0.50  0.00  0.50
 vars = ["A", "B", "C", "D", "E"]
 D = MatrixData(R; rownames=vars, colnames=vars)
 
-diameters(r) = (0.65 + 0.5r, 0.65 - 0.5r)
+diameters(r) = (0.65 + 0.5 * abs(r), 0.65 - 0.5 * abs(r))
 fig, ax, p = matrixplot(D;
     glyph=Marker(Makie.Circle),
-    encode=(size=c -> diameters(c.value), rotation=π/4,
+    encode=(size=c -> diameters(c.value),
+            rotation=c -> sign(c.value) * π/4,
             color=:value => Scale(domain=(-1, 1))),
     colormap=["#C54131", "#E2E7EC", "#126090"],
     gridvisible=true, gridwidth=1,
@@ -154,7 +155,7 @@ To divide the quick-start matrix into four blocks, set `g = [1, 1, 2, 2, 2]` and
 <tr>
 <td width="55%" valign="middle">
 
-`encode` controls [how data maps to glyph parameters](docs/tutorials/guide/glyphs/encoding.jl). In the correlation matrix, `c.value` is the correlation for the current cell. It sets the ellipse width and height, and `Scale(domain=(-1, 1))` maps it to a color. Every ellipse rotates by 45°.
+`encode` controls [how data maps to glyph parameters](docs/tutorials/guide/glyphs/encoding.jl). In the correlation matrix, `c.value` is the correlation for the current cell. `size` uses its magnitude to set the width and height. `rotation` uses its sign to tilt the ellipse by +45° or −45°. At zero, the ellipse becomes a circle. `color` maps the signed value through `Scale(domain=(-1, 1))`.
 
 The [wind and rain example](docs/tutorials/cases/interaction/layers.jl) layers several variables in each cell. The background shows mean wind speed, and the arrow points downwind. An orange ring marks gusts reaching 16 m/s. A blue drop indicates rain.
 

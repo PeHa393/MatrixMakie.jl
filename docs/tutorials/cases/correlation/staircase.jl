@@ -77,15 +77,15 @@ save("lower_values.png", fig); # hide
 # ## 让弱相关也有形状
 #en ## Keep weak correlations visible
 #
-# 沿用本页第一个代码块中的数据、布局和颜色映射，把同一批变量放到上三角，去掉 0.35 的筛选。气泡在零附近会缩成一个点。改用 `Marker(Makie.Circle)`，给它两个直径，再旋转 45°。接近零的系数会画成近似圆形。
-#en Reuse the data, layout and color mapping from the first code block on this page. Move the pairs to the upper triangle and drop the 0.35 cutoff. Bubbles shrink to a point near zero. Give `Marker(Makie.Circle)` two diameters and rotate it by 45° so that small correlations look almost circular.
+# 沿用本页第一个代码块中的数据、布局和颜色映射，把同一批变量放到上三角，去掉 0.35 的筛选。气泡在零附近会缩成一个点。改用 `Marker(Makie.Circle)`，按相关系数的绝对值设置两个直径，再按正负号旋转 +45° 或 −45°。接近零的系数会画成近似圆形。
+#en Reuse the data, layout and color mapping from the first code block on this page. Move the pairs to the upper triangle and drop the 0.35 cutoff. Bubbles shrink to a point near zero. Use the magnitude of the correlation to set the two diameters of `Marker(Makie.Circle)` and its sign to rotate it by +45° or −45°. Small correlations look almost circular.
 #
-# 旋转前，宽和高分别取 `0.88√(1+r)` 和 `0.88√(1−r)`，单位是格子短边。两个直径的平方和固定，旋转后水平和竖直跨度都占格宽的 88%。正相关向右上倾斜，负相关向右下倾斜，绝对值越大越细长。
-#en Before rotation, use `0.88√(1+r)` for width and `0.88√(1−r)` for height in units of the cell’s short side. The sum of their squares is constant. After rotation, both spans cover 88% of a square cell. Positive correlations slope up to the right, negative ones slope down, and larger magnitudes give narrower ellipses.
+# 旋转前，宽和高分别取 `0.88√(1+abs(r))` 和 `0.88√(1−abs(r))`，单位是格子短边。两个直径的平方和固定，旋转后水平和竖直跨度都占格宽的 88%。正相关向右上倾斜，负相关向右下倾斜，绝对值越大越细长。
+#en Before rotation, use `0.88√(1+abs(r))` for width and `0.88√(1−abs(r))` for height in units of the cell’s short side. The sum of their squares is constant. After rotation, both spans cover 88% of a square cell. Positive correlations slope up to the right, negative ones slope down, and larger magnitudes give narrower ellipses.
 
-diameters(r) = (0.88 * sqrt(1 + r), 0.88 * sqrt(1 - r))
+diameters(r) = (0.88 * sqrt(1 + abs(r)), 0.88 * sqrt(1 - abs(r)))
 fig2, ax2, ellipses = matrixplot(D; layout=L, glyph=Marker(Makie.Circle), mask=Upper,
-    encode=(size=c -> diameters(c.value), rotation=π/4, color=tint), colormap=:RdBu,
+    encode=(size=c -> diameters(c.value), rotation=c -> sign(c.value) * π/4, color=tint), colormap=:RdBu,
     gridvisible=true, gridmask=Upper | Diag, gridcolor=:gray80, gridwidth=1,
     axis=(aspect=DataAspect(), limits=(-1, n + 0.02, -0.02, n + 0.02),
           xaxisposition=:top, xticklabelcolor=:firebrick, xticksvisible=false,

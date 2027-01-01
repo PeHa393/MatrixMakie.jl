@@ -39,3 +39,42 @@ nothing # hide
 #
 # 如果已有 Makie 坐标轴 `ax`，可以像[第二篇](bubbles.md)那样用 `matrixplot!` 在上面绘制，再用 `matrixlegend(fig[1, 2], p)` 给图层 `p` 添加颜色条。
 #en If you already have a Makie axis `ax`, follow the [bubble tutorial](bubbles.md) to draw on it with `matrixplot!`, then add a colorbar for layer `p` with `matrixlegend(fig[1, 2], p)`.
+#
+# ## 用一个相关系数控制形状、方向和颜色
+#en ## Map one correlation to shape, angle and color
+#
+# 每格的 `c.value` 是两个变量的相关系数。试着比较 A 与 C（−0.5）和 A 与 E（+0.5）。两格的 `size` 只看绝对值，所以椭圆一样宽、一样高。`rotation` 用符号决定旋转角度，`color` 把带符号的原值映射到色板。
+#en Each cell’s `c.value` is the correlation between two variables. Compare A and C (−0.5) with A and E (+0.5). The two ellipses have the same dimensions because `size` uses only the magnitude. `rotation` uses the sign to set the angle, and `color` maps the signed value to the palette.
+
+using CairoMakie, MatrixMakie
+
+R = [ 1.00  0.75 -0.50  0.00  0.50
+      0.75  1.00 -0.25  0.50  0.25
+     -0.50 -0.25  1.00  0.25 -0.75
+      0.00  0.50  0.25  1.00 -0.50
+      0.50  0.25 -0.75 -0.50  1.00]
+vars = ["A", "B", "C", "D", "E"]
+D = MatrixData(R; rownames=vars, colnames=vars)
+
+diameters(r) = (0.65 + 0.5 * abs(r), 0.65 - 0.5 * abs(r))
+fig, ax, p = matrixplot(D;
+    glyph=Marker(Makie.Circle),
+    encode=(size=c -> diameters(c.value),
+            rotation=c -> sign(c.value) * π/4,
+            color=:value => Scale(domain=(-1, 1))),
+    colormap=["#C54131", "#E2E7EC", "#126090"],
+    gridvisible=true, gridwidth=1,
+    axis=(aspect=DataAspect(), xaxisposition=:top),
+    figure=(size=(500, 580),))
+hidespines!(ax)
+key = matrixlegend(fig[2, 1], p, :value;
+    values=-1:0.25:1, vertical=false, cellsize=40, gap=10)
+fig
+save("ellipses.png", fig; px_per_unit=2) # hide
+nothing # hide
+
+# ![A 与 C 的红色椭圆向右下倾斜，A 与 E 的蓝色椭圆向右上倾斜，下方图例从 −1 到 1](ellipses.png)
+#en ![The red A–C ellipse slopes down to the right and the blue A–E ellipse slopes up. The legend runs from −1 to 1.](../../generated/ellipses.png)
+#
+# `matrixlegend` 复用图层 `p` 的三项映射。看图例中间的零值，宽高相等，旋转角度为零，所以画出一个圆。
+#en `matrixlegend` reuses all three mappings from layer `p`. At zero in the middle of the legend, equal diameters and zero rotation give a circle.

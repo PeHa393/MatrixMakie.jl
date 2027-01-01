@@ -82,10 +82,11 @@ R = [ 1.00  0.75 -0.50  0.00  0.50
 vars = ["A", "B", "C", "D", "E"]
 D = MatrixData(R; rownames=vars, colnames=vars)
 
-diameters(r) = (0.65 + 0.5r, 0.65 - 0.5r)
+diameters(r) = (0.65 + 0.5 * abs(r), 0.65 - 0.5 * abs(r))
 fig, ax, p = matrixplot(D;
     glyph=Marker(Makie.Circle),
-    encode=(size=c -> diameters(c.value), rotation=π/4,
+    encode=(size=c -> diameters(c.value),
+            rotation=c -> sign(c.value) * π/4,
             color=:value => Scale(domain=(-1, 1))),
     colormap=["#C54131", "#E2E7EC", "#126090"],
     gridvisible=true, gridwidth=1,
@@ -154,7 +155,7 @@ fig
 <tr>
 <td width="55%" valign="middle">
 
-`encode` 指定[数据如何变成图元参数](docs/tutorials/guide/glyphs/encoding.jl)。在相关矩阵中，`c.value` 是当前格子的相关系数。它决定椭圆的宽和高，也通过 `Scale(domain=(-1, 1))` 映射到色板。所有椭圆都旋转 45°。
+`encode` 指定[数据如何变成图元参数](docs/tutorials/guide/glyphs/encoding.jl)。在相关矩阵中，`c.value` 是当前格子的相关系数。`size` 用绝对值控制椭圆的宽和高，`rotation` 用符号决定角度（正相关 +45°，负相关 −45°），`color` 通过 `Scale(domain=(-1, 1))` 把原值映射到色板。相关系数为零时，宽高相等，画出一个圆。
 
 [风雨观测示例](docs/tutorials/cases/interaction/layers.jl)把多个变量叠加在同一格里。底色表示平均风速，箭头指向风吹去的方向，橙环标出阵风达到 16 m/s 的时段，蓝色水滴表示降雨。
 
